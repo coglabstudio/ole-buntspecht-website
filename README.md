@@ -7,7 +7,7 @@ Reines HTML und CSS, ohne Baukasten und ohne Skripte. Die Seiten passen sich der
 
 | Datei | Inhalt |
 | --- | --- |
-| `index.html` | Startseite: beide Bücher, Blick ins Buch, Gratis-Ausmalbild, Anlässe, Fragen von Eltern |
+| `index.html` | Startseite: beide Bücher, Blick ins Buch, Gratis-Ausmalbilder (eins pro Buch), Anlässe, Fragen von Eltern |
 | `kleine-waldbewohner.html` | Buchseite „Kleine Waldbewohner zum Ausmalen“ in Waldfarben |
 | `dino-freunde.html` | Buchseite „Dino-Freunde zum Ausmalen“ in Dino-Farben (neue Fassung vom 21.12.2026) |
 | `impressum.html` | Impressum mit Anschrift und E-Mail |
@@ -21,7 +21,7 @@ Reines HTML und CSS, ohne Baukasten und ohne Skripte. Die Seiten passen sich der
 - `assets/fonts/` – Grandstander, Fredoka und Nunito, selbst gehostet (keine Anfragen an Google Fonts)
 - `assets/bilder/` – Logo, Buchcover und Ausmalseiten
 - `downloads/ausmalbild-schneemann.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, auf der Startseite und der Waldbuch-Seite
-- `downloads/ausmalbild-t-rex-teddy.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, auf der Dino-Seite
+- `downloads/ausmalbild-t-rex-teddy.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, auf der Startseite und der Dino-Seite
 - `lizenzen/` – Lizenztexte der Schriften (SIL Open Font License)
 
 ## Ansehen

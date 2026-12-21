@@ -21,7 +21,7 @@
       <ul style="list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 4px">
         <li><a href="#buecher" style="color: var(--rinde-dunkel)">Bücher</a></li>
         <li><a href="#blick" style="color: var(--rinde-dunkel)">Blick ins Buch</a></li>
-        <li><a href="#gratis" style="color: var(--rinde-dunkel)">Gratis-Ausmalbild</a></li>
+        <li><a href="#gratis" style="color: var(--rinde-dunkel)">Gratis-Ausmalbilder</a></li>
         <li><a href="#eltern" style="color: var(--rinde-dunkel)">Für Eltern</a></li>
       </ul>
     </nav>
@@ -38,7 +38,7 @@
       <p class="text-l" style="max-width: 32em; color: var(--rinde-dunkel)">Der Frosch fährt Boot, der Igel trägt einen Apfel heim und T-Rex drückt seinen Teddy. In den Malbüchern von Ole Buntspecht wartet auf jeder Seite eine kleine Szene mit klaren Linien auf bunte Stifte.</p>
       <div style="display: flex; flex-wrap: wrap; gap: var(--abstand-m)">
         <a class="knopf" href="#buecher" style="background: var(--honig); color: var(--rinde-dunkel); border-color: var(--rinde); box-shadow: var(--schatten-karte)">Zu den Büchern</a>
-        <a class="knopf" href="#gratis" style="background: var(--papier); color: var(--rinde-dunkel); border-color: var(--rinde); box-shadow: var(--schatten-karte)">Ein Bild gratis ausdrucken</a>
+        <a class="knopf" href="#gratis" style="background: var(--papier); color: var(--rinde-dunkel); border-color: var(--rinde); box-shadow: var(--schatten-karte)">Gratis-Seiten ausdrucken</a>
       </div>
       <p class="text" style="color: var(--rinde)">50 Motive pro Buch · Taschenbuch · 7,99 €</p>
     </div>
@@ -136,8 +136,8 @@
         <figcaption><span class="bildunterschrift" style="display: block; color: var(--tinte)">Guten Morgen, Siebenschläfer!</span><span class="text" style="display: block; margin-top: 2px; color: var(--rinde)">Kleine Waldbewohner</span></figcaption>
       </figure>
       <figure style="flex: 0 1 clamp(140px, 40vw, 240px); display: flex; flex-direction: column; align-items: center; gap: var(--abstand-m); text-align: center">
-        <div class="ob-karte" style="width: 100%"><img loading="lazy" src="assets/bilder/seiten/dino-teddy.png" alt="Ganz fest drücken! T-Rex hat seinen Teddy lieb."></div>
-        <figcaption><span class="bildunterschrift" style="display: block; color: var(--tinte)">Ganz fest drücken! T-Rex hat seinen Teddy lieb.</span><span class="text" style="display: block; margin-top: 2px; color: var(--rinde)">Dino-Freunde</span></figcaption>
+        <div class="ob-karte" style="width: 100%"><img loading="lazy" src="assets/bilder/seiten/dino-eis.png" alt="Mmh, lecker! Drei Kugeln Eis für den kleinen T-Rex."></div>
+        <figcaption><span class="bildunterschrift" style="display: block; color: var(--tinte)">Mmh, lecker! Drei Kugeln Eis für den kleinen <span style="white-space: nowrap">T-Rex.</span></span><span class="text" style="display: block; margin-top: 2px; color: var(--rinde)">Dino-Freunde</span></figcaption>
       </figure>
       <figure style="flex: 0 1 clamp(140px, 40vw, 240px); display: flex; flex-direction: column; align-items: center; gap: var(--abstand-m); text-align: center">
         <div class="ob-karte ob-karte--rechts" style="width: 100%"><img loading="lazy" src="assets/bilder/seiten/wald-frosch-faehrt-boot.png" alt="Der Frosch fährt Boot"></div>
@@ -153,15 +153,23 @@
 
 <section id="gratis" style="padding-bottom: clamp(48px, 6vw, 88px)">
   <div class="wrap">
-    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--abstand-xl); padding: clamp(28px, 4vw, 56px); background: var(--himmel); border-radius: var(--rund-urkunde)">
-      <div style="flex: 0 1 260px; margin: 0 auto">
-        <div class="ob-karte ob-karte--rechts" style="width: 100%"><img loading="lazy" src="assets/bilder/seiten/wald-schneemann.png" alt="Wir bauen einen Schneemann"></div>
-      </div>
-      <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: var(--abstand-m)">
+    <div style="display: flex; flex-direction: column; align-items: center; gap: var(--abstand-xl); padding: clamp(28px, 4vw, 56px); background: var(--himmel); border-radius: var(--rund-urkunde)">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: var(--abstand-m); text-align: center">
         <p class="einleitung" style="font-size: clamp(20px, 2.2vw, 27px); color: var(--rinde-dunkel)">Gratis zum Ausdrucken</p>
-        <h2 class="ob-titel titel-l" style="font-size: clamp(36px, 5vw, 62px)"><span>Ein Bild zum</span><span>Ausprobieren</span></h2>
-        <p class="text-l" style="max-width: 30em; color: var(--rinde-dunkel)">Druckt euch den Schneemann aus dem Waldbuch aus und schaut in Ruhe, ob die Motive eurem Kind gefallen. Herunterladen, ausdrucken, losmalen.</p>
-        <a class="knopf" href="downloads/ausmalbild-schneemann.pdf" download style="background: var(--honig); color: var(--rinde-dunkel); border-color: var(--rinde); box-shadow: var(--schatten-karte)">Ausmalbild herunterladen (PDF)</a>
+        <h2 class="ob-titel titel-l" style="font-size: clamp(36px, 5vw, 62px)"><span>Zwei Bilder zum</span><span>Ausprobieren</span></h2>
+        <p class="text-l" style="max-width: 32em; color: var(--rinde-dunkel)">Aus jedem Buch gibt es eine Seite gratis. So seht ihr in Ruhe, ob die Motive eurem Kind gefallen. Herunterladen, ausdrucken, losmalen – beide Bilder sind PDFs im <span style="white-space: nowrap">A4-Format.</span></p>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: var(--abstand-xl) clamp(40px, 6vw, 96px)">
+        <figure style="flex: 0 1 clamp(200px, 60vw, 260px); display: flex; flex-direction: column; align-items: center; gap: var(--abstand-m); text-align: center">
+          <div class="ob-karte ob-karte--links" style="width: 100%"><img loading="lazy" src="assets/bilder/seiten/wald-schneemann.png" alt="Wir bauen einen Schneemann"></div>
+          <figcaption><span class="bildunterschrift" style="display: block; color: var(--tinte)">Wir bauen einen Schneemann</span><span class="text" style="display: block; margin-top: 2px; color: var(--rinde)">Kleine Waldbewohner</span></figcaption>
+          <a class="knopf" href="downloads/ausmalbild-schneemann.pdf" download aria-label="Schneemann als PDF herunterladen" style="margin-top: auto; background: var(--honig); color: var(--rinde-dunkel); border-color: var(--rinde); box-shadow: var(--schatten-karte)">PDF herunterladen</a>
+        </figure>
+        <figure style="flex: 0 1 clamp(200px, 60vw, 260px); display: flex; flex-direction: column; align-items: center; gap: var(--abstand-m); text-align: center">
+          <div class="ob-karte ob-karte--rechts" style="width: 100%"><img loading="lazy" src="assets/bilder/seiten/dino-teddy.png" alt="Ganz fest drücken! T-Rex hat seinen Teddy lieb."></div>
+          <figcaption><span class="bildunterschrift" style="display: block; color: var(--tinte)">Ganz fest drücken! <span style="white-space: nowrap">T-Rex</span> hat seinen Teddy lieb.</span><span class="text" style="display: block; margin-top: 2px; color: var(--rinde)">Dino-Freunde</span></figcaption>
+          <a class="knopf" href="downloads/ausmalbild-t-rex-teddy.pdf" download aria-label="T-Rex mit Teddy als PDF herunterladen" style="margin-top: auto; background: var(--dino-gelb); color: var(--dino-nacht); border-color: var(--dino-nacht); box-shadow: var(--schatten-karte-dino)">PDF herunterladen</a>
+        </figure>
       </div>
     </div>
   </div>
