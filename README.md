@@ -31,7 +31,6 @@ Reines HTML und CSS, ohne Baukasten und ohne Skripte. Die Seiten passen sich der
 
 1. **Impressum** ist ausgefüllt, mit derselben c/o-Anschrift wie im Buch. Vorher prüfen, ob eine c/o-Anschrift auch für ein Website-Impressum genügt.
 2. **Datenschutzerklärung** in `datenschutz.html` einsetzen. Darin das Hosting bei GitHub Pages nennen. Die Seite selbst lädt keine Schriften, Skripte oder Bilder von fremden Servern.
-3. **ISBN Dino-Freunde** in `dino-freunde.html` eintragen (Platzhalter `[ISBN AUS KDP]`).
 
 ## Online stellen mit GitHub Pages
 
