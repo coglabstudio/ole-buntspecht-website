@@ -20,7 +20,8 @@ Reines HTML und CSS, ohne Baukasten und ohne Skripte. Die Seiten passen sich der
 - `assets/css/seite.css` – Seitenaufbau, Knöpfe, Menü, Fußzeile
 - `assets/fonts/` – Grandstander, Fredoka und Nunito, selbst gehostet (keine Anfragen an Google Fonts)
 - `assets/bilder/` – Logo, Buchcover und Ausmalseiten
-- `downloads/ausmalbild-schneemann.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch
+- `downloads/ausmalbild-schneemann.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, auf der Startseite und der Waldbuch-Seite
+- `downloads/ausmalbild-t-rex-teddy.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, auf der Dino-Seite
 - `lizenzen/` – Lizenztexte der Schriften (SIL Open Font License)
 
 ## Ansehen
