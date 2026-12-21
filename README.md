@@ -29,12 +29,11 @@ Reines HTML und CSS, ohne Baukasten und ohne Skripte. Die Seiten passen sich der
 
 ## Vor dem Online-Gang
 
-1. **Impressum** ist ausgefüllt, mit derselben c/o-Anschrift wie im Buch. Vorher prüfen, ob eine c/o-Anschrift auch für ein Website-Impressum genügt.
-2. **Datenschutzerklärung** in `datenschutz.html` einsetzen. Darin das Hosting bei GitHub Pages nennen. Die Seite selbst lädt keine Schriften, Skripte oder Bilder von fremden Servern.
+**Datenschutzerklärung** in `datenschutz.html` einsetzen. Darin das Hosting bei GitHub Pages nennen. Die Seite selbst lädt keine Schriften, Skripte oder Bilder von fremden Servern.
 
 ## Online stellen mit GitHub Pages
 
-Erst wenn die Punkte oben erledigt sind:
+Erst wenn die Datenschutzerklärung steht:
 
 1. Im Repo auf **Settings** und dann links auf **Pages** gehen.
 2. Unter **Build and deployment** bei **Source** „Deploy from a branch“ wählen, dann Branch `main` und Ordner `/ (root)`, und **Save** klicken.
