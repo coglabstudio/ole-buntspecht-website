@@ -31,13 +31,27 @@ Reines HTML und CSS, ohne Baukasten und ohne Skripte. Die Seiten passen sich der
 
 **Datenschutzerklärung** in `datenschutz.html` ist ein Entwurf: vor dem Online-Gang prüfen lassen, zum Beispiel mit einem Datenschutz-Generator oder einer Fachperson. Wer Inhalte ergänzt, die Daten verarbeiten (Statistik, eingebettete Videos, Kontaktformular), muss sie dort nachtragen.
 
-## Online stellen mit GitHub Pages
+## Online stellen unter ole-buntspecht.de
 
-Erst wenn die Datenschutzerklärung geprüft ist:
+Die Reihenfolge ist wichtig: erst die Domain bei GitHub eintragen, dann die DNS-Einträge beim Domain-Anbieter setzen.
 
-1. Im Repo auf **Settings** und dann links auf **Pages** gehen.
-2. Unter **Build and deployment** bei **Source** „Deploy from a branch“ wählen, dann Branch `main` und Ordner `/ (root)`, und **Save** klicken.
-3. Nach etwa einer Minute ist die Seite unter `https://coglabstudio.github.io/ole-buntspecht-website/` erreichbar.
+1. **Domain bei GitHub bestätigen (empfohlen):** Oben rechts aufs Profilbild, **Settings**, links **Pages**, dann **Add a domain** und `ole-buntspecht.de` eingeben. GitHub zeigt einen TXT-Eintrag an. Den beim Domain-Anbieter anlegen und danach bei GitHub auf **Verify** klicken.
+2. **Pages einschalten:** Im Repo **Settings**, links **Pages**. Bei **Source** „Deploy from a branch“, Branch `main`, Ordner `/ (root)`, **Save**. Darunter bei **Custom domain** `ole-buntspecht.de` eintragen und **Save**. GitHub legt dafür die Datei `CNAME` im Repo an.
+3. **DNS beim Domain-Anbieter** für `ole-buntspecht.de`. Vorhandene A- und AAAA-Einträge für `@` (z. B. eine Parkseite des Anbieters) vorher löschen.
+
+   | Typ | Name | Wert |
+   | --- | --- | --- |
+   | A | @ | 185.199.108.153 |
+   | A | @ | 185.199.109.153 |
+   | A | @ | 185.199.110.153 |
+   | A | @ | 185.199.111.153 |
+   | AAAA | @ | 2606:50c0:8000::153 |
+   | AAAA | @ | 2606:50c0:8001::153 |
+   | AAAA | @ | 2606:50c0:8002::153 |
+   | AAAA | @ | 2606:50c0:8003::153 |
+   | CNAME | www | coglabstudio.github.io |
+
+4. **HTTPS:** Sobald GitHub das Zertifikat ausgestellt hat, in **Settings › Pages** „Enforce HTTPS“ anhaken. DNS-Änderungen können bis zu 24 Stunden dauern.
 
 Das Repo ist öffentlich: Alles, was hier liegt, kann jeder sehen. Private Daten gehören nicht hierher.
 
