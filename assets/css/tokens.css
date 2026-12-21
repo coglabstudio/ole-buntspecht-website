@@ -1,0 +1,161 @@
+/* Ole Buntspecht — generated from tokens.json */
+:root, [data-theme="hell"] {
+  --papier: #ffffff; /* Grund der Ausmalseiten, Vorschaukarten und Textflächen; weißer Hof um das farbige Logo. */
+  --tinte: #111111; /* Linien der Ausmalbilder und Schwarz im Logo; Text auf `papier` (18,9:1). Auf Ausmalseiten die einzige Farbe. */
+  --creme: #fff7e8; /* Füllung von „zum Ausmalen“ und des Rückentitels im Waldbuch (immer mit Kontur `rinde`); warmer Seitengrund für Website und Posts. */
+  --himmel: #c5e4ee; /* Himmel oben auf dem Waldbuch-Umschlag; Grund für Kopfbereiche. Text darauf: `rinde-dunkel` (7,7:1). */
+  --himmel-hell: #e8f4f8; /* Heller Himmel über dem Horizont; ruhiger Grund für Textblöcke. Text darauf: `rinde-dunkel` (9,2:1). */
+  --honig: #f6c45e; /* Füllung der Titelbuchstaben und der Sterne im Waldbuch. Nie als Textfarbe ohne Kontur in `rinde`. */
+  --rinde: #7d5232; /* Kontur und harter Schatten der Titel, Sternkontur, Kartenschatten im Waldbuch. Als Text auf `papier` (6,7:1) und `creme` (6,3:1), etwa für Zweitzeilen. */
+  --rinde-dunkel: #5a3920; /* Fließtext, Einleitungszeile und Rückentitel auf `papier` (10,3:1), `creme` (9,7:1), `himmel` und `himmel-hell`. */
+  --banderole: #ef5350; /* Rotes Band mit der Altersangabe auf jeder Vorderseite. Text darauf nur `papier`, fett ab 17 px (3,5:1; für kleinere Schrift nicht verwenden). */
+  --banderole-schatten: #c63434; /* Gefaltete Schwalbenschwanz-Enden hinter der Banderole. Keine Textfarbe. */
+  --dino-gelb: #ffd54f; /* Nur Dino-Buch: Titelfüllung und Sterne, immer mit Kontur `dino-nacht`. */
+  --dino-nacht: #16304a; /* Nur Dino-Buch: Titelkontur, Text und Kartenschatten; Text auf `dino-himmel` (10,5:1) und `papier`. */
+  --dino-himmel: #c4e8fa; /* Nur Dino-Buch: Grund von Rückseite und Buchrücken. */
+  --logo-rot: #e12021; /* Nur im Logo: Kappe des Spechts. Nicht als Fläche oder Akzent verwenden. */
+  --logo-gelb: #f5c029; /* Nur im Logo: Buntstift. */
+  --logo-orange: #e69c3c; /* Nur im Logo: angespitztes Holz des Buntstifts. */
+  --logo-beige: #ead4b0; /* Nur im Logo: Brust des Spechts. */
+  --logo-creme: #f2eee7; /* Nur im Logo: helle Federn. */
+  --logo-grau: #a8a8a6; /* Nur im Logo: Schnabel. */
+  --logo-grau-hell: #c8caca; /* Nur im Logo: Lichter am Schnabel. */
+  --schatten-karte: 4px 5px 0 0 #7d5232; /* Harter Schatten der Vorschaukarten im Waldbuch (Farbe `rinde`), ohne Unschärfe. */
+  --schatten-karte-dino: 4px 5px 0 0 #16304a; /* Harter Schatten der Vorschaukarten im Dino-Buch (Farbe `dino-nacht`). */
+}
+:root {
+  --abstand-xs: 6px; /* Weißer Rand der Vorschaukarten um das Bild (6 pt). */
+  --abstand-s: 10px; /* Abstand zwischen Titelzeilen, „zum Ausmalen“ und Banderole (9 bis 10 pt). */
+  --abstand-m: 24px; /* Zeilenabstand der Sternliste (23,5 pt) und Abstand zwischen Blöcken. */
+  --abstand-l: 32px; /* Oberer Rand der Ausmalseiten (32 pt); Innenabstand großer Flächen. */
+  --abstand-xl: 54px; /* Innerer Rand (Bundsteg) der Ausmalseiten (54 pt); großzügige Abschnittsabstände. */
+  --rund-innen: 5px; /* Bildausschnitt innerhalb einer Vorschaukarte. */
+  --rund-karte: 9px; /* Vorschaukarten auf der Rückseite. */
+  --rund-rahmen: 12px; /* Bildrahmen auf Titelseite und Urkunde, Eltern-Tipp-Kasten. */
+  --rund-urkunde: 20px; /* Äußerer Rahmen der Urkunde; große Flächen. */
+  --font-titel: Grandstander, Fredoka, system-ui, sans-serif;
+  --font-dino: "Lilita One", Grandstander, system-ui, sans-serif;
+  --font-rund: Fredoka, Nunito, system-ui, sans-serif;
+  --font-text: Nunito, system-ui, sans-serif;
+  --font-logo: Poppins, system-ui, sans-serif;
+  --text-titel-xl: 900 80px/0.95 var(--font-titel); /* Buchtitel, zwei gestapelte Zeilen (Waldbuch-Vorderseite: 80,5 pt). Immer als Baustein `Titel`: Füllung `honig`, Kontur `rinde`. */
+  --text-titel-l: 900 62px/1 var(--font-titel); /* Überschrift der Rückseite (62 pt) und große Überschriften auf Website und Posts, als Baustein `Titel`. */
+  --text-titel-m: 900 50px/1 var(--font-titel); /* „zum Ausmalen“ unter dem Buchtitel (50 pt), Füllung `creme`, Kontur `rinde` (Baustein `Titel`, Variante creme). */
+  --text-dino-titel: 400 96px/0.95 var(--font-dino); /* Nur Dino-Buch und Dino-Inhalte: Titel in Lilita One, Füllung `dino-gelb`, Kontur `dino-nacht` (auf der Vorderseite 156 bis 180 pt). */
+  --text-einleitung: 700 27px/1.2 var(--font-rund); /* Einleitungszeile über der Rückseiten-Überschrift (27 pt), in `rinde-dunkel` oder `dino-nacht`. */
+  --text-banderole-text: 700 17px/1.2 var(--font-rund); /* Text in der Banderole (17 pt), `papier` auf `banderole`. */
+  --text-bildunterschrift: 500 16.5px/1.3 var(--font-rund); /* Satz unter jedem Ausmalbild (16,5 pt), `tinte` auf `papier`. */
+  --text-text-l: 700 18px/1.45 var(--font-text); /* Klappentext und Einleitungen (Druck: Nunito Bold 14,5 pt, Zeilenabstand 20,5 pt; im Web 18 px). */
+  --text-text: 600 16px/1.5 var(--font-text); /* Fließtext auf Website und in Beschreibungen; nicht kleiner als 16 px. */
+  --text-klein: 600 13px/1.4 var(--font-text); /* Impressum, Fußzeilen, Bildnachweise (im Buch 7 pt). */
+}
+.titel-xl {
+  font-family: var(--font-titel);
+  font-size: 80px;
+  line-height: 0.95;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+.titel-l {
+  font-family: var(--font-titel);
+  font-size: 62px;
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+.titel-m {
+  font-family: var(--font-titel);
+  font-size: 50px;
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+.dino-titel {
+  font-family: var(--font-dino);
+  font-size: 96px;
+  line-height: 0.95;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.einleitung {
+  font-family: var(--font-rund);
+  font-size: 27px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.banderole-text {
+  font-family: var(--font-rund);
+  font-size: 17px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.bildunterschrift {
+  font-family: var(--font-rund);
+  font-size: 16.5px;
+  line-height: 1.3;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.text-l {
+  font-family: var(--font-text);
+  font-size: 18px;
+  line-height: 1.45;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.text {
+  font-family: var(--font-text);
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.klein {
+  font-family: var(--font-text);
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "Grandstander";
+  src: url("../fonts/Grandstander-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fredoka";
+  src: url("../fonts/Fredoka-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fredoka";
+  src: url("../fonts/Fredoka-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("../fonts/Nunito-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("../fonts/Nunito-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  font-display: swap;
+}

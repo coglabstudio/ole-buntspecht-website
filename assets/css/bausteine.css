@@ -1,0 +1,110 @@
+/* Ole Buntspecht – Bausteine (nur CSS, kein Skript).
+   Farben, Abstände, Radien und Schatten kommen aus tokens.json (CSS-Variablen --<name>);
+   die Werte hinter dem Komma sind dieselben Werte als Ersatz, falls tokens.css nicht geladen ist. */
+
+/* Titel: gestapelter Umrisstitel mit hartem Schatten (Kontur 7 % der Schriftgröße, Schatten 5 % nach unten) */
+.ob-titel {
+  margin: 0;
+  font-family: var(--font-titel, Grandstander, Fredoka, system-ui, sans-serif);
+  font-weight: 900;
+  line-height: .95;
+  color: var(--honig, #f6c45e);
+  -webkit-text-stroke: .07em var(--rinde, #7d5232);
+  paint-order: stroke fill;
+  text-shadow:
+    0 .05em 0 var(--rinde, #7d5232),
+    .035em .05em 0 var(--rinde, #7d5232),
+    -.035em .05em 0 var(--rinde, #7d5232),
+    0 .085em 0 var(--rinde, #7d5232);
+}
+.ob-titel > span { display: block; }
+.ob-titel--creme { color: var(--creme, #fff7e8); letter-spacing: .04em; }
+.ob-titel--dino {
+  /* seit der neuen Dino-Fassung (21.12.2026) wie alle Buchtitel in Grandstander Black */
+  color: var(--dino-gelb, #ffd54f);
+  -webkit-text-stroke-color: var(--dino-nacht, #16304a);
+  text-shadow:
+    0 .05em 0 var(--dino-nacht, #16304a),
+    .035em .05em 0 var(--dino-nacht, #16304a),
+    -.035em .05em 0 var(--dino-nacht, #16304a),
+    0 .085em 0 var(--dino-nacht, #16304a);
+}
+.ob-titel--dino.ob-titel--creme { color: var(--papier, #ffffff); }
+
+/* Banderole: rotes Band mit Schwalbenschwanz-Enden (Enden 40 px breit, 14 px unter dem Band, 5 px tiefer, Kerbe 11 px) */
+.ob-banderole {
+  position: relative;
+  display: inline-block;
+  padding: 0 26px;
+  isolation: isolate;
+}
+.ob-banderole > span {
+  position: relative;
+  z-index: 1;
+  display: block;
+  padding: .5em 1.4em;
+  background: var(--banderole, #ef5350);
+  color: var(--papier, #ffffff);
+  font: 700 17px/1.2 var(--font-rund, Fredoka, Nunito, system-ui, sans-serif);
+  text-align: center;
+  white-space: nowrap;
+}
+.ob-banderole::before,
+.ob-banderole::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 5px;
+  bottom: -5px;
+  width: 40px;
+  background: var(--banderole-schatten, #c63434);
+}
+.ob-banderole::before { left: 0; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 11px 50%); }
+.ob-banderole::after { right: 0; clip-path: polygon(0 0, 100% 0, calc(100% - 11px) 50%, 100% 100%, 0 100%); }
+
+/* Sternliste: Aufzählung mit Sternen (Füllung honig, Kontur rinde; Dino: dino-gelb, dino-nacht) */
+.ob-sternliste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font: 700 18px/1.45 var(--font-text, Nunito, system-ui, sans-serif);
+  color: var(--rinde-dunkel, #5a3920);
+}
+.ob-sternliste li {
+  position: relative;
+  padding-left: 32px;
+  margin: 0 0 6px;
+  min-height: 1.45em;
+}
+.ob-sternliste li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .12em;
+  width: 22px;
+  height: 22px;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22%3E%3Cpolygon points=%2210.00,2.30 7.73,7.57 2.01,8.10 6.33,11.89 5.06,17.50 10.00,14.56 14.94,17.50 13.67,11.89 17.99,8.10 12.27,7.57%22 fill=%22%23f6c45e%22 stroke=%22%237d5232%22 stroke-width=%221.8%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E");
+}
+.ob-sternliste--dino { color: var(--dino-nacht, #16304a); }
+.ob-sternliste--dino li::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22%3E%3Cpolygon points=%2210.00,2.30 7.73,7.57 2.01,8.10 6.33,11.89 5.06,17.50 10.00,14.56 14.94,17.50 13.67,11.89 17.99,8.10 12.27,7.57%22 fill=%22%23ffd54f%22 stroke=%22%2316304a%22 stroke-width=%221.8%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E");
+}
+
+/* Vorschaukarte: Ausmalseite als weiße Karte mit hartem Schatten, gerade oder um 6 Grad gedreht */
+.ob-karte {
+  display: inline-block;
+  box-sizing: border-box;
+  padding: var(--abstand-xs, 6px);
+  background: var(--papier, #ffffff);
+  border-radius: var(--rund-karte, 9px);
+  box-shadow: var(--schatten-karte, 4px 5px 0 0 #7d5232);
+}
+.ob-karte img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--rund-innen, 5px);
+}
+.ob-karte--links { transform: rotate(-6deg); }
+.ob-karte--rechts { transform: rotate(6deg); }
+.ob-karte--dino { box-shadow: var(--schatten-karte-dino, 4px 5px 0 0 #16304a); }
