@@ -10,7 +10,7 @@ Reines HTML und CSS, ohne Baukasten und ohne Skripte. Die Seiten passen sich der
 | `index.html` | Startseite: beide Bücher, Blick ins Buch, Gratis-Ausmalbild, Anlässe, Fragen von Eltern |
 | `kleine-waldbewohner.html` | Buchseite „Kleine Waldbewohner zum Ausmalen“ in Waldfarben |
 | `dino-freunde.html` | Buchseite „Dino-Freunde zum Ausmalen“ in Dino-Farben (neue Fassung vom 21.12.2026) |
-| `impressum.html` | Platzhalter, muss vor dem Online-Gang ausgefüllt werden |
+| `impressum.html` | Impressum mit Anschrift und E-Mail |
 | `datenschutz.html` | Platzhalter, muss vor dem Online-Gang ausgefüllt werden |
 
 ## Ordner
@@ -29,10 +29,9 @@ Reines HTML und CSS, ohne Baukasten und ohne Skripte. Die Seiten passen sich der
 
 ## Vor dem Online-Gang
 
-1. **Impressum** in `impressum.html` ausfüllen (`[NAME]`, `[ANSCHRIFT]`). Vorher prüfen, ob eine c/o-Anschrift für das Website-Impressum genügt.
+1. **Impressum** ist ausgefüllt, mit derselben c/o-Anschrift wie im Buch. Vorher prüfen, ob eine c/o-Anschrift auch für ein Website-Impressum genügt.
 2. **Datenschutzerklärung** in `datenschutz.html` einsetzen. Darin das Hosting bei GitHub Pages nennen. Die Seite selbst lädt keine Schriften, Skripte oder Bilder von fremden Servern.
-3. **Amazon-Links:** Die Knöpfe „Bei Amazon ansehen“ führen vorerst auf eine Amazon-Suche nach dem Buch. Sobald die Bücher live sind, durch die Produktseiten ersetzen: in `index.html` (zweimal), `kleine-waldbewohner.html` und `dino-freunde.html`, jeweils nach `amazon.de/s?k=` suchen.
-4. **ISBN Dino-Freunde** in `dino-freunde.html` eintragen (Platzhalter `[ISBN AUS KDP]`).
+3. **ISBN Dino-Freunde** in `dino-freunde.html` eintragen (Platzhalter `[ISBN AUS KDP]`).
 
 ## Online stellen mit GitHub Pages
 
