@@ -11,7 +11,7 @@ Reines HTML und CSS, ohne Baukasten und ohne Skripte. Die Seiten passen sich der
 | `kleine-waldbewohner.html` | Buchseite „Kleine Waldbewohner zum Ausmalen“ in Waldfarben |
 | `dino-freunde.html` | Buchseite „Dino-Freunde zum Ausmalen“ in Dino-Farben (neue Fassung vom 21.12.2026) |
 | `impressum.html` | Impressum mit Anschrift und E-Mail |
-| `datenschutz.html` | Platzhalter, muss vor dem Online-Gang ausgefüllt werden |
+| `datenschutz.html` | Datenschutzerklärung (Entwurf, Stand Dezember 2026) |
 
 ## Ordner
 
@@ -29,11 +29,11 @@ Reines HTML und CSS, ohne Baukasten und ohne Skripte. Die Seiten passen sich der
 
 ## Vor dem Online-Gang
 
-**Datenschutzerklärung** in `datenschutz.html` einsetzen. Darin das Hosting bei GitHub Pages nennen. Die Seite selbst lädt keine Schriften, Skripte oder Bilder von fremden Servern.
+**Datenschutzerklärung** in `datenschutz.html` ist ein Entwurf: vor dem Online-Gang prüfen lassen, zum Beispiel mit einem Datenschutz-Generator oder einer Fachperson. Wer Inhalte ergänzt, die Daten verarbeiten (Statistik, eingebettete Videos, Kontaktformular), muss sie dort nachtragen.
 
 ## Online stellen mit GitHub Pages
 
-Erst wenn die Datenschutzerklärung steht:
+Erst wenn die Datenschutzerklärung geprüft ist:
 
 1. Im Repo auf **Settings** und dann links auf **Pages** gehen.
 2. Unter **Build and deployment** bei **Source** „Deploy from a branch“ wählen, dann Branch `main` und Ordner `/ (root)`, und **Save** klicken.
