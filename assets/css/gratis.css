@@ -32,10 +32,13 @@ body.dino .blatt-buch > a img { transform: rotate(3deg); }
 .blatt-buch > div { display: flex; flex-direction: column; align-items: flex-start; gap: var(--abstand-m); }
 .blatt-buch .text-l { max-width: 34em; }
 
-/* die beiden anderen Gratis-Bilder */
-.gratis--zwei { grid-template-columns: repeat(2, minmax(0, 220px)); }
-.gratis--zwei .ob-karte a { display: block; }
+/* die vier anderen Gratis-Bilder */
+.gratis--vier { grid-template-columns: repeat(4, minmax(0, 200px)); gap: clamp(22px, 4vw, 48px); }
+.gratis--vier .ob-karte a { display: block; }
 
+@media (max-width: 860px) and (min-width: 641px) {
+  .gratis--vier { grid-template-columns: repeat(2, minmax(0, 220px)); gap: 44px 56px; }
+}
 @media (max-width: 960px) and (min-width: 641px) {
   .blatt { grid-template-columns: 260px minmax(0, 1fr); }
   .blatt .knopf { padding: 0 16px; }
@@ -59,7 +62,7 @@ body.dino .blatt-buch > a img { transform: rotate(3deg); }
   .blatt-buch-text { grid-column: 1 / -1; }
   .blatt-buch .knopfreihe { gap: 14px; }
   .blatt-buch .knopf { padding: 0 14px; font-size: 17px; }
-  .gratis--zwei { grid-template-columns: minmax(0, 1fr); }
+  .gratis--vier { grid-template-columns: minmax(0, 1fr); gap: 28px; }
 }
 .blatt-buch-titel, .blatt-buch-text { display: flex; flex-direction: column; align-items: flex-start; gap: var(--abstand-m); }
 .blatt-buch-titel { gap: var(--abstand-s); }
