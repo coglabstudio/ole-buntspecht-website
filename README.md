@@ -11,6 +11,9 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 | `capybara-freunde.html` | Buchseite „Capybara-Freunde zum Ausmalen“ in Mandarine und Dunkelgrün (seit 22.12.2026) |
 | `kleine-waldbewohner.html` | Buchseite „Kleine Waldbewohner zum Ausmalen“ in Waldfarben |
 | `dino-freunde.html` | Buchseite „Dino-Freunde zum Ausmalen“ in Dino-Farben (neue Fassung vom 21.12.2026) |
+| `ausmalbild-winter-schneemann.html` | Gratis-Ausmalbild Schneemann, führt zum Waldbuch (seit 22.12.2026) |
+| `ausmalbild-dino-t-rex.html` | Gratis-Ausmalbild T-Rex mit Teddy, führt zum Dino-Buch (seit 22.12.2026) |
+| `ausmalbild-capybara-enten.html` | Gratis-Ausmalbild Enten-Taxi, führt zum Capybara-Buch (seit 22.12.2026) |
 | `impressum.html` | Impressum mit Anschrift und E-Mail |
 | `datenschutz.html` | Datenschutzerklärung (Entwurf, Stand Dezember 2026) |
 
@@ -19,15 +22,17 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 - `assets/css/tokens.css` – Farben, Abstände und Schriften aus dem Markenhandbuch
 - `assets/css/bausteine.css` – Titel, Banderole, Sternliste und Vorschaukarte
 - `assets/css/seite.css` – Seitenaufbau, Knöpfe, Menü, Fußzeile
+- `assets/css/gratis.css` – Aufbau der Seiten `ausmalbild-*.html`, nur dort geladen
 - `assets/fonts/` – Grandstander, Fredoka und Nunito, selbst gehostet (keine Anfragen an Google Fonts)
 - `assets/bilder/` – Logo, Buchcover und Ausmalseiten
 - `assets/bilder/seiten/` – Beispielseiten; die Dateien mit `-bunt` sind digital ausgemalte Beispiele
 - `assets/bilder/vorschau/` – Vorschaubilder für geteilte Links (WhatsApp, Facebook, Pinterest), 1200 × 630
+- `assets/bilder/gratis/` – die Gratis-Blätter als Bild (A4 mit Webadresse und QR-Code), 1240 × 1753 und als `-klein` 620 × 877
 - `assets/js/galerie.js` – Großansicht der Beispielseiten (eigenes kleines Skript, lädt nichts von fremden Servern)
 - `sitemap.xml`, `robots.txt` – Angaben für Suchmaschinen; neue Seiten in der Sitemap ergänzen
-- `downloads/ausmalbild-enten-taxi.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, auf der Startseite und der Capybara-Seite
-- `downloads/ausmalbild-schneemann.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, auf der Startseite und der Waldbuch-Seite
-- `downloads/ausmalbild-t-rex-teddy.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, auf der Startseite und der Dino-Seite
+- `downloads/ausmalbild-enten-taxi.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite, der Capybara-Seite und `ausmalbild-capybara-enten.html`
+- `downloads/ausmalbild-schneemann.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite, der Waldbuch-Seite und `ausmalbild-winter-schneemann.html`
+- `downloads/ausmalbild-t-rex-teddy.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite, der Dino-Seite und `ausmalbild-dino-t-rex.html`
 - `lizenzen/` – Lizenztexte der Schriften (SIL Open Font License)
 
 ## Stile geändert?
@@ -37,6 +42,15 @@ Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20261222`). Na
 ## Neues Buch aufnehmen
 
 Umschlag (`cover/`, 900 × 1165), Beispielseiten (`seiten/`, 760 × 984), Vorschaubild (`vorschau/`, 1200 × 630) und Gratis-PDF anlegen, eine Buchseite nach dem Muster der anderen bauen und das Buch hier eintragen: Startseite (Regal, Buchkarte, Blick ins Buch, Gratis-Bilder), „Auch von Ole Buntspecht“ auf den anderen Buchseiten, Fußzeile aller Seiten, `sitemap.xml`.
+
+## Neues Gratis-Ausmalbild aufnehmen
+
+1. PDF im A4-Format anlegen (`downloads/`), unten mit Webadresse und QR-Code zur Buchseite.
+2. Blatt als Bild ablegen (`assets/bilder/gratis/`, 1240 und 620 Pixel breit) und ein Vorschaubild (`vorschau/`, 1200 × 630).
+3. Seite `ausmalbild-….html` nach dem Muster der anderen bauen. Der Dateiname und der Seitentitel nennen das Wort, nach dem Eltern suchen, zum Beispiel „Ausmalbild Dino“.
+4. Auf der Startseite (Abschnitt „Gratis“) verlinken und in `sitemap.xml` eintragen.
+
+Dateinamen der PDFs und Buchseiten nicht mehr ändern: Die QR-Codes auf gedruckten Blättern zeigen auf die Buchseiten.
 
 ## Ansehen
 
