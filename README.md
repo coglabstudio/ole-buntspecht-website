@@ -1,13 +1,14 @@
 # Ole Buntspecht – Website
 
 Website für die Malbücher von Ole Buntspecht: liebevolle Ausmalbücher für Kinder von 4 bis 8 Jahren.
-Reines HTML und CSS, ohne Baukasten und ohne Skripte. Die Seiten passen sich der Bildschirmbreite an und funktionieren auch auf dem Handy.
+Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten braucht ein kleines eigenes Skript. Die Seiten passen sich der Bildschirmbreite an und funktionieren auch auf dem Handy.
 
 ## Seiten
 
 | Datei | Inhalt |
 | --- | --- |
-| `index.html` | Startseite: beide Bücher, Blick ins Buch, Gratis-Ausmalbilder (eins pro Buch), Anlässe, Fragen von Eltern |
+| `index.html` | Startseite: alle drei Bücher, Blick ins Buch, Gratis-Ausmalbilder (eins pro Buch), Anlässe, Fragen von Eltern |
+| `capybara-freunde.html` | Buchseite „Capybara-Freunde zum Ausmalen“ in Mandarine und Dunkelgrün (seit 22.12.2026) |
 | `kleine-waldbewohner.html` | Buchseite „Kleine Waldbewohner zum Ausmalen“ in Waldfarben |
 | `dino-freunde.html` | Buchseite „Dino-Freunde zum Ausmalen“ in Dino-Farben (neue Fassung vom 21.12.2026) |
 | `impressum.html` | Impressum mit Anschrift und E-Mail |
@@ -24,9 +25,18 @@ Reines HTML und CSS, ohne Baukasten und ohne Skripte. Die Seiten passen sich der
 - `assets/bilder/vorschau/` – Vorschaubilder für geteilte Links (WhatsApp, Facebook, Pinterest), 1200 × 630
 - `assets/js/galerie.js` – Großansicht der Beispielseiten (eigenes kleines Skript, lädt nichts von fremden Servern)
 - `sitemap.xml`, `robots.txt` – Angaben für Suchmaschinen; neue Seiten in der Sitemap ergänzen
+- `downloads/ausmalbild-enten-taxi.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, auf der Startseite und der Capybara-Seite
 - `downloads/ausmalbild-schneemann.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, auf der Startseite und der Waldbuch-Seite
 - `downloads/ausmalbild-t-rex-teddy.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, auf der Startseite und der Dino-Seite
 - `lizenzen/` – Lizenztexte der Schriften (SIL Open Font License)
+
+## Stile geändert?
+
+Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20261222`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
+
+## Neues Buch aufnehmen
+
+Umschlag (`cover/`, 900 × 1165), Beispielseiten (`seiten/`, 760 × 984), Vorschaubild (`vorschau/`, 1200 × 630) und Gratis-PDF anlegen, eine Buchseite nach dem Muster der anderen bauen und das Buch hier eintragen: Startseite (Regal, Buchkarte, Blick ins Buch, Gratis-Bilder), „Auch von Ole Buntspecht“ auf den anderen Buchseiten, Fußzeile aller Seiten, `sitemap.xml`.
 
 ## Ansehen
 

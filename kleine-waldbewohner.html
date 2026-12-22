@@ -39,9 +39,9 @@
 </script>
 <link rel="icon" href="assets/bilder/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/bilder/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/css/tokens.css">
-<link rel="stylesheet" href="assets/css/bausteine.css">
-<link rel="stylesheet" href="assets/css/seite.css">
+<link rel="stylesheet" href="assets/css/tokens.css?v=20261222">
+<link rel="stylesheet" href="assets/css/bausteine.css?v=20261222">
+<link rel="stylesheet" href="assets/css/seite.css?v=20261222">
 <script src="assets/js/galerie.js" defer></script>
 </head>
 <body>
@@ -69,7 +69,7 @@
     <div class="buchkopf">
       <div class="buchkopf-cover"><img src="assets/bilder/cover/kleine-waldbewohner.jpg" width="900" height="1165" alt="Buchumschlag: Kleine Waldbewohner zum Ausmalen"></div>
       <div class="buchkopf-titel">
-        <h1 class="ob-titel titel-xl" style="font-size: clamp(44px, 6.4vw, 76px)"><span>Kleine</span><span>Waldbewohner</span></h1>
+        <h1 class="ob-titel titel-xl" style="font-size: clamp(min(44px, 12.3vw), 6.4vw, 76px)"><span>Kleine</span><span>Waldbewohner</span></h1>
         <p class="ob-titel ob-titel--creme" style="font-size: clamp(28px, 4vw, 50px)">zum Ausmalen</p>
         <div class="ob-banderole"><span class="banderole-text" style="font-size: 24px; white-space: normal"><span class="nur-breit">50 liebevolle Motive </span>für Kinder von 4&nbsp;bis&nbsp;8&nbsp;Jahren</span></div>
       </div>
@@ -187,17 +187,24 @@
 <section style="padding: clamp(48px, 6vw, 88px) 0">
   <div class="wrap">
     <p class="einleitung" style="text-align: center; font-size: clamp(20px, 2.2vw, 27px); color: var(--rinde-dunkel)">Auch von Ole Buntspecht</p>
-    <article style="margin-top: var(--abstand-l); display: flex; flex-wrap: wrap; align-items: center; gap: var(--abstand-xl); padding: clamp(24px, 3vw, 40px) clamp(24px, 4vw, 56px); background: var(--dino-himmel); border-radius: var(--rund-urkunde)">
-      <img src="assets/bilder/cover/dino-freunde.jpg" alt="Buchumschlag: Dino-Freunde zum Ausmalen" style="display: block; flex: 0 0 auto; width: 180px; height: auto; margin: 0 auto; border-radius: 4px; box-shadow: 6px 8px 0 0 var(--dino-nacht); transform: rotate(3deg)">
-      <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: var(--abstand-m)">
-        <div style="display: flex; flex-direction: column; gap: var(--abstand-s)">
-          <h2 class="ob-titel ob-titel--dino" style="font-size: clamp(40px, 4.4vw, 56px)">Dino-Freunde</h2>
-          <p class="ob-titel ob-titel--dino ob-titel--creme" style="font-size: 32px">zum Ausmalen</p>
+    <div class="auch">
+      <article class="auch-buch auch-buch--capy">
+        <a href="capybara-freunde.html" tabindex="-1" aria-hidden="true"><img loading="lazy" width="900" height="1165" src="assets/bilder/cover/capybara-freunde.jpg" alt=""><span class="neu">Neu</span></a>
+        <div>
+          <h2 class="ob-titel ob-titel--capy"><span>Capybara-</span><span>Freunde</span></h2>
+          <p class="text-l">50 gemütliche Abenteuer mit dem Capybara und seinen 20 Tierfreunden.</p>
+          <a class="knopf knopf--capy" href="capybara-freunde.html" aria-label="Zum Buch: Capybara-Freunde">Zum Buch</a>
         </div>
-        <p class="text-l" style="max-width: 32em; color: var(--dino-nacht)">Freundliche Dinos statt gruseliger Monster: 50 fröhliche Dino-Abenteuer warten auf bunte Stifte.</p>
-        <a class="knopf" href="dino-freunde.html" style="background: var(--dino-gelb); color: var(--dino-nacht); border-color: var(--dino-nacht); box-shadow: var(--schatten-karte-dino)">Zu den Dino-Freunden</a>
-      </div>
-    </article>
+      </article>
+      <article class="auch-buch auch-buch--dino">
+        <a href="dino-freunde.html" tabindex="-1" aria-hidden="true"><img loading="lazy" width="900" height="1165" src="assets/bilder/cover/dino-freunde.jpg" alt=""></a>
+        <div>
+          <h2 class="ob-titel ob-titel--dino"><span>Dino-</span><span>Freunde</span></h2>
+          <p class="text-l">50 fröhliche Abenteuer mit freundlichen Dinos.</p>
+          <a class="knopf knopf--dino" href="dino-freunde.html" aria-label="Zum Buch: Dino-Freunde">Zum Buch</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 </main>
@@ -212,6 +219,7 @@
       <div style="flex: 1 1 150px">
         <p class="einleitung" style="font-size: 18px">Bücher</p>
         <ul class="text" style="list-style: none; padding: 0; margin-top: var(--abstand-s); display: flex; flex-direction: column; gap: 6px">
+          <li><a href="capybara-freunde.html">Capybara-Freunde</a></li>
           <li><a href="kleine-waldbewohner.html">Kleine Waldbewohner</a></li>
           <li><a href="dino-freunde.html">Dino-Freunde</a></li>
         </ul>

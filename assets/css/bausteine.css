@@ -30,6 +30,16 @@
     0 .085em 0 var(--dino-nacht, #16304a);
 }
 .ob-titel--dino.ob-titel--creme { color: var(--papier, #ffffff); }
+.ob-titel--capy {
+  color: var(--capy-mandarine, #f9a03f);
+  -webkit-text-stroke-color: var(--capy-gruen, #1f4d3a);
+  text-shadow:
+    0 .05em 0 var(--capy-gruen, #1f4d3a),
+    .035em .05em 0 var(--capy-gruen, #1f4d3a),
+    -.035em .05em 0 var(--capy-gruen, #1f4d3a),
+    0 .085em 0 var(--capy-gruen, #1f4d3a);
+}
+.ob-titel--capy.ob-titel--creme { color: var(--creme, #fff7e8); }
 
 /* Banderole: rotes Band mit Schwalbenschwanz-Enden (Enden 40 px breit, 14 px unter dem Band, 5 px tiefer, Kerbe 11 px) */
 .ob-banderole {
@@ -89,6 +99,10 @@
 .ob-sternliste--dino li::before {
   background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22%3E%3Cpolygon points=%2210.00,2.30 7.73,7.57 2.01,8.10 6.33,11.89 5.06,17.50 10.00,14.56 14.94,17.50 13.67,11.89 17.99,8.10 12.27,7.57%22 fill=%22%23ffd54f%22 stroke=%22%2316304a%22 stroke-width=%221.8%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E");
 }
+.ob-sternliste--capy { color: var(--capy-gruen, #1f4d3a); }
+.ob-sternliste--capy li::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22%3E%3Cpolygon points=%2210.00,2.30 7.73,7.57 2.01,8.10 6.33,11.89 5.06,17.50 10.00,14.56 14.94,17.50 13.67,11.89 17.99,8.10 12.27,7.57%22 fill=%22%23f9a03f%22 stroke=%22%231f4d3a%22 stroke-width=%221.8%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E");
+}
 
 /* Vorschaukarte: Ausmalseite als weiße Karte mit hartem Schatten, gerade oder um 6 Grad gedreht */
 .ob-karte {
@@ -108,3 +122,4 @@
 .ob-karte--links { transform: rotate(-6deg); }
 .ob-karte--rechts { transform: rotate(6deg); }
 .ob-karte--dino { box-shadow: var(--schatten-karte-dino, 4px 5px 0 0 #16304a); }
+.ob-karte--capy { box-shadow: var(--schatten-karte-capy, 4px 5px 0 0 #1f4d3a); }
