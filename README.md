@@ -54,7 +54,7 @@ Umschlag (`cover/`, 900 × 1165), Beispielseiten (`seiten/`, 760 × 984), Vorsch
 3. Seite `ausmalbild-….html` nach dem Muster der anderen bauen. Der Dateiname und der Seitentitel nennen das Wort, nach dem Eltern suchen, zum Beispiel „Ausmalbild Dino“.
 4. Auf der Startseite (Abschnitt „Gratis“) und unter „Auch gratis zum Ausdrucken“ auf den anderen `ausmalbild-*.html` verlinken, die Zahlen in den Überschriften anpassen und die Seite in `sitemap.xml` eintragen.
 
-Dateinamen der PDFs und Buchseiten nicht mehr ändern: Die QR-Codes auf gedruckten Blättern zeigen auf die Buchseiten.
+Dateinamen der PDFs, der Buchseiten und der Seiten `ausmalbild-*.html` nicht mehr ändern: Die QR-Codes auf gedruckten Blättern zeigen auf die Buchseiten. Die Pins auf Pinterest führen mit Link und QR-Code auf die Seiten `ausmalbild-*.html`, und das Bild eines veröffentlichten Pins lässt sich nicht mehr austauschen.
 
 ## Ansehen
 
