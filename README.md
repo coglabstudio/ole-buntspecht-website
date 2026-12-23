@@ -96,5 +96,6 @@ Das Repo ist öffentlich: Alles, was hier liegt, kann jeder sehen. Private Daten
 
 - Die Ausmalmotive und Titelbilder sind mit KI gestaltet und nachbearbeitet.
 - `index.html`: Die Zeile `p:domain_verify` im Kopf verbindet die Website mit dem Pinterest-Profil `olebuntspecht`. Beim Überarbeiten stehen lassen.
+- `index.html`: Die Zeile `google-site-verification` im Kopf bestätigt die Website bei der Google Search Console. Auch sie muss stehen bleiben, sonst endet der Zugriff auf die Auswertung.
 - Schriften: Grandstander, Fredoka und Nunito unter der SIL Open Font License, Lizenztexte in `lizenzen/`.
 - Der Entwurf stammt von der Design-Fläche „Ole Buntspecht – Website-Entwurf“ und folgt dem Markenhandbuch „Ole Buntspecht“.
