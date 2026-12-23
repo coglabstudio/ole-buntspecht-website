@@ -161,10 +161,13 @@ a.gross:hover .ob-karte { transform: rotate(0) scale(1.03); }
 .gratis .ob-karte--links { transform: rotate(-3deg); }
 .gratis .ob-karte--rechts { transform: rotate(3deg); }
 .gratis .knopf { margin-top: auto; }
-/* mehr als drei Bilder: drei je Reihe, die letzte Reihe steht in der Mitte */
+/* mehr als drei Bilder: drei je Reihe, ab 1000 Pixeln Breite vier; die letzte Reihe steht in der Mitte */
 @media (min-width: 641px) {
-  .gratis--viele { --luecke: clamp(22px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: 44px var(--luecke); width: 100%; max-width: calc(720px + 2 * var(--luecke)); }
-  .gratis--viele figure { flex: 0 0 min(240px, calc((100% - 2 * var(--luecke)) / 3 - .1px)); }
+  .gratis--viele { --je: 3; --luecke: clamp(22px, 5vw, 56px); display: flex; flex-wrap: wrap; gap: 44px var(--luecke); width: 100%; max-width: calc(var(--je) * 240px + (var(--je) - 1) * var(--luecke)); }
+  .gratis--viele figure { flex: 0 0 min(240px, calc((100% - (var(--je) - 1) * var(--luecke)) / var(--je) - .1px)); }
+}
+@media (min-width: 1000px) {
+  .gratis--viele { --je: 4; --luecke: clamp(28px, 4vw, 48px); }
 }
 
 /* Buchseiten oben */

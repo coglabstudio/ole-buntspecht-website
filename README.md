@@ -7,7 +7,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 
 | Datei | Inhalt |
 | --- | --- |
-| `index.html` | Startseite: alle drei Bücher, Blick ins Buch, fünf Gratis-Ausmalbilder (drei aus dem Waldbuch, je eins aus den beiden anderen), Anlässe, Fragen von Eltern |
+| `index.html` | Startseite: alle drei Bücher, Blick ins Buch, sieben Gratis-Ausmalbilder (drei aus dem Waldbuch, je zwei aus den beiden anderen), Anlässe, Fragen von Eltern |
 | `capybara-freunde.html` | Buchseite „Capybara-Freunde zum Ausmalen“ in Mandarine und Dunkelgrün (seit 22.12.2026) |
 | `kleine-waldbewohner.html` | Buchseite „Kleine Waldbewohner zum Ausmalen“ in Waldfarben |
 | `dino-freunde.html` | Buchseite „Dino-Freunde zum Ausmalen“ in Dino-Farben (neue Fassung vom 21.12.2026) |
@@ -16,6 +16,8 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 | `ausmalbild-igel-winterschlaf.html` | Gratis-Ausmalbild Igel im Winterschlaf, führt zum Waldbuch (seit 22.12.2026) |
 | `ausmalbild-dino-t-rex.html` | Gratis-Ausmalbild T-Rex mit Teddy, führt zum Dino-Buch (seit 22.12.2026) |
 | `ausmalbild-capybara-enten.html` | Gratis-Ausmalbild Enten-Taxi, führt zum Capybara-Buch (seit 22.12.2026) |
+| `ausmalbild-fasching.html` | Gratis-Ausmalbild „Verkleiden macht Spaß“ für Fasching und Karneval, führt zum Capybara-Buch (seit 23.12.2026) |
+| `ausmalbild-pirat.html` | Gratis-Ausmalbild Piraten-Dino, führt zum Dino-Buch (seit 23.12.2026) |
 | `impressum.html` | Impressum mit Anschrift und E-Mail |
 | `datenschutz.html` | Datenschutzerklärung (Entwurf, Stand Dezember 2026) |
 
@@ -37,11 +39,13 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 - `downloads/ausmalbild-voegel-im-winter.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-voegel-im-winter.html`
 - `downloads/ausmalbild-igel-winterschlaf.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-igel-winterschlaf.html`
 - `downloads/ausmalbild-t-rex-teddy.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite, der Dino-Seite und `ausmalbild-dino-t-rex.html`
+- `downloads/ausmalbild-fasching.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite und `ausmalbild-fasching.html`
+- `downloads/ausmalbild-pirat.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite und `ausmalbild-pirat.html`
 - `lizenzen/` – Lizenztexte der Schriften (SIL Open Font License)
 
 ## Stile geändert?
 
-Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20261223`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
+Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20261224`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
 
 ## Neues Buch aufnehmen
 
@@ -52,7 +56,7 @@ Umschlag (`cover/`, 900 × 1165), Beispielseiten (`seiten/`, 760 × 984), Vorsch
 1. PDF im A4-Format anlegen (`downloads/`), unten mit Webadresse und QR-Code zur Buchseite.
 2. Blatt als Bild ablegen (`assets/bilder/gratis/`, 1240 und 620 Pixel breit) und ein Vorschaubild (`vorschau/`, 1200 × 630).
 3. Seite `ausmalbild-….html` nach dem Muster der anderen bauen. Der Dateiname und der Seitentitel nennen das Wort, nach dem Eltern suchen, zum Beispiel „Ausmalbild Dino“.
-4. Auf der Startseite (Abschnitt „Gratis“) und unter „Auch gratis zum Ausdrucken“ auf den anderen `ausmalbild-*.html` verlinken, die Zahlen in den Überschriften anpassen und die Seite in `sitemap.xml` eintragen.
+4. Auf der Startseite (Abschnitt „Gratis“) verlinken und dort die Zahl in der Überschrift anpassen. Unter „Auch gratis zum Ausdrucken“ zeigt jede Seite `ausmalbild-*.html` vier andere Bilder: das neue auf passenden Seiten gegen ein älteres tauschen. Die Seite in `sitemap.xml` eintragen.
 
 Dateinamen der PDFs, der Buchseiten und der Seiten `ausmalbild-*.html` nicht mehr ändern: Die QR-Codes auf gedruckten Blättern zeigen auf die Buchseiten. Die Pins auf Pinterest führen mit Link und QR-Code auf die Seiten `ausmalbild-*.html`, und das Bild eines veröffentlichten Pins lässt sich nicht mehr austauschen.
 
