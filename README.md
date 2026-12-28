@@ -7,7 +7,8 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 
 | Datei | Inhalt |
 | --- | --- |
-| `index.html` | Startseite: alle drei Bücher, Blick ins Buch, sieben Gratis-Ausmalbilder (drei aus dem Waldbuch, je zwei aus den beiden anderen), Anlässe, Fragen von Eltern |
+| `index.html` | Startseite: alle vier Bücher, Blick ins Buch, acht Gratis-Ausmalbilder (drei aus dem Waldbuch, je zwei aus dem Dino- und dem Capybara-Buch, eins aus dem Dackel-Buch), Anlässe, Fragen von Eltern |
+| `dackel-freunde.html` | Buchseite „Dackel-Freunde zum Ausmalen“ in Türkis, Nachtblau und Sand |
 | `capybara-freunde.html` | Buchseite „Capybara-Freunde zum Ausmalen“ in Mandarine und Dunkelgrün (seit 22.12.2026) |
 | `kleine-waldbewohner.html` | Buchseite „Kleine Waldbewohner zum Ausmalen“ in Waldfarben |
 | `dino-freunde.html` | Buchseite „Dino-Freunde zum Ausmalen“ in Dino-Farben (neue Fassung vom 21.12.2026) |
@@ -18,6 +19,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 | `ausmalbild-capybara-enten.html` | Gratis-Ausmalbild Enten-Taxi, führt zum Capybara-Buch (seit 22.12.2026) |
 | `ausmalbild-fasching.html` | Gratis-Ausmalbild „Verkleiden macht Spaß“ für Fasching und Karneval, führt zum Capybara-Buch (seit 23.12.2026) |
 | `ausmalbild-pirat.html` | Gratis-Ausmalbild Piraten-Dino, führt zum Dino-Buch (seit 23.12.2026) |
+| `ausmalbild-dackel.html` | Gratis-Ausmalbild Dackel im Regen, führt zum Dackel-Buch |
 | `impressum.html` | Impressum mit Anschrift und E-Mail |
 | `datenschutz.html` | Datenschutzerklärung (Entwurf, Stand Dezember 2026) |
 
@@ -41,11 +43,12 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 - `downloads/ausmalbild-t-rex-teddy.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite, der Dino-Seite und `ausmalbild-dino-t-rex.html`
 - `downloads/ausmalbild-fasching.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite und `ausmalbild-fasching.html`
 - `downloads/ausmalbild-pirat.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite und `ausmalbild-pirat.html`
+- `downloads/ausmalbild-dackel.pdf` – Gratis-Ausmalbild (A4) aus dem Dackel-Buch, verlinkt auf der Startseite, der Dackel-Seite und `ausmalbild-dackel.html`
 - `lizenzen/` – Lizenztexte der Schriften (SIL Open Font License)
 
 ## Stile geändert?
 
-Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20261224`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
+Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20261228`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
 
 ## Neues Buch aufnehmen
 

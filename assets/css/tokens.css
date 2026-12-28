@@ -16,6 +16,9 @@
   --capy-mandarine: #f9a03f; /* Nur Capybara-Buch: Titelfüllung und Sterne, immer mit Kontur `capy-gruen`. */
   --capy-gruen: #1f4d3a; /* Nur Capybara-Buch: Titelkontur, Text und Kartenschatten; Text auf `capy-wiese` (7,7:1), `creme` (9,0:1) und `papier` (9,6:1). */
   --capy-wiese: #d8ecd0; /* Nur Capybara-Buch: Grund von Kopfbereich und Textflächen auf der Website. */
+  --dackel-tuerkis: #2fb4a6; /* Nur Dackel-Buch: Titelfüllung und Sterne, immer mit Kontur `dackel-nacht`. */
+  --dackel-nacht: #1c3b4a; /* Nur Dackel-Buch: Titelkontur, Text und Kartenschatten; Text auf `dackel-sand` (9,8:1), `creme` (11,1:1) und `papier` (11,8:1). */
+  --dackel-sand: #fbe7d0; /* Nur Dackel-Buch: Grund von Kopfbereich und Textflächen auf der Website. */
   --logo-rot: #e12021; /* Nur im Logo: Kappe des Spechts. Nicht als Fläche oder Akzent verwenden. */
   --logo-gelb: #f5c029; /* Nur im Logo: Buntstift. */
   --logo-orange: #e69c3c; /* Nur im Logo: angespitztes Holz des Buntstifts. */
@@ -26,6 +29,7 @@
   --schatten-karte: 4px 5px 0 0 #7d5232; /* Harter Schatten der Vorschaukarten im Waldbuch (Farbe `rinde`), ohne Unschärfe. */
   --schatten-karte-dino: 4px 5px 0 0 #16304a; /* Harter Schatten der Vorschaukarten im Dino-Buch (Farbe `dino-nacht`). */
   --schatten-karte-capy: 4px 5px 0 0 #1f4d3a; /* Harter Schatten der Vorschaukarten im Capybara-Buch (Farbe `capy-gruen`). */
+  --schatten-karte-dackel: 4px 5px 0 0 #1c3b4a; /* Harter Schatten der Vorschaukarten im Dackel-Buch (Farbe `dackel-nacht`). */
 }
 :root {
   --abstand-xs: 6px; /* Weißer Rand der Vorschaukarten um das Bild (6 pt). */

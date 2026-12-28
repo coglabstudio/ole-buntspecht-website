@@ -60,6 +60,9 @@ body.dino main a:hover { text-decoration-thickness: 3px; }
 /* Capybara-Seite: Links im Inhalt in capy-gruen */
 body.capy main a { color: #1f4d3a; }
 body.capy main a:hover { text-decoration-thickness: 3px; }
+/* Dackel-Seite: Links im Inhalt in dackel-nacht */
+body.dackel main a { color: #1c3b4a; }
+body.dackel main a:hover { text-decoration-thickness: 3px; }
 
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
@@ -73,9 +76,12 @@ body.capy main a:hover { text-decoration-thickness: 3px; }
 .knopf--papier-dino { background: #ffffff; color: #16304a; border-color: #16304a; box-shadow: 4px 5px 0 0 #16304a; }
 .knopf--capy { background: #f9a03f; color: #1b4232; border-color: #1f4d3a; box-shadow: 4px 5px 0 0 #1f4d3a; }
 .knopf--papier-capy { background: #ffffff; color: #1f4d3a; border-color: #1f4d3a; box-shadow: 4px 5px 0 0 #1f4d3a; }
-body.dino main a.knopf--wald, body.capy main a.knopf--wald { color: #5a3920; }
-body.capy main a.knopf--dino { color: #16304a; }
-body.dino main a.knopf--capy, body.capy main a.knopf--capy { color: #1b4232; }
+.knopf--dackel { background: #2fb4a6; color: #122c38; border-color: #1c3b4a; box-shadow: 4px 5px 0 0 #1c3b4a; }
+.knopf--papier-dackel { background: #ffffff; color: #1c3b4a; border-color: #1c3b4a; box-shadow: 4px 5px 0 0 #1c3b4a; }
+body.dino main a.knopf--wald, body.capy main a.knopf--wald, body.dackel main a.knopf--wald { color: #5a3920; }
+body.capy main a.knopf--dino, body.dackel main a.knopf--dino { color: #16304a; }
+body.dino main a.knopf--capy, body.capy main a.knopf--capy, body.dackel main a.knopf--capy { color: #1b4232; }
+body.dino main a.knopf--dackel, body.capy main a.knopf--dackel, body.dackel main a.knopf--dackel { color: #122c38; }
 .knopfreihe { display: flex; flex-wrap: wrap; gap: var(--abstand-m); }
 
 /* Kopfzeile */
@@ -91,12 +97,12 @@ body.dino main a.knopf--capy, body.capy main a.knopf--capy { color: #1b4232; }
 .start-text { grid-area: text; align-self: start; display: flex; flex-direction: column; align-items: flex-start; gap: var(--abstand-m); }
 .start-text .knopfreihe { gap: 16px; }
 .start-text .knopf { padding: 0 18px; }
-.regal { grid-area: regal; position: relative; overflow: hidden; align-self: center; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; padding: 40px 30px 36px; background: #c5e4ee; border-radius: 20px; }
+.regal { grid-area: regal; position: relative; overflow: hidden; align-self: center; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; padding: 40px 24px 36px; background: #c5e4ee; border-radius: 20px; }
 .regal > svg { position: absolute; left: 0; top: 0; }
 .regal-buch { position: relative; display: flex; flex-direction: column; align-items: center; gap: 26px; }
 .regal-buch > a:first-child { position: relative; display: block; }
 .regal-buch img { display: block; width: 100%; height: auto; border-radius: 4px; box-shadow: 6px 8px 0 0 #7d5232; }
-.regal-buch .knopf { padding: 0 16px; font-size: 17px; white-space: nowrap; }
+.regal-buch .knopf { padding: 0 12px; font-size: 17px; white-space: nowrap; }
 
 /* Aufkleber „Neu“ auf dem Umschlag des neuesten Buchs */
 .neu { position: absolute; top: -26px; left: -14px; z-index: 1; padding: 3px 12px; background: #ef5350; color: #ffffff; border: 3px solid #ffffff; border-radius: 999px; box-shadow: 2px 3px 0 0 #c63434; font: 700 19px/1.2 Fredoka, Nunito, system-ui, sans-serif; transform: rotate(-8deg); }
@@ -114,14 +120,16 @@ body.dino main a.knopf--capy, body.capy main a.knopf--capy { color: #1b4232; }
 .buchkarte { display: grid; grid-template-columns: 190px minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; column-gap: 28px; row-gap: var(--abstand-m); padding: clamp(20px, 3vw, 36px); background: #c5e4ee; border-radius: 20px; }
 .buchkarte--dino { background: #c4e8fa; color: #16304a; }
 .buchkarte--capy { background: #d8ecd0; color: #1f4d3a; }
+.buchkarte--dackel { background: #fbe7d0; color: #1c3b4a; }
 .buchkarte > a:first-child { position: relative; align-self: center; }
 .buchkarte > a img { display: block; width: 100%; height: auto; border-radius: 4px; box-shadow: 6px 8px 0 0 #7d5232; transform: rotate(-3deg); }
 .buchkarte--dino > a img { box-shadow: 6px 8px 0 0 #16304a; transform: rotate(3deg); }
-.buchkarte--capy > a img { box-shadow: 6px 8px 0 0 #1f4d3a; }
+.buchkarte--capy > a img { box-shadow: 6px 8px 0 0 #1f4d3a; transform: rotate(3deg); }
+.buchkarte--dackel > a img { box-shadow: 6px 8px 0 0 #1c3b4a; }
 .buchkarte > .buchtitel { align-self: center; display: flex; flex-direction: column; gap: var(--abstand-s); }
 .buchkarte > :nth-child(n+3) { grid-column: 1 / -1; }
 .buchtitel h3 { font-size: clamp(26px, 3.1vw, 40px); }
-.buchkarte--dino .buchtitel h3 { font-size: clamp(38px, 4.4vw, 58px); }
+.buchkarte--dino .buchtitel h3, .buchkarte--dackel .buchtitel h3 { font-size: clamp(38px, 4.4vw, 58px); }
 .buchkarte--capy .buchtitel h3 { font-size: clamp(34px, 4vw, 52px); }
 .buchtitel .ob-titel--creme { font-size: clamp(22px, 2.2vw, 28px); }
 .preis { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
@@ -176,6 +184,7 @@ a.gross:hover .ob-karte { transform: rotate(0) scale(1.03); }
 .buchkopf-cover img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 8px 10px 0 0 #7d5232; transform: rotate(-2deg); }
 body.dino .buchkopf-cover img { box-shadow: 8px 10px 0 0 #16304a; transform: rotate(2deg); }
 body.capy .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1f4d3a; }
+body.dackel .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1c3b4a; }
 .buchkopf-titel { grid-area: titel; align-self: end; display: flex; flex-direction: column; align-items: flex-start; gap: var(--abstand-s); }
 .buchkopf-titel .ob-banderole { margin-top: var(--abstand-s); }
 .buchkopf-text { grid-area: text; }
@@ -187,44 +196,47 @@ body.capy .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1f4d3a; }
 .auch-buch { display: grid; grid-template-columns: 150px minmax(0, 1fr); align-items: center; gap: 32px; padding: clamp(24px, 3vw, 36px); background: #c5e4ee; color: #5a3920; border-radius: 20px; }
 .auch-buch--dino { background: #c4e8fa; color: #16304a; }
 .auch-buch--capy { background: #d8ecd0; color: #1f4d3a; }
+.auch-buch--dackel { background: #fbe7d0; color: #1c3b4a; }
 .auch-buch > a { position: relative; display: block; }
 .auch-buch > a img { display: block; width: 100%; height: auto; border-radius: 4px; box-shadow: 6px 8px 0 0 #7d5232; transform: rotate(-3deg); }
 .auch-buch--dino > a img { box-shadow: 6px 8px 0 0 #16304a; transform: rotate(3deg); }
 .auch-buch--capy > a img { box-shadow: 6px 8px 0 0 #1f4d3a; }
+.auch-buch--dackel > a img { box-shadow: 6px 8px 0 0 #1c3b4a; }
 .auch-buch > div { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
 .auch-buch h2 { font-size: min(38px, calc((50vw - 292px) / 7.1)); }
-.auch-buch--dino h2 { font-size: min(54px, calc((50vw - 292px) / 4.1)); }
+.auch-buch--dino h2, .auch-buch--dackel h2 { font-size: min(54px, calc((50vw - 292px) / 4.1)); }
 .auch-buch--capy h2 { font-size: min(48px, calc((50vw - 292px) / 5.4)); }
 
 .nur-schmal { display: none; }
 
-/* am Computer: drei Buchkarten nebeneinander, gleiche Zeilen auf gleicher Höhe */
+/* am Computer: vier Buchkarten als 2 × 2, gleiche Zeilen auf gleicher Höhe; „Auch von Ole“ zu dritt nebeneinander */
 @media (min-width: 1001px) {
-  .buecher { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
-  .buchkarte { grid-row: span 5; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr auto auto; row-gap: 22px; justify-items: center; padding: 36px 28px 32px; text-align: center; }
+  .start { grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); }
+  .regal { grid-template-columns: repeat(2, minmax(0, 170px)); justify-content: center; gap: 28px clamp(36px, 4vw, 52px); padding: 38px 30px 30px; }
+  .regal-buch { gap: 22px; }
+  .buchkarte { grid-row: span 4; }
   @supports (grid-template-rows: subgrid) { .buchkarte { grid-template-rows: subgrid; } }
-  .buchkarte > a:first-child { width: 210px; }
-  .buchkarte > .buchtitel { align-items: center; margin-top: 8px; }
-  .buchtitel h3 { font-size: 38px; }
-  .buchkarte--dino .buchtitel h3 { font-size: 50px; }
-  .buchkarte--capy .buchtitel h3 { font-size: 46px; }
-  .buchkarte .text-l { text-wrap: balance; }
-  .buchkarte .preis { justify-content: center; }
-  .buchkarte .knopfreihe { flex-direction: column; align-self: end; width: 100%; gap: 16px; }
-  /* Blick ins Buch: Linienseite hinten, ausgemalte Seite vorne */
-  .paare { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px; }
-  .paare .paar { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0; }
-  .paare .paar figure:first-child { grid-area: 1 / 1 / 2 / 8; }
-  .paare .paar figure:last-child { grid-area: 1 / 6 / 2 / 13; position: relative; z-index: 1; margin-top: 34px; }
-  .paare .paar figure:first-child figcaption { padding-right: 28%; }
+  .buchtitel h3 { font-size: min(35px, calc((44vw - 266px) / 7.1)); }
+  .buchkarte--dino .buchtitel h3, .buchkarte--dackel .buchtitel h3 { font-size: min(58px, calc((44vw - 266px) / 4.1)); }
+  .buchkarte--capy .buchtitel h3 { font-size: min(46px, calc((44vw - 266px) / 5.4)); }
+  .buchkarte .knopfreihe { align-self: end; }
+  .paare { gap: 56px 72px; }
+  .auch { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+  .auch-buch { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; justify-items: center; gap: 30px; text-align: center; }
+  .auch-buch > a { width: 170px; }
+  .auch-buch > div { align-items: center; align-self: stretch; }
+  .auch-buch .knopf { margin-top: auto; }
+  .auch-buch h2 { font-size: 38px; }
+  .auch-buch--dino h2, .auch-buch--dackel h2 { font-size: 50px; }
+  .auch-buch--capy h2 { font-size: 46px; }
 }
 @media (max-width: 1000px) {
   .buchtitel h3 { font-size: 40px; }
-  .buchkarte--dino .buchtitel h3 { font-size: 58px; }
+  .buchkarte--dino .buchtitel h3, .buchkarte--dackel .buchtitel h3 { font-size: 58px; }
   .buchkarte--capy .buchtitel h3 { font-size: 52px; }
   .auch { grid-template-columns: minmax(0, 1fr); }
   .auch-buch h2 { font-size: 38px; }
-  .auch-buch--dino h2 { font-size: 54px; }
+  .auch-buch--dino h2, .auch-buch--dackel h2 { font-size: 54px; }
   .auch-buch--capy h2 { font-size: 48px; }
   .start { grid-template-columns: minmax(0, 1fr); grid-template-areas: "titel" "regal" "text"; }
   .regal { width: 100%; max-width: 660px; justify-self: center; }
@@ -248,11 +260,11 @@ body.capy .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1f4d3a; }
   .start-titel { gap: 14px; }
   .start-titel .einleitung { display: none; }
   .ob-banderole > .banderole-text { font-size: 18px !important; font-weight: 700; padding-left: .9em; padding-right: .9em; }
-  /* Regal bis an den Bildschirmrand, damit drei Umschläge gut zu sehen sind */
-  .regal { width: auto; justify-self: stretch; margin: 0 calc(-1 * clamp(20px, 4vw, 32px)); gap: 14px; padding: 36px 16px 22px; border-radius: 0; }
+  /* Regal bis an den Bildschirmrand, zwei Umschläge je Reihe */
+  .regal { width: auto; justify-self: stretch; margin: 0 calc(-1 * clamp(20px, 4vw, 32px)); grid-template-columns: repeat(2, minmax(0, 165px)); justify-content: center; gap: 30px 34px; padding: 34px 20px 26px; border-radius: 0; }
   .regal-buch { gap: 18px; }
   .regal-buch img { box-shadow: 4px 6px 0 0 #7d5232; }
-  .regal-buch .knopf { width: 100%; padding: 0 2px; font-size: 16px; }
+  .regal-buch .knopf { width: 100%; padding: 0 2px; font-size: 17px; }
   .neu { top: -27px; left: -9px; padding: 1px 9px; }
   .zeichen, .zeichen--hoch { grid-template-columns: 1fr; gap: 12px; padding: 20px; background: #ffffff; border-radius: 12px; box-shadow: 4px 5px 0 0 #7d5232; }
   .zeichen--hoch { background: #fff7e8; }
@@ -264,10 +276,10 @@ body.capy .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1f4d3a; }
   .auch-buch { grid-template-columns: 104px minmax(0, 1fr); gap: 22px; }
   .auch-buch > div { gap: 14px; }
   .auch-buch h2 { font-size: min(30px, calc((100vw - 214px) / 7.1)); }
-  .auch-buch--dino h2 { font-size: min(44px, calc((100vw - 214px) / 4.1)); }
+  .auch-buch--dino h2, .auch-buch--dackel h2 { font-size: min(44px, calc((100vw - 214px) / 4.1)); }
   .auch-buch--capy h2 { font-size: min(38px, calc((100vw - 214px) / 5.4)); }
   .buchtitel h3 { font-size: min(32px, calc((100vw - 202px) / 7.1)); }
-  .buchkarte--dino .buchtitel h3 { font-size: min(42px, calc((100vw - 202px) / 4.1)); }
+  .buchkarte--dino .buchtitel h3, .buchkarte--dackel .buchtitel h3 { font-size: min(42px, calc((100vw - 202px) / 4.1)); }
   .buchkarte--capy .buchtitel h3 { font-size: min(38px, calc((100vw - 202px) / 5.4)); }
   .paar { gap: 18px; }
   .paar figcaption { margin-top: 14px; }
@@ -276,6 +288,7 @@ body.capy .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1f4d3a; }
   .galerie .ob-karte { padding: 3px; box-shadow: 3px 4px 0 0 #7d5232; }
   body.dino .galerie .ob-karte { box-shadow: 3px 4px 0 0 #16304a; }
   body.capy .galerie .ob-karte { box-shadow: 3px 4px 0 0 #1f4d3a; }
+  body.dackel .galerie .ob-karte { box-shadow: 3px 4px 0 0 #1c3b4a; }
   /* Gratis-Bilder als Liste: Bild links, Satz und Knopf rechts */
   .gratis { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .gratis figure { display: grid; grid-template-columns: 124px minmax(0, 1fr); grid-template-rows: 1fr 1fr; column-gap: 24px; row-gap: 14px; text-align: left; }
@@ -308,18 +321,17 @@ body.capy .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1f4d3a; }
 }
 @media (max-width: 380px) {
   .menue a { padding: 0 7px; font-size: 16px; }
-  .regal { gap: 10px; padding-left: 12px; padding-right: 12px; }
-  .regal-buch .knopf { font-size: 15px; }
+  .regal { gap: 28px 26px; }
 }
 @media (max-width: 370px) {
   .buchkarte { grid-template-columns: 84px minmax(0, 1fr); }
   .buchkarte .knopf { padding: 0 10px; font-size: 16px; }
   .buchtitel h3 { font-size: calc((100vw - 182px) / 7.1); }
-  .buchkarte--dino .buchtitel h3 { font-size: min(38px, calc((100vw - 182px) / 4.1)); }
+  .buchkarte--dino .buchtitel h3, .buchkarte--dackel .buchtitel h3 { font-size: min(38px, calc((100vw - 182px) / 4.1)); }
   .buchkarte--capy .buchtitel h3 { font-size: min(34px, calc((100vw - 182px) / 5.4)); }
   .auch-buch { grid-template-columns: 84px minmax(0, 1fr); gap: 16px; }
   .auch-buch h2 { font-size: calc((100vw - 188px) / 7.1); }
-  .auch-buch--dino h2 { font-size: min(38px, calc((100vw - 188px) / 4.1)); }
+  .auch-buch--dino h2, .auch-buch--dackel h2 { font-size: min(38px, calc((100vw - 188px) / 4.1)); }
   .auch-buch--capy h2 { font-size: min(34px, calc((100vw - 188px) / 5.4)); }
   .gratis figure { grid-template-columns: 104px minmax(0, 1fr); column-gap: 18px; }
   .gratis .knopf { padding: 0 14px; font-size: 17px; }

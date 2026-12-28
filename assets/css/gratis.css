@@ -1,9 +1,10 @@
 /* Ole Buntspecht – Seiten der Gratis-Ausmalbilder (ausmalbild-*.html).
-   Ergänzt seite.css, wird nur dort geladen. Waldfarben sind der Grundfall, body.dino und body.capy tauschen Konturen und Flächen. */
+   Ergänzt seite.css, wird nur dort geladen. Waldfarben sind der Grundfall, body.dino, body.capy und body.dackel tauschen Konturen und Flächen. */
 
 body { --kontur: #7d5232; --karte: #ffffff; }
 body.dino { --kontur: #16304a; --karte: #c4e8fa; }
 body.capy { --kontur: #1f4d3a; }
+body.dackel { --kontur: #1c3b4a; }
 
 /* oben: das Blatt links, daneben Titel, Text und Knöpfe */
 .blatt { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); grid-template-areas: "bild titel" "bild text" "bild knopf"; grid-template-rows: 1fr auto 1fr; column-gap: clamp(40px, 6vw, 80px); row-gap: var(--abstand-m); margin-top: clamp(16px, 3vw, 36px); }
