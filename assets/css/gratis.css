@@ -26,6 +26,15 @@ body.dino .blatt-bild img { transform: rotate(1.5deg); }
 .blatt-tipps h2 { font-size: 20px; }
 .blatt-tipps .text { margin-top: 4px; }
 
+/* Vogelzählung: Titel und Text links, die Vogelkarte rechts (nur ausmalbild-voegel-im-winter.html) */
+.zaehlung { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); grid-template-areas: "titel bild" "text bild"; grid-template-rows: auto 1fr; column-gap: clamp(40px, 6vw, 80px); row-gap: var(--abstand-m); }
+.zaehlung-titel { grid-area: titel; display: flex; flex-direction: column; gap: var(--abstand-s); }
+.zaehlung-bild { grid-area: bild; align-self: center; border-radius: 6px; }
+.zaehlung-bild img { display: block; width: 100%; height: auto; background: #ffffff; border-radius: 6px; box-shadow: 8px 10px 0 0 var(--kontur); transform: rotate(1.5deg); }
+.zaehlung-text { grid-area: text; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; max-width: 38em; }
+.zaehlung-schritte { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: 8px; }
+.zaehlung-schritte li::marker { font-family: var(--font-rund); font-weight: 700; color: var(--kontur); }
+
 /* das Buch, aus dem das Blatt stammt */
 .blatt-buch { display: grid; grid-template-columns: minmax(0, 250px) minmax(0, 1fr); align-items: center; gap: clamp(32px, 6vw, 72px); }
 .blatt-buch > a img { display: block; width: 100%; height: auto; border-radius: 4px; box-shadow: 6px 8px 0 0 var(--kontur); transform: rotate(-3deg); }
@@ -44,6 +53,7 @@ body.dino .blatt-buch > a img { transform: rotate(3deg); }
   .blatt { grid-template-columns: 260px minmax(0, 1fr); }
   .blatt .knopf { padding: 0 16px; }
   .blatt-tipps { grid-template-columns: minmax(0, 1fr); }
+  .zaehlung { grid-template-columns: minmax(0, 1fr) 260px; }
 }
 @media (max-width: 640px) {
   /* am Handy: Titel, Blatt und PDF-Knopf stehen im ersten Bildschirm, der Text folgt darunter */
@@ -55,6 +65,11 @@ body.dino .blatt-buch > a img { transform: rotate(3deg); }
   .blatt-knopf { align-items: center; gap: 14px; justify-self: center; text-align: center; }
   .blatt-knopf .knopfreihe { justify-content: center; gap: 14px; }
   .blatt-knopf .knopf { padding: 0 16px; font-size: 17px; }
+  .zaehlung { grid-template-columns: minmax(0, 1fr); grid-template-areas: "titel" "bild" "text"; grid-template-rows: none; }
+  .zaehlung-titel { align-items: center; text-align: center; }
+  .zaehlung-bild { width: min(70vw, 300px); justify-self: center; }
+  .zaehlung-bild img { box-shadow: 5px 7px 0 0 var(--kontur); }
+  .zaehlung-text .knopf { align-self: center; }
   .blatt-tipps { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .blatt-tipps li { padding: 18px; }
   .blatt-buch { grid-template-columns: 104px minmax(0, 1fr); gap: 22px; align-items: start; }

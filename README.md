@@ -39,6 +39,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 - `downloads/ausmalbild-enten-taxi.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite, der Capybara-Seite und `ausmalbild-capybara-enten.html`
 - `downloads/ausmalbild-schneemann.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite, der Waldbuch-Seite und `ausmalbild-winter-schneemann.html`
 - `downloads/ausmalbild-voegel-im-winter.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-voegel-im-winter.html`
+- `downloads/vogelkarte-wintervoegel.pdf` – Vogelkarte (A4) mit Rotkehlchen und Blaumeise zum Mitzählen, verlinkt auf `ausmalbild-voegel-im-winter.html`. Der Abschnitt „Stunde der Wintervögel“ dort nennt den Termin 8. bis 10. Januar 2027 und muss danach angepasst werden
 - `downloads/ausmalbild-igel-winterschlaf.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-igel-winterschlaf.html`
 - `downloads/ausmalbild-t-rex-teddy.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite, der Dino-Seite und `ausmalbild-dino-t-rex.html`
 - `downloads/ausmalbild-fasching.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite und `ausmalbild-fasching.html`
