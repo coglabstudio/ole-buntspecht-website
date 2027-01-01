@@ -81,10 +81,10 @@
 </script>
 <link rel="icon" href="assets/bilder/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/bilder/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/css/tokens.css?v=20270102">
-<link rel="stylesheet" href="assets/css/bausteine.css?v=20270102">
-<link rel="stylesheet" href="assets/css/seite.css?v=20270102">
-<link rel="stylesheet" href="assets/css/gratis.css?v=20270102">
+<link rel="stylesheet" href="assets/css/tokens.css?v=20270103">
+<link rel="stylesheet" href="assets/css/bausteine.css?v=20270103">
+<link rel="stylesheet" href="assets/css/seite.css?v=20270103">
+<link rel="stylesheet" href="assets/css/gratis.css?v=20270103">
 <script src="assets/js/galerie.js" defer></script>
 </head>
 <body class="dino">
@@ -95,9 +95,10 @@
     <a href="index.html" aria-label="Ole Buntspecht – zur Startseite"><img src="assets/bilder/ole-buntspecht-logo.svg" alt=""></a>
     <nav aria-label="Hauptmenü" class="menue">
       <ul>
-        <li><a href="index.html#buecher">Alle Bücher</a></li>
+        <li><a href="index.html#buecher"><span class="nicht-handy">Alle&nbsp;</span>Bücher</a></li>
         <li><a href="index.html#gratis">Gratis<span class="nur-breit">-Ausmalbilder</span></a></li>
-        <li><a href="index.html#eltern">Für Eltern</a></li>
+        <li><a href="mitmach-kalender.html">Kalender</a></li>
+        <li><a href="index.html#eltern"><span class="nicht-handy">Für&nbsp;</span>Eltern</a></li>
       </ul>
     </nav>
   </div>
@@ -209,8 +210,9 @@
       <span style="display: inline-flex; padding: 4px; background: var(--papier); border-radius: 50%"><img src="assets/bilder/ole-buntspecht-logo.svg" alt="Ole Buntspecht" style="display: block; width: 88px; height: 88px"></span>
       <p class="text-l" style="max-width: 24em">Liebevolle Malbücher für Kinder von 4&nbsp;bis&nbsp;8&nbsp;Jahren.</p>
     </div>
-    <nav aria-label="Fußzeile" style="flex: 2 1 460px; display: flex; flex-wrap: wrap; gap: var(--abstand-l)">
-      <div style="flex: 1 1 150px">
+    <nav aria-label="Fußzeile" style="flex: 7 1 460px; display: flex; flex-wrap: wrap; gap: var(--abstand-l)">
+      <div style="flex: 1 1 350px; display: flex; flex-wrap: wrap; gap: var(--abstand-l)">
+      <div style="flex: 1 1 168px">
         <p class="einleitung" style="font-size: 18px">Bücher</p>
         <ul class="text" style="list-style: none; padding: 0; margin-top: var(--abstand-s); display: flex; flex-direction: column; gap: 6px">
           <li><a href="dackel-freunde.html">Dackel-Freunde</a></li>
@@ -219,19 +221,29 @@
           <li><a href="dino-freunde.html">Dino-Freunde</a></li>
         </ul>
       </div>
-      <div style="flex: 1 1 200px">
+      <div style="flex: 1 1 150px">
+        <p class="einleitung" style="font-size: 18px">Mitmachen</p>
+        <ul class="text" style="list-style: none; padding: 0; margin-top: var(--abstand-s); display: flex; flex-direction: column; gap: 6px">
+          <li><a href="mitmach-kalender.html">Mitmach-Kalender</a></li>
+          <li><a href="index.html#gratis">Gratis-Ausmalbilder</a></li>
+        </ul>
+      </div>
+      </div>
+      <div style="flex: 1 1 350px; display: flex; flex-wrap: wrap; gap: var(--abstand-l)">
+      <div class="fuss-kontakt">
         <p class="einleitung" style="font-size: 18px">Kontakt</p>
         <ul class="text" style="list-style: none; padding: 0; margin-top: var(--abstand-s); display: flex; flex-direction: column; gap: 6px; overflow-wrap: anywhere">
           <li><a href="mailto:olebuntspecht@gmail.com">olebuntspecht@gmail.com</a></li>
           <li><a href="https://www.instagram.com/olebuntspecht/" rel="me">Instagram: @olebuntspecht</a></li>
         </ul>
       </div>
-      <div style="flex: 1 1 120px">
+      <div class="fuss-recht">
         <p class="einleitung" style="font-size: 18px">Rechtliches</p>
         <ul class="text" style="list-style: none; padding: 0; margin-top: var(--abstand-s); display: flex; flex-direction: column; gap: 6px">
           <li><a href="impressum.html">Impressum</a></li>
           <li><a href="datenschutz.html">Datenschutz</a></li>
         </ul>
+      </div>
       </div>
     </nav>
   </div>

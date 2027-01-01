@@ -1,7 +1,7 @@
 # Ole Buntspecht – Website
 
 Website für die Malbücher von Ole Buntspecht: liebevolle Ausmalbücher für Kinder von 4 bis 8 Jahren.
-Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten braucht ein kleines eigenes Skript. Die Seiten passen sich der Bildschirmbreite an und funktionieren auch auf dem Handy.
+Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und der Mitmach-Kalender brauchen je ein kleines eigenes Skript. Die Seiten passen sich der Bildschirmbreite an und funktionieren auch auf dem Handy.
 
 ## Seiten
 
@@ -23,6 +23,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 | `ausmalbild-pirat.html` | Gratis-Ausmalbild Piraten-Dino, führt zum Dino-Buch (seit 23.12.2026) |
 | `ausmalbild-osterhase.html` | Gratis-Ausmalbild „Ich bin heute der Osterhase“, mit Abschnitt „Post an den Osterhasen“ und Briefbogen (Frist 19.3.2027, jedes Jahr anpassen), führt zum Dackel-Buch (seit 1.1.2027) |
 | `ausmalbild-dackel.html` | Gratis-Ausmalbild Dackel im Regen, führt zum Dackel-Buch |
+| `mitmach-kalender.html` | Mitmach-Kalender 2027: Aktionen für Kinder mit Termin, Link und Ausmalbild (seit 1.1.2027). Neue Termine in die Liste eintragen, `data-von` und `data-bis` steuern „Als Nächstes“, „Jetzt mitmachen“ und „Vorbei“. Bei „Igel und Maulwurf“ (Mai, September) sind die Tage noch Platzhalter (`data-offen`), vor Mai nachtragen. Im Januar auf das neue Jahr umstellen |
 | `impressum.html` | Impressum mit Anschrift und E-Mail |
 | `datenschutz.html` | Datenschutzerklärung (Entwurf, Stand Dezember 2026) |
 
@@ -32,12 +33,14 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 - `assets/css/bausteine.css` – Titel, Banderole, Sternliste und Vorschaukarte
 - `assets/css/seite.css` – Seitenaufbau, Knöpfe, Menü, Fußzeile
 - `assets/css/gratis.css` – Aufbau der Seiten `ausmalbild-*.html`, nur dort geladen
+- `assets/css/kalender.css` – Aufbau von `mitmach-kalender.html`, nur dort geladen
 - `assets/fonts/` – Grandstander, Fredoka und Nunito, selbst gehostet (keine Anfragen an Google Fonts)
 - `assets/bilder/` – Logo, Buchcover und Ausmalseiten
 - `assets/bilder/seiten/` – Beispielseiten; die Dateien mit `-bunt` sind digital ausgemalte Beispiele
 - `assets/bilder/vorschau/` – Vorschaubilder für geteilte Links (WhatsApp, Facebook, Pinterest), 1200 × 630
 - `assets/bilder/gratis/` – die Gratis-Blätter als Bild (A4 mit Webadresse und QR-Code), 1240 × 1753 und als `-klein` 620 × 877
 - `assets/js/galerie.js` – Großansicht der Beispielseiten (eigenes kleines Skript, lädt nichts von fremden Servern)
+- `assets/js/kalender.js` – markiert im Mitmach-Kalender den nächsten und vergangene Termine
 - `sitemap.xml`, `robots.txt` – Angaben für Suchmaschinen; neue Seiten in der Sitemap ergänzen
 - `downloads/ausmalbild-enten-taxi.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite, der Capybara-Seite und `ausmalbild-capybara-enten.html`
 - `downloads/ausmalbild-schneemann.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite, der Waldbuch-Seite und `ausmalbild-winter-schneemann.html`
@@ -56,7 +59,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 
 ## Stile geändert?
 
-Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270102`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
+Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270103`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
 
 ## Neues Buch aufnehmen
 
