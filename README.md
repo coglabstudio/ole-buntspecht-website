@@ -7,7 +7,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 
 | Datei | Inhalt |
 | --- | --- |
-| `index.html` | Startseite: alle vier Bücher, Blick ins Buch, neun Gratis-Ausmalbilder (vier aus dem Waldbuch, je zwei aus dem Dino- und dem Capybara-Buch, eins aus dem Dackel-Buch), Anlässe, Fragen von Eltern |
+| `index.html` | Startseite: alle vier Bücher, Blick ins Buch, zehn Gratis-Ausmalbilder (vier aus dem Waldbuch, drei aus dem Dino-Buch, zwei aus dem Capybara-Buch, eins aus dem Dackel-Buch), Anlässe, Fragen von Eltern |
 | `dackel-freunde.html` | Buchseite „Dackel-Freunde zum Ausmalen“ in Türkis, Nachtblau und Sand |
 | `capybara-freunde.html` | Buchseite „Capybara-Freunde zum Ausmalen“ in Mandarine und Dunkelgrün (seit 22.12.2026) |
 | `kleine-waldbewohner.html` | Buchseite „Kleine Waldbewohner zum Ausmalen“ in Waldfarben |
@@ -19,6 +19,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 | `ausmalbild-dino-t-rex.html` | Gratis-Ausmalbild T-Rex mit Teddy, führt zum Dino-Buch (seit 22.12.2026) |
 | `ausmalbild-capybara-enten.html` | Gratis-Ausmalbild Enten-Taxi, führt zum Capybara-Buch (seit 22.12.2026) |
 | `ausmalbild-fasching.html` | Gratis-Ausmalbild „Verkleiden macht Spaß“ für Fasching und Karneval, führt zum Capybara-Buch (seit 23.12.2026) |
+| `ausmalbild-weltall.html` | Gratis-Ausmalbild Weltall-Dino, mit Abschnitt „MINTmachtage“ (Aktionstag 22.6.2027, danach anpassen) und Bild vom Raumanzug, führt zum Dino-Buch (seit 1.1.2027) |
 | `ausmalbild-pirat.html` | Gratis-Ausmalbild Piraten-Dino, führt zum Dino-Buch (seit 23.12.2026) |
 | `ausmalbild-dackel.html` | Gratis-Ausmalbild Dackel im Regen, führt zum Dackel-Buch |
 | `impressum.html` | Impressum mit Anschrift und E-Mail |
@@ -45,6 +46,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 - `downloads/ausmalbild-eichhoernchen.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-eichhoernchen.html`
 - `downloads/ausmalbild-t-rex-teddy.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite, der Dino-Seite und `ausmalbild-dino-t-rex.html`
 - `downloads/ausmalbild-fasching.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite und `ausmalbild-fasching.html`
+- `downloads/ausmalbild-weltall.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite und `ausmalbild-weltall.html`
 - `downloads/ausmalbild-pirat.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite und `ausmalbild-pirat.html`
 - `downloads/ausmalbild-dackel.pdf` – Gratis-Ausmalbild (A4) aus dem Dackel-Buch, verlinkt auf der Startseite, der Dackel-Seite und `ausmalbild-dackel.html`
 - `lizenzen/` – Lizenztexte der Schriften (SIL Open Font License)

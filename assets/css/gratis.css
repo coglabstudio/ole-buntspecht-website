@@ -26,7 +26,7 @@ body.dino .blatt-bild img { transform: rotate(1.5deg); }
 .blatt-tipps h2 { font-size: 20px; }
 .blatt-tipps .text { margin-top: 4px; }
 
-/* Mitmach-Aktion: Titel und Text links, das Bild rechts (ausmalbild-voegel-im-winter.html und ausmalbild-eichhoernchen.html) */
+/* Mitmach-Aktion: Titel und Text links, das Bild rechts (ausmalbild-voegel-im-winter.html, ausmalbild-eichhoernchen.html und ausmalbild-weltall.html) */
 .zaehlung { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); grid-template-areas: "titel bild" "text bild"; grid-template-rows: auto 1fr; column-gap: clamp(40px, 6vw, 80px); row-gap: var(--abstand-m); }
 .zaehlung-titel { grid-area: titel; display: flex; flex-direction: column; gap: var(--abstand-s); }
 .zaehlung-bild { grid-area: bild; align-self: center; border-radius: 6px; }
