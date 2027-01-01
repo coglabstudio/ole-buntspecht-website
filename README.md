@@ -7,13 +7,14 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 
 | Datei | Inhalt |
 | --- | --- |
-| `index.html` | Startseite: alle vier Bücher, Blick ins Buch, fünfzehn Gratis-Ausmalbilder (sieben aus dem Waldbuch, je drei aus dem Dino- und dem Capybara-Buch, zwei aus dem Dackel-Buch), Anlässe, Fragen von Eltern |
+| `index.html` | Startseite: alle vier Bücher, Blick ins Buch, sechzehn Gratis-Ausmalbilder (acht aus dem Waldbuch, je drei aus dem Dino- und dem Capybara-Buch, zwei aus dem Dackel-Buch), Anlässe, Fragen von Eltern |
 | `dackel-freunde.html` | Buchseite „Dackel-Freunde zum Ausmalen“ in Türkis, Nachtblau und Sand |
 | `capybara-freunde.html` | Buchseite „Capybara-Freunde zum Ausmalen“ in Mandarine und Dunkelgrün (seit 22.12.2026) |
 | `kleine-waldbewohner.html` | Buchseite „Kleine Waldbewohner zum Ausmalen“ in Waldfarben |
 | `dino-freunde.html` | Buchseite „Dino-Freunde zum Ausmalen“ in Dino-Farben (neue Fassung vom 21.12.2026) |
 | `ausmalbild-winter-schneemann.html` | Gratis-Ausmalbild Schneemann, führt zum Waldbuch (seit 22.12.2026) |
 | `ausmalbild-voegel-im-winter.html` | Gratis-Ausmalbild Rotkehlchen und Blaumeise am Vogelhaus, führt zum Waldbuch (seit 22.12.2026) |
+| `ausmalbild-igel-apfel.html` | Gratis-Ausmalbild „Der Igel trägt einen Apfel heim“, mit Abschnitt „Igel und Maulwurf melden“ für September und Blatt „Was frisst der Igel?“ mit Fundzettel (genaue Tage 2027 nachtragen, sobald sie feststehen), führt zum Waldbuch (seit 1.1.2027) |
 | `ausmalbild-igel-winterschlaf.html` | Gratis-Ausmalbild Igel im Winterschlaf, führt zum Waldbuch (seit 22.12.2026) |
 | `ausmalbild-eichhoernchen.html` | Gratis-Ausmalbild Eichhörnchen sucht Nüsse im Schnee, mit Abschnitt „Eichhörnchen melden“ (NABU) und Bild der drei Fellfarben, führt zum Waldbuch (seit 1.1.2027) |
 | `ausmalbild-dino-t-rex.html` | Gratis-Ausmalbild T-Rex mit Teddy, führt zum Dino-Buch (seit 22.12.2026) |
@@ -50,6 +51,8 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 - `downloads/ausmalbild-schneemann.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite, der Waldbuch-Seite und `ausmalbild-winter-schneemann.html`
 - `downloads/ausmalbild-voegel-im-winter.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-voegel-im-winter.html`
 - `downloads/vogelkarte-wintervoegel.pdf` – Vogelkarte (A4) mit Rotkehlchen und Blaumeise zum Mitzählen, verlinkt auf `ausmalbild-voegel-im-winter.html`. Der Abschnitt „Stunde der Wintervögel“ dort nennt den Termin 8. bis 10. Januar 2027 und muss danach angepasst werden
+- `downloads/ausmalbild-igel-apfel.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-igel-apfel.html`
+- `downloads/igel-fundzettel.pdf` – Blatt (A4) „Was frisst der Igel?“ mit Fundzettel, verlinkt auf `ausmalbild-igel-apfel.html`
 - `downloads/ausmalbild-igel-winterschlaf.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-igel-winterschlaf.html`
 - `downloads/ausmalbild-eichhoernchen.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-eichhoernchen.html`
 - `downloads/ausmalbild-t-rex-teddy.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite, der Dino-Seite und `ausmalbild-dino-t-rex.html`
