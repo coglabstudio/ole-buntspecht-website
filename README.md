@@ -46,7 +46,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 - `assets/bilder/` – Logo, Buchcover und Ausmalseiten
 - `assets/bilder/seiten/` – Beispielseiten; die Dateien mit `-bunt` sind digital ausgemalte Beispiele
 - `assets/bilder/vorschau/` – Vorschaubilder für geteilte Links (WhatsApp, Facebook, Pinterest), 1200 × 630
-- `assets/bilder/gratis/` – die Gratis-Blätter als Bild (A4 mit Webadresse und QR-Code), 1240 × 1753 und als `-klein` 620 × 877. Dazu die Lesezeichen ohne QR-Code: `lesezeichen-<tier>.png` (440 × 1183, zum Ausmalen), `-bunt.png` (340 × 914, ausgemalt für den Fächer), `lesezeichen-set-1-blatt.png` (1753 × 1240) und `-klein.png` (877 × 620)
+- `assets/bilder/gratis/` – die Gratis-Blätter als Bild (A4 mit Webadresse und QR-Code), 1240 × 1753 und als `-klein` 620 × 877. Dazu die Lesezeichen: `lesezeichen-<tier>.png` (440 × 1183, zum Ausmalen), `-bunt.png` (340 × 914, ausgemalt für den Fächer), `lesezeichen-set-1-blatt.png` (1753 × 1240) und `-klein.png` (877 × 620)
 - `assets/js/galerie.js` – Großansicht der Beispielseiten (eigenes kleines Skript, lädt nichts von fremden Servern)
 - `assets/js/kalender.js` – markiert im Mitmach-Kalender den nächsten und vergangene Termine
 - `sitemap.xml`, `robots.txt` – Angaben für Suchmaschinen; neue Seiten in der Sitemap ergänzen
@@ -63,7 +63,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 - `downloads/ausmalbild-weltall.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite und `ausmalbild-weltall.html`
 - `downloads/ausmalbild-pirat.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite und `ausmalbild-pirat.html`
 - `downloads/ausmalbild-geschichte.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite und `ausmalbild-geschichte.html`
-- `downloads/lesezeichen-capybara-orangen.pdf`, `lesezeichen-dino-ballon.pdf`, `lesezeichen-fuchs-drachen.pdf`, `lesezeichen-dackel-maus.pdf` – Lesezeichen-Set 1, je ein großes auf einem Blatt (A4 hoch), verlinkt auf `lesezeichen.html`
+- `downloads/lesezeichen-capybara-orangen.pdf`, `lesezeichen-dino-ballon.pdf`, `lesezeichen-fuchs-drachen.pdf`, `lesezeichen-dackel-maus.pdf` – Lesezeichen-Set 1, je ein großes auf einem Blatt (A4 hoch), verlinkt auf `lesezeichen.html`, der QR-Code unten links führt auch dorthin
 - `downloads/lesezeichen-set-1-klein.pdf` – dieselben vier klein auf einem Blatt (A4 quer), verlinkt auf `lesezeichen.html`
 - `downloads/ausmalbild-sterne.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite und `ausmalbild-sterne.html`
 - `downloads/himmelskarte-maerz-2027.pdf` – Himmelskarte (A4) für den 13.3.2027 gegen 20 Uhr, verlinkt auf `ausmalbild-sterne.html`
