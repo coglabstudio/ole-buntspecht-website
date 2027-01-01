@@ -7,7 +7,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 
 | Datei | Inhalt |
 | --- | --- |
-| `index.html` | Startseite: alle vier Bücher, Blick ins Buch, acht Gratis-Ausmalbilder (drei aus dem Waldbuch, je zwei aus dem Dino- und dem Capybara-Buch, eins aus dem Dackel-Buch), Anlässe, Fragen von Eltern |
+| `index.html` | Startseite: alle vier Bücher, Blick ins Buch, neun Gratis-Ausmalbilder (vier aus dem Waldbuch, je zwei aus dem Dino- und dem Capybara-Buch, eins aus dem Dackel-Buch), Anlässe, Fragen von Eltern |
 | `dackel-freunde.html` | Buchseite „Dackel-Freunde zum Ausmalen“ in Türkis, Nachtblau und Sand |
 | `capybara-freunde.html` | Buchseite „Capybara-Freunde zum Ausmalen“ in Mandarine und Dunkelgrün (seit 22.12.2026) |
 | `kleine-waldbewohner.html` | Buchseite „Kleine Waldbewohner zum Ausmalen“ in Waldfarben |
@@ -15,6 +15,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 | `ausmalbild-winter-schneemann.html` | Gratis-Ausmalbild Schneemann, führt zum Waldbuch (seit 22.12.2026) |
 | `ausmalbild-voegel-im-winter.html` | Gratis-Ausmalbild Rotkehlchen und Blaumeise am Vogelhaus, führt zum Waldbuch (seit 22.12.2026) |
 | `ausmalbild-igel-winterschlaf.html` | Gratis-Ausmalbild Igel im Winterschlaf, führt zum Waldbuch (seit 22.12.2026) |
+| `ausmalbild-eichhoernchen.html` | Gratis-Ausmalbild Eichhörnchen sucht Nüsse im Schnee, mit Abschnitt „Eichhörnchen melden“ (NABU) und Bild der drei Fellfarben, führt zum Waldbuch (seit 1.1.2027) |
 | `ausmalbild-dino-t-rex.html` | Gratis-Ausmalbild T-Rex mit Teddy, führt zum Dino-Buch (seit 22.12.2026) |
 | `ausmalbild-capybara-enten.html` | Gratis-Ausmalbild Enten-Taxi, führt zum Capybara-Buch (seit 22.12.2026) |
 | `ausmalbild-fasching.html` | Gratis-Ausmalbild „Verkleiden macht Spaß“ für Fasching und Karneval, führt zum Capybara-Buch (seit 23.12.2026) |
@@ -41,6 +42,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 - `downloads/ausmalbild-voegel-im-winter.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-voegel-im-winter.html`
 - `downloads/vogelkarte-wintervoegel.pdf` – Vogelkarte (A4) mit Rotkehlchen und Blaumeise zum Mitzählen, verlinkt auf `ausmalbild-voegel-im-winter.html`. Der Abschnitt „Stunde der Wintervögel“ dort nennt den Termin 8. bis 10. Januar 2027 und muss danach angepasst werden
 - `downloads/ausmalbild-igel-winterschlaf.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-igel-winterschlaf.html`
+- `downloads/ausmalbild-eichhoernchen.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-eichhoernchen.html`
 - `downloads/ausmalbild-t-rex-teddy.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite, der Dino-Seite und `ausmalbild-dino-t-rex.html`
 - `downloads/ausmalbild-fasching.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite und `ausmalbild-fasching.html`
 - `downloads/ausmalbild-pirat.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite und `ausmalbild-pirat.html`
@@ -49,7 +51,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten bra
 
 ## Stile geändert?
 
-Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20261228`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
+Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270101`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
 
 ## Neues Buch aufnehmen
 
