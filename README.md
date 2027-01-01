@@ -7,7 +7,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 
 | Datei | Inhalt |
 | --- | --- |
-| `index.html` | Startseite: alle vier Bücher, Blick ins Buch, elf Gratis-Ausmalbilder (vier aus dem Waldbuch, drei aus dem Dino-Buch, je zwei aus dem Capybara- und dem Dackel-Buch), Anlässe, Fragen von Eltern |
+| `index.html` | Startseite: alle vier Bücher, Blick ins Buch, zwölf Gratis-Ausmalbilder (vier aus dem Waldbuch, je drei aus dem Dino- und dem Capybara-Buch, zwei aus dem Dackel-Buch), Anlässe, Fragen von Eltern |
 | `dackel-freunde.html` | Buchseite „Dackel-Freunde zum Ausmalen“ in Türkis, Nachtblau und Sand |
 | `capybara-freunde.html` | Buchseite „Capybara-Freunde zum Ausmalen“ in Mandarine und Dunkelgrün (seit 22.12.2026) |
 | `kleine-waldbewohner.html` | Buchseite „Kleine Waldbewohner zum Ausmalen“ in Waldfarben |
@@ -21,6 +21,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 | `ausmalbild-fasching.html` | Gratis-Ausmalbild „Verkleiden macht Spaß“ für Fasching und Karneval, führt zum Capybara-Buch (seit 23.12.2026) |
 | `ausmalbild-weltall.html` | Gratis-Ausmalbild Weltall-Dino, mit Abschnitt „MINTmachtage“ (Aktionstag 22.6.2027, danach anpassen) und Bild vom Raumanzug, führt zum Dino-Buch (seit 1.1.2027) |
 | `ausmalbild-pirat.html` | Gratis-Ausmalbild Piraten-Dino, führt zum Dino-Buch (seit 23.12.2026) |
+| `ausmalbild-sterne.html` | Gratis-Ausmalbild „Sterne gucken mit der Eule“, mit Abschnitt „Astronomietag“ und Himmelskarte (gilt nur für den 13.3.2027, danach anpassen), führt zum Capybara-Buch (seit 1.1.2027) |
 | `ausmalbild-osterhase.html` | Gratis-Ausmalbild „Ich bin heute der Osterhase“, mit Abschnitt „Post an den Osterhasen“ und Briefbogen (Frist 19.3.2027, jedes Jahr anpassen), führt zum Dackel-Buch (seit 1.1.2027) |
 | `ausmalbild-dackel.html` | Gratis-Ausmalbild Dackel im Regen, führt zum Dackel-Buch |
 | `mitmach-kalender.html` | Mitmach-Kalender 2027: Aktionen für Kinder mit Termin, Link und Ausmalbild (seit 1.1.2027). Neue Termine in die Liste eintragen, `data-von` und `data-bis` steuern „Als Nächstes“, „Jetzt mitmachen“ und „Vorbei“. Bei „Igel und Maulwurf“ (Mai, September) sind die Tage noch Platzhalter (`data-offen`), vor Mai nachtragen. Im Januar auf das neue Jahr umstellen |
@@ -52,6 +53,8 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 - `downloads/ausmalbild-fasching.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite und `ausmalbild-fasching.html`
 - `downloads/ausmalbild-weltall.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite und `ausmalbild-weltall.html`
 - `downloads/ausmalbild-pirat.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite und `ausmalbild-pirat.html`
+- `downloads/ausmalbild-sterne.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite und `ausmalbild-sterne.html`
+- `downloads/himmelskarte-maerz-2027.pdf` – Himmelskarte (A4) für den 13.3.2027 gegen 20 Uhr, verlinkt auf `ausmalbild-sterne.html`
 - `downloads/ausmalbild-osterhase.pdf` – Gratis-Ausmalbild (A4) aus dem Dackel-Buch, verlinkt auf der Startseite und `ausmalbild-osterhase.html`
 - `downloads/brief-an-den-osterhasen.pdf` – Briefbogen (A4) zum Ausmalen, verlinkt auf `ausmalbild-osterhase.html`
 - `downloads/ausmalbild-dackel.pdf` – Gratis-Ausmalbild (A4) aus dem Dackel-Buch, verlinkt auf der Startseite, der Dackel-Seite und `ausmalbild-dackel.html`
