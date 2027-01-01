@@ -31,9 +31,10 @@
 </script>
 <link rel="icon" href="assets/bilder/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/bilder/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/css/tokens.css?v=20270103">
-<link rel="stylesheet" href="assets/css/bausteine.css?v=20270103">
-<link rel="stylesheet" href="assets/css/seite.css?v=20270103">
+<link rel="stylesheet" href="assets/css/tokens.css?v=20270104">
+<link rel="stylesheet" href="assets/css/bausteine.css?v=20270104">
+<link rel="stylesheet" href="assets/css/seite.css?v=20270104">
+<link rel="stylesheet" href="assets/css/lesezeichen.css?v=20270104">
 <script src="assets/js/galerie.js" defer></script>
 </head>
 <body>
@@ -47,6 +48,7 @@
         <li><a href="#buecher">Bücher</a></li>
         <li class="nur-breit"><a href="#blick">Blick ins Buch</a></li>
         <li><a href="#gratis">Gratis<span class="nur-breit">-Ausmalbilder</span></a></li>
+        <li class="nicht-eng"><a href="lesezeichen.html">Lesezeichen</a></li>
         <li><a href="mitmach-kalender.html">Kalender</a></li>
         <li><a href="#eltern"><span class="nicht-handy">Für&nbsp;</span>Eltern</a></li>
       </ul>
@@ -210,8 +212,8 @@
     <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(28px, 4vw, 54px); padding: clamp(24px, 4vw, 56px) clamp(16px, 4vw, 56px); background: var(--himmel); border-radius: var(--rund-urkunde)">
       <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
         <p class="einleitung" style="font-size: clamp(20px, 2.2vw, 27px)">Gratis zum Ausdrucken</p>
-        <h2 class="ob-titel titel-l" style="font-size: clamp(min(34px, 8vw), 5vw, 62px)"><span>Sechzehn Bilder zum</span><span>Ausprobieren</span></h2>
-        <p class="text-l" style="max-width: 32em; text-wrap: balance">Mit dabei sind vier Winterbilder, ein Osterhase, ein Vogelnest, ein Maulwurf, eine Fledermaus, ein Igel mit Apfel, zwei <span style="white-space: nowrap">T-Rex,</span> ein <span style="white-space: nowrap">Enten-Taxi</span> und ein Dackel, jedes als PDF im <span style="white-space: nowrap">A4-Format.</span> Ausdrucken, losmalen und schauen, ob die Motive eurem Kind gefallen.</p>
+        <h2 class="ob-titel titel-l" style="font-size: clamp(min(34px, 8vw), 5vw, 62px)"><span>Siebzehn Bilder zum</span><span>Ausprobieren</span></h2>
+        <p class="text-l" style="max-width: 32em; text-wrap: balance">Mit dabei sind vier Winterbilder, ein Osterhase, ein Vogelnest, ein Maulwurf, eine Fledermaus, ein Igel mit Apfel, eine Vorlesestunde, zwei <span style="white-space: nowrap">T-Rex,</span> ein <span style="white-space: nowrap">Enten-Taxi</span> und ein Dackel, jedes als PDF im <span style="white-space: nowrap">A4-Format.</span> Ausdrucken, losmalen und schauen, ob die Motive eurem Kind gefallen. Dazu gibt es <a href="#lesezeichen">Lesezeichen zum Selberbasteln</a>.</p>
       </div>
       <div class="gratis gratis--viele">
         <figure>
@@ -245,56 +247,74 @@
           <a class="knopf knopf--wald" href="downloads/ausmalbild-igel-apfel.pdf" download aria-label="PDF herunterladen: Igel mit Apfel">PDF<span class="nur-breit">&nbsp;herunter</span><span class="nur-schmal">&nbsp;</span>laden</a>
         </figure>
         <figure>
-          <div class="ob-karte ob-karte--links"><a href="ausmalbild-dackel.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/dackel-regenschirm.png" alt="Vorne trocken, hinten nass"></a></div>
+          <div class="ob-karte ob-karte--links"><a href="ausmalbild-geschichte.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/capy-geschichte.png" alt="Nur noch eine Geschichte!"></a></div>
+          <figcaption class="bildunterschrift"><a href="ausmalbild-geschichte.html">Nur noch eine Geschichte!</a></figcaption>
+          <a class="knopf knopf--capy" href="downloads/ausmalbild-geschichte.pdf" download aria-label="PDF herunterladen: Nur noch eine Geschichte!">PDF<span class="nur-breit">&nbsp;herunter</span><span class="nur-schmal">&nbsp;</span>laden</a>
+        </figure>
+        <figure>
+          <div class="ob-karte ob-karte--rechts"><a href="ausmalbild-dackel.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/dackel-regenschirm.png" alt="Vorne trocken, hinten nass"></a></div>
           <figcaption class="bildunterschrift"><a href="ausmalbild-dackel.html">Vorne trocken, hinten nass</a></figcaption>
           <a class="knopf knopf--dackel" href="downloads/ausmalbild-dackel.pdf" download aria-label="PDF herunterladen: Dackel im Regen">PDF<span class="nur-breit">&nbsp;herunter</span><span class="nur-schmal">&nbsp;</span>laden</a>
         </figure>
         <figure>
-          <div class="ob-karte ob-karte--rechts"><a href="ausmalbild-weltall.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/dino-weltall.png" alt="Drei, zwei, eins … los! T-Rex fliegt ins Weltall."></a></div>
+          <div class="ob-karte ob-karte--links"><a href="ausmalbild-weltall.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/dino-weltall.png" alt="Drei, zwei, eins … los! T-Rex fliegt ins Weltall."></a></div>
           <figcaption class="bildunterschrift"><a href="ausmalbild-weltall.html"><span style="white-space: nowrap">T-Rex</span> fliegt ins Weltall</a></figcaption>
           <a class="knopf knopf--dino" href="downloads/ausmalbild-weltall.pdf" download aria-label="PDF herunterladen: Weltall-Dino">PDF<span class="nur-breit">&nbsp;herunter</span><span class="nur-schmal">&nbsp;</span>laden</a>
         </figure>
         <figure>
-          <div class="ob-karte ob-karte--links"><a href="ausmalbild-eichhoernchen.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/wald-nuesse.png" alt="Wo sind bloß meine Nüsse?"></a></div>
+          <div class="ob-karte ob-karte--rechts"><a href="ausmalbild-eichhoernchen.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/wald-nuesse.png" alt="Wo sind bloß meine Nüsse?"></a></div>
           <figcaption class="bildunterschrift"><a href="ausmalbild-eichhoernchen.html">Wo sind bloß meine Nüsse?</a></figcaption>
           <a class="knopf knopf--wald" href="downloads/ausmalbild-eichhoernchen.pdf" download aria-label="PDF herunterladen: Eichhörnchen">PDF<span class="nur-breit">&nbsp;herunter</span><span class="nur-schmal">&nbsp;</span>laden</a>
         </figure>
         <figure>
-          <div class="ob-karte ob-karte--rechts"><a href="ausmalbild-winter-schneemann.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/wald-schneemann.png" alt="Wir bauen einen Schneemann"></a></div>
+          <div class="ob-karte ob-karte--links"><a href="ausmalbild-winter-schneemann.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/wald-schneemann.png" alt="Wir bauen einen Schneemann"></a></div>
           <figcaption class="bildunterschrift"><a href="ausmalbild-winter-schneemann.html">Wir bauen einen Schneemann</a></figcaption>
           <a class="knopf knopf--wald" href="downloads/ausmalbild-schneemann.pdf" download aria-label="PDF herunterladen: Schneemann">PDF<span class="nur-breit">&nbsp;herunter</span><span class="nur-schmal">&nbsp;</span>laden</a>
         </figure>
         <figure>
-          <div class="ob-karte ob-karte--links"><a href="ausmalbild-voegel-im-winter.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/wald-vogelhaus.png" alt="Am Vogelhaus ist viel los"></a></div>
+          <div class="ob-karte ob-karte--rechts"><a href="ausmalbild-voegel-im-winter.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/wald-vogelhaus.png" alt="Am Vogelhaus ist viel los"></a></div>
           <figcaption class="bildunterschrift"><a href="ausmalbild-voegel-im-winter.html">Am Vogelhaus ist viel los</a></figcaption>
           <a class="knopf knopf--wald" href="downloads/ausmalbild-voegel-im-winter.pdf" download aria-label="PDF herunterladen: Vögel im Winter">PDF<span class="nur-breit">&nbsp;herunter</span><span class="nur-schmal">&nbsp;</span>laden</a>
         </figure>
         <figure>
-          <div class="ob-karte ob-karte--rechts"><a href="ausmalbild-igel-winterschlaf.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/wald-igel-winterschlaf.png" alt="Der Igel hält Winterschlaf"></a></div>
+          <div class="ob-karte ob-karte--links"><a href="ausmalbild-igel-winterschlaf.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/wald-igel-winterschlaf.png" alt="Der Igel hält Winterschlaf"></a></div>
           <figcaption class="bildunterschrift"><a href="ausmalbild-igel-winterschlaf.html">Der Igel hält Winterschlaf</a></figcaption>
           <a class="knopf knopf--wald" href="downloads/ausmalbild-igel-winterschlaf.pdf" download aria-label="PDF herunterladen: Igel im Winterschlaf">PDF<span class="nur-breit">&nbsp;herunter</span><span class="nur-schmal">&nbsp;</span>laden</a>
         </figure>
         <figure>
-          <div class="ob-karte ob-karte--links"><a href="ausmalbild-fasching.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/capy-verkleiden.png" alt="Verkleiden macht Spaß"></a></div>
+          <div class="ob-karte ob-karte--rechts"><a href="ausmalbild-fasching.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/capy-verkleiden.png" alt="Verkleiden macht Spaß"></a></div>
           <figcaption class="bildunterschrift"><a href="ausmalbild-fasching.html">Verkleiden macht Spaß</a></figcaption>
           <a class="knopf knopf--capy" href="downloads/ausmalbild-fasching.pdf" download aria-label="PDF herunterladen: Fasching">PDF<span class="nur-breit">&nbsp;herunter</span><span class="nur-schmal">&nbsp;</span>laden</a>
         </figure>
         <figure>
-          <div class="ob-karte ob-karte--rechts"><a href="ausmalbild-pirat.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/dino-pirat.png" alt="Schiff ahoi! Der Piraten-Dino sucht die Schatzinsel."></a></div>
+          <div class="ob-karte ob-karte--links"><a href="ausmalbild-pirat.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/dino-pirat.png" alt="Schiff ahoi! Der Piraten-Dino sucht die Schatzinsel."></a></div>
           <figcaption class="bildunterschrift"><a href="ausmalbild-pirat.html">Der Piraten-Dino sucht die Schatzinsel</a></figcaption>
           <a class="knopf knopf--dino" href="downloads/ausmalbild-pirat.pdf" download aria-label="PDF herunterladen: Piraten-Dino">PDF<span class="nur-breit">&nbsp;herunter</span><span class="nur-schmal">&nbsp;</span>laden</a>
         </figure>
         <figure>
-          <div class="ob-karte ob-karte--links"><a href="ausmalbild-dino-t-rex.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/dino-teddy.png" alt="Ganz fest drücken! T-Rex hat seinen Teddy lieb."></a></div>
+          <div class="ob-karte ob-karte--rechts"><a href="ausmalbild-dino-t-rex.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/dino-teddy.png" alt="Ganz fest drücken! T-Rex hat seinen Teddy lieb."></a></div>
           <figcaption class="bildunterschrift"><a href="ausmalbild-dino-t-rex.html"><span style="white-space: nowrap">T-Rex</span> hat seinen Teddy lieb</a></figcaption>
           <a class="knopf knopf--dino" href="downloads/ausmalbild-t-rex-teddy.pdf" download aria-label="PDF herunterladen: T-Rex mit Teddy">PDF<span class="nur-breit">&nbsp;herunter</span><span class="nur-schmal">&nbsp;</span>laden</a>
         </figure>
         <figure>
-          <div class="ob-karte ob-karte--rechts"><a href="ausmalbild-capybara-enten.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/capy-enten-taxi.png" alt="Alle einsteigen, bitte!"></a></div>
+          <div class="ob-karte ob-karte--links"><a href="ausmalbild-capybara-enten.html" tabindex="-1" aria-hidden="true" style="display: block"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/capy-enten-taxi.png" alt="Alle einsteigen, bitte!"></a></div>
           <figcaption class="bildunterschrift"><a href="ausmalbild-capybara-enten.html">Alle einsteigen, bitte!</a></figcaption>
           <a class="knopf knopf--capy" href="downloads/ausmalbild-enten-taxi.pdf" download aria-label="PDF herunterladen: Enten-Taxi">PDF<span class="nur-breit">&nbsp;herunter</span><span class="nur-schmal">&nbsp;</span>laden</a>
         </figure>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="lesezeichen" style="padding-bottom: clamp(40px, 6vw, 88px)">
+  <div class="wrap">
+    <div style="display: flex; flex-wrap: wrap-reverse; align-items: center; justify-content: center; gap: clamp(24px, 4vw, 54px); padding: clamp(28px, 4vw, 48px) clamp(24px, 4vw, 48px); background: var(--dackel-sand); border-radius: var(--rund-urkunde)">
+      <div style="flex: 1 1 300px; max-width: 540px; display: flex; flex-direction: column; align-items: flex-start; gap: var(--abstand-m)">
+        <h2 class="ob-titel titel-l" style="font-size: clamp(min(34px, 9vw), 4.2vw, 50px)">Lesezeichen</h2>
+        <p class="text-l">Capybara, Dino, Fuchs und Dackel: vier Lesezeichen zum Ausdrucken, Ausmalen und Ausschneiden.</p>
+        <a class="knopf knopf--wald" href="lesezeichen.html">Zu den Lesezeichen</a>
+      </div>
+      <a href="lesezeichen.html" tabindex="-1" aria-hidden="true" style="flex: 0 0 auto; display: block; width: clamp(250px, 32vw, 380px)"><div class="lz-faecher"><img loading="lazy" width="340" height="914" src="assets/bilder/gratis/lesezeichen-capybara-orangen-bunt.png" alt=""><img loading="lazy" width="340" height="914" src="assets/bilder/gratis/lesezeichen-dino-ballon-bunt.png" alt=""><img loading="lazy" width="340" height="914" src="assets/bilder/gratis/lesezeichen-fuchs-drachen-bunt.png" alt=""><img loading="lazy" width="340" height="914" src="assets/bilder/gratis/lesezeichen-dackel-maus-bunt.png" alt=""></div></a>
     </div>
   </div>
 </section>
@@ -387,6 +407,7 @@
         <ul class="text" style="list-style: none; padding: 0; margin-top: var(--abstand-s); display: flex; flex-direction: column; gap: 6px">
           <li><a href="mitmach-kalender.html">Mitmach-Kalender</a></li>
           <li><a href="#gratis">Gratis-Ausmalbilder</a></li>
+          <li><a href="lesezeichen.html">Lesezeichen</a></li>
         </ul>
       </div>
       </div>

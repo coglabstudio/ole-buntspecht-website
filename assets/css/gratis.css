@@ -1,5 +1,5 @@
 /* Ole Buntspecht – Seiten der Gratis-Ausmalbilder (ausmalbild-*.html).
-   Ergänzt seite.css, wird nur dort geladen. Waldfarben sind der Grundfall, body.dino, body.capy und body.dackel tauschen Konturen und Flächen. */
+   Ergänzt seite.css, wird nur dort und auf lesezeichen.html geladen. Waldfarben sind der Grundfall, body.dino, body.capy und body.dackel tauschen Konturen und Flächen. */
 
 body { --kontur: #7d5232; --karte: #ffffff; }
 body.dino { --kontur: #16304a; --karte: #c4e8fa; }

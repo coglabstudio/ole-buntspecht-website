@@ -7,7 +7,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 
 | Datei | Inhalt |
 | --- | --- |
-| `index.html` | Startseite: alle vier Bücher, Blick ins Buch, sechzehn Gratis-Ausmalbilder (acht aus dem Waldbuch, je drei aus dem Dino- und dem Capybara-Buch, zwei aus dem Dackel-Buch), Anlässe, Fragen von Eltern |
+| `index.html` | Startseite: alle vier Bücher, Blick ins Buch, siebzehn Gratis-Ausmalbilder (acht aus dem Waldbuch, vier aus dem Capybara-Buch, drei aus dem Dino-Buch, zwei aus dem Dackel-Buch), Anlässe, Fragen von Eltern |
 | `dackel-freunde.html` | Buchseite „Dackel-Freunde zum Ausmalen“ in Türkis, Nachtblau und Sand |
 | `capybara-freunde.html` | Buchseite „Capybara-Freunde zum Ausmalen“ in Mandarine und Dunkelgrün (seit 22.12.2026) |
 | `kleine-waldbewohner.html` | Buchseite „Kleine Waldbewohner zum Ausmalen“ in Waldfarben |
@@ -23,11 +23,13 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 | `ausmalbild-weltall.html` | Gratis-Ausmalbild Weltall-Dino, mit Abschnitt „MINTmachtage“ (Aktionstag 22.6.2027, danach anpassen) und Bild vom Raumanzug, führt zum Dino-Buch (seit 1.1.2027) |
 | `ausmalbild-pirat.html` | Gratis-Ausmalbild Piraten-Dino, führt zum Dino-Buch (seit 23.12.2026) |
 | `ausmalbild-sterne.html` | Gratis-Ausmalbild „Sterne gucken mit der Eule“, mit Abschnitt „Astronomietag“ und Himmelskarte (gilt nur für den 13.3.2027, danach anpassen), führt zum Capybara-Buch (seit 1.1.2027) |
+| `ausmalbild-geschichte.html` | Gratis-Ausmalbild „Nur noch eine Geschichte!“, mit Abschnitt „Bundesweiter Vorlesetag“ und Hinweis auf die Lesezeichen (Termin 19.11.2027, jedes Jahr anpassen; ab Juli 2027 Anmeldung, Material und Links auf vorlesetag.de prüfen), führt zum Capybara-Buch (seit 2.1.2027) |
 | `ausmalbild-fledermaus.html` | Gratis-Ausmalbild „Die Fledermaus fliegt durch die Nacht“, mit Abschnitt „Fledermausnacht“ und Blatt zu den Flügeln (Termin 28. und 29.8.2027, jedes Jahr anpassen), führt zum Waldbuch (seit 1.1.2027) |
 | `ausmalbild-maulwurf.html` | Gratis-Ausmalbild „Der Maulwurf gräbt im Garten“, mit Abschnitt „Igel und Maulwurf melden“ und Fundzettel (genaue Tage für Mai und September 2027 nachtragen, sobald sie feststehen), führt zum Waldbuch (seit 1.1.2027) |
 | `ausmalbild-nestbau.html` | Gratis-Ausmalbild „Wir bauen ein Nest“, mit Abschnitt „Stunde der Gartenvögel“ und Vogelkarte (Termin 7. bis 9.5.2027, danach anpassen), führt zum Waldbuch (seit 1.1.2027) |
 | `ausmalbild-osterhase.html` | Gratis-Ausmalbild „Ich bin heute der Osterhase“, mit Abschnitt „Post an den Osterhasen“ und Briefbogen (Frist 19.3.2027, jedes Jahr anpassen), führt zum Dackel-Buch (seit 1.1.2027) |
 | `ausmalbild-dackel.html` | Gratis-Ausmalbild Dackel im Regen, führt zum Dackel-Buch |
+| `lesezeichen.html` | Lesezeichen zum Ausdrucken, Ausmalen und Ausschneiden, in Sets zu vier Stück (seit 2.1.2027). Neues Set: Abschnitt `set-1` kopieren, als `set-2` darüber setzen, Dateien nach demselben Muster benennen und den Knopf im Seitenkopf (`#set-1`) und das Bild in den JSON-LD-Angaben auf das neue Set umstellen |
 | `mitmach-kalender.html` | Mitmach-Kalender 2027: Aktionen für Kinder mit Termin, Link und Ausmalbild (seit 1.1.2027). Neue Termine in die Liste eintragen, `data-von` und `data-bis` steuern „Als Nächstes“, „Jetzt mitmachen“ und „Vorbei“. Bei „Igel und Maulwurf“ (Mai, September) sind die Tage noch Platzhalter (`data-offen`), vor Mai nachtragen. Im Januar auf das neue Jahr umstellen |
 | `impressum.html` | Impressum mit Anschrift und E-Mail |
 | `datenschutz.html` | Datenschutzerklärung (Entwurf, Stand Dezember 2026) |
@@ -37,13 +39,14 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 - `assets/css/tokens.css` – Farben, Abstände und Schriften aus dem Markenhandbuch
 - `assets/css/bausteine.css` – Titel, Banderole, Sternliste und Vorschaukarte
 - `assets/css/seite.css` – Seitenaufbau, Knöpfe, Menü, Fußzeile
-- `assets/css/gratis.css` – Aufbau der Seiten `ausmalbild-*.html`, nur dort geladen
+- `assets/css/gratis.css` – Aufbau der Seiten `ausmalbild-*.html`, dort und auf `lesezeichen.html` geladen
+- `assets/css/lesezeichen.css` – Aufbau von `lesezeichen.html` und der Fächer auf der Startseite und auf `ausmalbild-geschichte.html`, nur dort geladen
 - `assets/css/kalender.css` – Aufbau von `mitmach-kalender.html`, nur dort geladen
 - `assets/fonts/` – Grandstander, Fredoka und Nunito, selbst gehostet (keine Anfragen an Google Fonts)
 - `assets/bilder/` – Logo, Buchcover und Ausmalseiten
 - `assets/bilder/seiten/` – Beispielseiten; die Dateien mit `-bunt` sind digital ausgemalte Beispiele
 - `assets/bilder/vorschau/` – Vorschaubilder für geteilte Links (WhatsApp, Facebook, Pinterest), 1200 × 630
-- `assets/bilder/gratis/` – die Gratis-Blätter als Bild (A4 mit Webadresse und QR-Code), 1240 × 1753 und als `-klein` 620 × 877
+- `assets/bilder/gratis/` – die Gratis-Blätter als Bild (A4 mit Webadresse und QR-Code), 1240 × 1753 und als `-klein` 620 × 877. Dazu die Lesezeichen ohne QR-Code: `lesezeichen-<tier>.png` (440 × 1183, zum Ausmalen), `-bunt.png` (340 × 914, ausgemalt für den Fächer), `lesezeichen-set-1-blatt.png` (1753 × 1240) und `-klein.png` (877 × 620)
 - `assets/js/galerie.js` – Großansicht der Beispielseiten (eigenes kleines Skript, lädt nichts von fremden Servern)
 - `assets/js/kalender.js` – markiert im Mitmach-Kalender den nächsten und vergangene Termine
 - `sitemap.xml`, `robots.txt` – Angaben für Suchmaschinen; neue Seiten in der Sitemap ergänzen
@@ -59,6 +62,9 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 - `downloads/ausmalbild-fasching.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite und `ausmalbild-fasching.html`
 - `downloads/ausmalbild-weltall.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite und `ausmalbild-weltall.html`
 - `downloads/ausmalbild-pirat.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite und `ausmalbild-pirat.html`
+- `downloads/ausmalbild-geschichte.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite und `ausmalbild-geschichte.html`
+- `downloads/lesezeichen-capybara-orangen.pdf`, `lesezeichen-dino-ballon.pdf`, `lesezeichen-fuchs-drachen.pdf`, `lesezeichen-dackel-maus.pdf` – Lesezeichen-Set 1, je ein großes auf einem Blatt (A4 hoch), verlinkt auf `lesezeichen.html`
+- `downloads/lesezeichen-set-1-klein.pdf` – dieselben vier klein auf einem Blatt (A4 quer), verlinkt auf `lesezeichen.html`
 - `downloads/ausmalbild-sterne.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite und `ausmalbild-sterne.html`
 - `downloads/himmelskarte-maerz-2027.pdf` – Himmelskarte (A4) für den 13.3.2027 gegen 20 Uhr, verlinkt auf `ausmalbild-sterne.html`
 - `downloads/ausmalbild-fledermaus.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-fledermaus.html`
@@ -74,7 +80,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 
 ## Stile geändert?
 
-Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270103`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
+Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270104`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
 
 ## Neues Buch aufnehmen
 

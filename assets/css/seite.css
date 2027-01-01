@@ -344,6 +344,8 @@ body.dackel .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1c3b4a; }
   .menue a { padding: 0 4px; font-size: 15px; }
 }
 @media (max-width: 905px) { .menue li.nur-breit { display: none; } }
+/* Lesezeichen: am Handy und neben „Blick ins Buch“ und „Das steckt drin“ ist kein Platz */
+@media (max-width: 719px), (min-width: 906px) and (max-width: 1039px) { .menue li.nicht-eng { display: none; } }
 /* Vier Menüpunkte am Handy */
 @media (max-width: 640px) { .menue .nicht-handy { display: none; } }
 @media (max-width: 430px) { .menue a { padding: 0 7px; font-size: 16px; } }
