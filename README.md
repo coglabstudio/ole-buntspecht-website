@@ -7,7 +7,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 
 | Datei | Inhalt |
 | --- | --- |
-| `index.html` | Startseite: alle vier Bücher, Blick ins Buch, vierzehn Gratis-Ausmalbilder (sechs aus dem Waldbuch, je drei aus dem Dino- und dem Capybara-Buch, zwei aus dem Dackel-Buch), Anlässe, Fragen von Eltern |
+| `index.html` | Startseite: alle vier Bücher, Blick ins Buch, fünfzehn Gratis-Ausmalbilder (sieben aus dem Waldbuch, je drei aus dem Dino- und dem Capybara-Buch, zwei aus dem Dackel-Buch), Anlässe, Fragen von Eltern |
 | `dackel-freunde.html` | Buchseite „Dackel-Freunde zum Ausmalen“ in Türkis, Nachtblau und Sand |
 | `capybara-freunde.html` | Buchseite „Capybara-Freunde zum Ausmalen“ in Mandarine und Dunkelgrün (seit 22.12.2026) |
 | `kleine-waldbewohner.html` | Buchseite „Kleine Waldbewohner zum Ausmalen“ in Waldfarben |
@@ -22,6 +22,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 | `ausmalbild-weltall.html` | Gratis-Ausmalbild Weltall-Dino, mit Abschnitt „MINTmachtage“ (Aktionstag 22.6.2027, danach anpassen) und Bild vom Raumanzug, führt zum Dino-Buch (seit 1.1.2027) |
 | `ausmalbild-pirat.html` | Gratis-Ausmalbild Piraten-Dino, führt zum Dino-Buch (seit 23.12.2026) |
 | `ausmalbild-sterne.html` | Gratis-Ausmalbild „Sterne gucken mit der Eule“, mit Abschnitt „Astronomietag“ und Himmelskarte (gilt nur für den 13.3.2027, danach anpassen), führt zum Capybara-Buch (seit 1.1.2027) |
+| `ausmalbild-fledermaus.html` | Gratis-Ausmalbild „Die Fledermaus fliegt durch die Nacht“, mit Abschnitt „Fledermausnacht“ und Blatt zu den Flügeln (Termin 28. und 29.8.2027, jedes Jahr anpassen), führt zum Waldbuch (seit 1.1.2027) |
 | `ausmalbild-maulwurf.html` | Gratis-Ausmalbild „Der Maulwurf gräbt im Garten“, mit Abschnitt „Igel und Maulwurf melden“ und Fundzettel (genaue Tage für Mai und September 2027 nachtragen, sobald sie feststehen), führt zum Waldbuch (seit 1.1.2027) |
 | `ausmalbild-nestbau.html` | Gratis-Ausmalbild „Wir bauen ein Nest“, mit Abschnitt „Stunde der Gartenvögel“ und Vogelkarte (Termin 7. bis 9.5.2027, danach anpassen), führt zum Waldbuch (seit 1.1.2027) |
 | `ausmalbild-osterhase.html` | Gratis-Ausmalbild „Ich bin heute der Osterhase“, mit Abschnitt „Post an den Osterhasen“ und Briefbogen (Frist 19.3.2027, jedes Jahr anpassen), führt zum Dackel-Buch (seit 1.1.2027) |
@@ -57,6 +58,8 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 - `downloads/ausmalbild-pirat.pdf` – Gratis-Ausmalbild (A4) aus dem Dino-Buch, verlinkt auf der Startseite und `ausmalbild-pirat.html`
 - `downloads/ausmalbild-sterne.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite und `ausmalbild-sterne.html`
 - `downloads/himmelskarte-maerz-2027.pdf` – Himmelskarte (A4) für den 13.3.2027 gegen 20 Uhr, verlinkt auf `ausmalbild-sterne.html`
+- `downloads/ausmalbild-fledermaus.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-fledermaus.html`
+- `downloads/fledermaus-blatt.pdf` – Blatt (A4) „Die Fledermaus fliegt mit den Händen“ mit Platz für Beobachtungen, verlinkt auf `ausmalbild-fledermaus.html`
 - `downloads/ausmalbild-maulwurf.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-maulwurf.html`
 - `downloads/maulwurf-fundzettel.pdf` – Blatt (A4) „So wohnt der Maulwurf“ mit Fundzettel zum Melden, verlinkt auf `ausmalbild-maulwurf.html`
 - `downloads/ausmalbild-nestbau.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite und `ausmalbild-nestbau.html`
