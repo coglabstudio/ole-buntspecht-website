@@ -106,6 +106,6 @@ body.dino .blatt-buch > a img { transform: rotate(3deg); }
   body:has(.blatt-bild) .blatt-bild::after { content: "Schärfer wird der Ausdruck mit dem PDF: ole-buntspecht.de/" attr(href); display: block; margin-top: 1.5mm; font: var(--text-klein); }
 }
 /* schmales Papier: kleinere Schrift, damit der Hinweis nicht mitten in der Adresse umbricht und kein zweites Blatt entsteht.
-   Auf A5 passt er so in eine Zeile, auf A6 steht die Adresse in einer eigenen Zeile. */
-@media print and (max-width: 150mm) { body:has(.blatt-bild) .blatt-bild::after { font-size: 9px; } }
-@media print and (max-width: 110mm) { body:has(.blatt-bild) .blatt-bild::after { content: "Schärfer wird der Ausdruck mit dem PDF:\00000Aole-buntspecht.de/" attr(href); white-space: pre; } }
+   Bis 168 mm Breite (B5, A5, A4 mit breitem Rand) passt er so in eine Zeile, bis 118 mm (A6) steht die Adresse in einer eigenen Zeile. */
+@media print and (max-width: 168mm) { body:has(.blatt-bild) .blatt-bild::after { font-size: 9px; } }
+@media print and (max-width: 118mm) { body:has(.blatt-bild) .blatt-bild::after { content: "Schärfer wird der Ausdruck mit dem PDF:\00000Aole-buntspecht.de/" attr(href); white-space: pre-line; overflow-wrap: anywhere; } }
