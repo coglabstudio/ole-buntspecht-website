@@ -34,6 +34,9 @@ body.dino .blatt-bild img { transform: rotate(1.5deg); }
 .zaehlung-text { grid-area: text; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; max-width: 38em; }
 .zaehlung-schritte { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: 8px; }
 .zaehlung-schritte li::marker { font-family: var(--font-rund); font-weight: 700; color: var(--kontur); }
+/* ohne Bild, wenn das Blatt nur bis zu einem Tag gilt (Himmelskarte auf ausmalbild-sterne.html, siehe assets/js/termine.js): eine Spalte, mittig */
+.zaehlung:not(:has(> .zaehlung-bild:not([hidden]))) { grid-template-columns: minmax(0, 1fr); grid-template-areas: "titel" "text"; justify-items: center; text-align: center; }
+.zaehlung:not(:has(> .zaehlung-bild:not([hidden]))) .zaehlung-text { align-items: center; }
 
 /* das Buch, aus dem das Blatt stammt */
 .blatt-buch { display: grid; grid-template-columns: minmax(0, 250px) minmax(0, 1fr); align-items: center; gap: clamp(32px, 6vw, 72px); }

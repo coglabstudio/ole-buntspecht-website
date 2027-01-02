@@ -6,6 +6,8 @@ body { margin: 0; background: #fff7e8; }
 h1, h2, h3, p, ul, ol, figure { margin: 0; }
 p, li { text-wrap: pretty; }
 img { max-width: 100%; }
+/* hidden gilt immer, auch wenn ein Stil display setzt (Knopf, Schrittliste). Damit arbeiten assets/js/termine.js und der Kalender */
+[hidden] { display: none !important; }
 
 a { color: #5a3920; }
 a:hover { color: #7d5232; }
