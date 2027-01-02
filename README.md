@@ -30,8 +30,9 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 | `ausmalbild-osterhase.html` | Gratis-Ausmalbild „Ich bin heute der Osterhase“, mit Abschnitt „Post an den Osterhasen“ und Briefbogen (Frist 19.3.2027, jedes Jahr anpassen), führt zum Dackel-Buch (seit 1.1.2027) |
 | `ausmalbild-dackel.html` | Gratis-Ausmalbild Dackel im Regen, führt zum Dackel-Buch |
 | `lesezeichen.html` | Lesezeichen zum Ausdrucken, Ausmalen und Ausschneiden, in Sets zu vier Stück (seit 2.1.2027). Neues Set: Abschnitt `set-1` kopieren, als `set-2` darüber setzen, Dateien nach demselben Muster benennen und den Knopf im Seitenkopf (`#set-1`) und das Bild in den JSON-LD-Angaben auf das neue Set umstellen |
-| `mitmach-kalender.html` | Mitmach-Kalender 2027: Aktionen für Kinder mit Termin, Link und Ausmalbild (seit 1.1.2027). Neue Termine in die Liste eintragen, `data-von` und `data-bis` steuern „Als Nächstes“, „Jetzt mitmachen“ und „Vorbei“. Bei „Igel und Maulwurf“ (Mai, September) sind die Tage noch Platzhalter (`data-offen`), vor Mai nachtragen. Im Januar auf das neue Jahr umstellen |
+| `mitmach-kalender.html` | Mitmach-Kalender 2027: Aktionen für Kinder mit Termin, Link und Ausmalbild (seit 1.1.2027). Neue Termine in die Liste eintragen, `data-von` und `data-bis` steuern „Als Nächstes“, „Jetzt mitmachen“ und „Vorbei“. Bei „Igel und Maulwurf“ (Mai, September) sind die Tage noch Platzhalter (`data-offen`), vor Mai nachtragen. Im Dezember auf das neue Jahr umstellen (siehe „Regeln für Knöpfe, Fußzeile und Kalender“) |
 | `impressum.html` | Impressum mit Anschrift und E-Mail |
+| `404.html` | Fehlerseite für Adressen, die es nicht gibt. GitHub zeigt sie von selbst. Alle Pfade beginnen hier mit `/`, weil die Seite unter jeder Adresse erscheinen kann |
 | `datenschutz.html` | Datenschutzerklärung (Entwurf, Stand Dezember 2026) |
 
 ## Ordner
@@ -43,7 +44,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 - `assets/css/lesezeichen.css` – Aufbau von `lesezeichen.html` und der Fächer auf der Startseite und auf `ausmalbild-geschichte.html`, nur dort geladen
 - `assets/css/kalender.css` – Aufbau von `mitmach-kalender.html`, nur dort geladen
 - `assets/fonts/` – Grandstander, Fredoka und Nunito, selbst gehostet (keine Anfragen an Google Fonts). Die Startseite lädt die fünf Dateien im Kopf vor (`rel="preload"`), damit der Text beim Laden nicht springt. Wer eine Schrift tauscht, passt diese Zeilen mit an
-- `assets/bilder/` – Logo, Buchcover und Ausmalseiten
+- `assets/bilder/` – Logo, Buchcover und Ausmalseiten. Jeder Umschlag liegt in `cover/` zweimal: `<buch>.jpg` (900 × 1165) und `<buch>-540.jpg` (540 × 699) für kleine Anzeigen. Die Seiten nennen beide in `srcset`, der Browser lädt die passende
 - `assets/bilder/seiten/` – Beispielseiten; die Dateien mit `-bunt` sind digital ausgemalte Beispiele
 - `assets/bilder/vorschau/` – Vorschaubilder für geteilte Links (WhatsApp, Facebook, Pinterest), 1200 × 630
 - `assets/bilder/gratis/` – die Gratis-Blätter als Bild (A4 mit Webadresse und QR-Code), 1240 × 1753 und als `-klein` 620 × 877. Dazu die Lesezeichen: `lesezeichen-<tier>.png` (440 × 1183, zum Ausmalen), `-bunt.png` (340 × 914, ausgemalt für den Fächer), `lesezeichen-set-1-blatt.png` (1753 × 1240) und `-klein.png` (877 × 620)
@@ -80,26 +81,34 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 
 ## Stile geändert?
 
-Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270105`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
+Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270106`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
+
+## Regeln für Knöpfe, Fußzeile und Kalender
+
+- Gefüllte Knöpfe gibt es nur für zwei Ziele: Amazon und PDF zum Herunterladen. Alle Knöpfe, die auf eine andere Seite der Website führen, sind weiß (`knopf--papier`, `knopf--papier-dino`, `knopf--papier-capy`, `knopf--papier-dackel`). Auf den Buchseiten ist der PDF-Knopf neben dem Amazon-Knopf weiß, damit Amazon dort der Hauptknopf bleibt.
+- Gleiche Ziele heißen überall gleich: „Zum Bild“, „Zum Buch“, „Mehr im Buch“ (Sprung zum Buch-Abschnitt derselben Seite), „Alle Gratis-Ausmalbilder“, „PDF herunterladen“ (wo es eng ist „PDF laden“). Hat die Knopfreihe beim Ausmalbild zwei PDF-Knöpfe, heißt der erste „Ausmalbild herunterladen“ und der zweite nennt das Blatt, zum Beispiel „Vogelkarte herunterladen“ oder „Igelblatt mit Fundzettel“. Liegt das zweite PDF nur weiter unten in einem eigenen Abschnitt (Himmelskarte, Briefbogen), bleibt oben „PDF herunterladen“. Auf den Buchseiten heißt der weiße PDF-Knopf „Gratis-Ausmalbild (PDF)“, am Handy „Gratis-Bild (PDF)“. Das sichtbare Wort steht auch im `aria-label`, sonst finden Sprachsteuerungen den Knopf nicht.
+- Jede Seite beginnt mit der Sprungmarke „Zum Inhalt“ (`.sprung`), die nur mit der Tastatur sichtbar wird und zu `<main id="inhalt">` führt.
+- Die Fußzeile ist auf allen Seiten gleich (Bücher, Mitmachen, Kontakt mit Instagram und Pinterest, Rechtliches). Eine Änderung gehört in alle HTML-Dateien, auch in `404.html`.
+- `mitmach-kalender.html` gilt für ein Jahr. Im Dezember die Termine des neuen Jahres eintragen und die Jahreszahl in Titel, Beschreibung und Überschrift ändern.
 
 ## Neues Buch aufnehmen
 
-Umschlag (`cover/`, 900 × 1165), Beispielseiten (`seiten/`, 760 × 984), Vorschaubild (`vorschau/`, 1200 × 630) und Gratis-PDF anlegen, eine Buchseite nach dem Muster der anderen bauen und das Buch hier eintragen: Startseite (Regal, Buchkarte, Blick ins Buch, Gratis-Bilder und die Reihe der Umschläge darunter, `.gratis-buecher`, dort auch die Spaltenzahl in `.gratis-buecher ul` erhöhen), „Auch von Ole Buntspecht“ auf den anderen Buchseiten, Fußzeile aller Seiten, `sitemap.xml`.
+Umschlag (`cover/`, 900 × 1165 und als `-540.jpg` 540 × 699), Beispielseiten (`seiten/`, 760 × 984), Vorschaubild (`vorschau/`, 1200 × 630) und Gratis-PDF anlegen, eine Buchseite nach dem Muster der anderen bauen und das Buch hier eintragen: Startseite (Regal, Buchkarte, Blick ins Buch, Gratis-Bilder und die Reihe der Umschläge darunter, `.gratis-buecher`, dort auch die Spaltenzahl in `.gratis-buecher ul` erhöhen), „Auch von Ole Buntspecht“ auf den anderen Buchseiten, Fußzeile aller Seiten (auch in `404.html`), `sitemap.xml`. Auf der Buchseite steht der Amazon-Knopf zweimal, im Kopf und am Ende von „Das steckt drin“.
 
 ## Neues Gratis-Ausmalbild aufnehmen
 
 1. PDF im A4-Format anlegen (`downloads/`), unten mit Webadresse und QR-Code zur Buchseite.
 2. Blatt als Bild ablegen (`assets/bilder/gratis/`, 1240 und 620 Pixel breit) und ein Vorschaubild (`vorschau/`, 1200 × 630).
 3. Seite `ausmalbild-….html` nach dem Muster der anderen bauen. Der Dateiname und der Seitentitel nennen das Wort, nach dem Eltern suchen, zum Beispiel „Ausmalbild Dino“.
-4. Auf der Startseite (Abschnitt „Gratis“) verlinken. Die Bilder stehen dort nach der Jahreszeit. Vorn steht, was gerade passt: im Januar die vier Winterbilder und Fasching. Dann folgt je ein Bild ohne Anlass aus dem Dino-, dem Dackel- und dem Capybara-Buch, damit oben alle vier Bücher vorkommen. Danach kommen die Bilder mit Anlass in der Reihenfolge des Jahres (vom Osterhasen bis zum Vorlesetag), am Schluss die übrigen Bilder ohne Anlass. Wenn die Jahreszeit wechselt, die passenden Bilder nach vorn holen und die Karten wieder abwechselnd mit `ob-karte--links` und `ob-karte--rechts` auszeichnen. Wie viele Bilder es sind, steht in der Tabelle „Seiten“ in der Zeile `index.html`. Unter „Auch gratis zum Ausdrucken“ zeigt jede Seite `ausmalbild-*.html` vier andere Bilder: das neue auf passenden Seiten gegen ein älteres tauschen. Die Seite in `sitemap.xml` eintragen.
+4. Auf der Startseite (Abschnitt „Gratis“) verlinken. Die Bilder stehen dort nach der Jahreszeit. Vorn steht, was gerade passt: im Januar die vier Winterbilder und Fasching. Dann folgt je ein Bild ohne Anlass aus dem Dino-, dem Dackel- und dem Capybara-Buch, damit oben alle vier Bücher vorkommen. Danach kommen die Bilder mit Anlass in der Reihenfolge des Jahres (vom Osterhasen bis zum Vorlesetag), am Schluss die übrigen Bilder ohne Anlass. Wenn die Jahreszeit wechselt, die passenden Bilder nach vorn holen und die Karten wieder abwechselnd mit `ob-karte--links` und `ob-karte--rechts` auszeichnen. Wie viele Bilder es sind, steht in der Tabelle „Seiten“ in der Zeile `index.html`. Auf der Buchseite im Abschnitt „Bilder aus diesem Buch“ (`#gratis-bilder`) ergänzen. Unter „Auch gratis zum Ausdrucken“ zeigt jede Seite `ausmalbild-*.html` vier andere Bilder: das neue auf passenden Seiten gegen ein älteres tauschen. Die Seite in `sitemap.xml` eintragen.
 
 Was mit den Gratis-Bildern erlaubt ist, steht auf jeder Seite `ausmalbild-*.html` im Kasten „Kopieren erlaubt“ (`#nutzung`). Die Angaben `license` und `acquireLicensePage` für Google zeigen dorthin. Wer die Regeln ändert, ändert sie auf allen Seiten.
 
-Dateinamen der PDFs, der Buchseiten und der Seiten `ausmalbild-*.html` nicht mehr ändern: Die QR-Codes auf gedruckten Blättern zeigen auf die Buchseiten. Die Pins auf Pinterest führen mit Link und QR-Code auf die Seiten `ausmalbild-*.html`, und das Bild eines veröffentlichten Pins lässt sich nicht mehr austauschen.
+Dateinamen der PDFs, der Buchseiten und der Seiten `ausmalbild-*.html` nicht mehr ändern: Die QR-Codes auf gedruckten Blättern zeigen auf die Buchseiten. Die Pins auf Pinterest führen mit Link und QR-Code auf die Seiten `ausmalbild-*.html`, und das Bild eines veröffentlichten Pins lässt sich nicht mehr austauschen. Auch der Anker `#gratis` auf der Startseite bleibt: Die QR-Codes der Postkarten führen auf `/?k=frosch#gratis` (auch `k=maler` und `k=capy`).
 
 ## Ansehen
 
-`index.html` im Browser öffnen. Alle Links und Bilder sind relativ, die Seite läuft also auch direkt von der Festplatte.
+`index.html` im Browser öffnen. Alle Links und Bilder sind relativ, die Seite läuft also auch direkt von der Festplatte. Nur `404.html` braucht dafür einen lokalen Server, zum Beispiel `python3 -m http.server` im Ordner der Website.
 
 ## Vor dem Online-Gang
 
@@ -132,6 +141,7 @@ Das Repo ist öffentlich: Alles, was hier liegt, kann jeder sehen. Private Daten
 ## Hinweise
 
 - Die Ausmalmotive und Titelbilder sind mit KI gestaltet und nachbearbeitet.
+- Am Handy (bis 640 Pixel Breite und ab 520 Pixel Höhe, also nicht im Querformat) bleibt die Kopfzeile beim Scrollen oben stehen, die Regel steht gegen Ende von `seite.css` (Block `@media (max-width: 640px) and (min-height: 520px)`). Wer die Höhe der Kopfzeile ändert, passt dort `scroll-padding-top` an, sonst verdeckt sie nach einem Sprung die Überschrift.
 - `index.html`: Die Zeile `p:domain_verify` im Kopf verbindet die Website mit dem Pinterest-Profil `olebuntspecht`. Beim Überarbeiten stehen lassen.
 - `index.html`: Die Zeile `google-site-verification` im Kopf bestätigt die Website bei der Google Search Console. Auch sie muss stehen bleiben, sonst endet der Zugriff auf die Auswertung.
 - Schriften: Grandstander, Fredoka und Nunito unter der SIL Open Font License, Lizenztexte in `lizenzen/`.
