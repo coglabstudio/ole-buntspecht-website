@@ -1,4 +1,4 @@
-// Termine auf den Ausmalbild-Seiten: Was ein Datum nennt, steht im HTML mit hidden und data-bis="JJJJ-MM-TT" und wird bis einschließlich diesem Tag gezeigt.
+// Termine auf den Ausmalbild-Seiten und im Kalender: Was ein Datum nennt, steht im HTML mit hidden und data-bis="JJJJ-MM-TT" und wird bis einschließlich diesem Tag gezeigt.
 // Solange es zu sehen ist, verschwindet daneben die Fassung ohne Datum (data-ohne-termin). Danach und ohne Skript steht nur sie da.
 (function () {
   var d = new Date();

@@ -99,9 +99,9 @@ body.dino .blatt-buch > a img { transform: rotate(3deg); }
   body:has(.blatt-bild) .blatt-bild { display: block; position: relative; width: auto; color: #000; text-align: center; text-decoration: none; }
   /* unter dem Bild bleiben 12 mm für den Hinweis frei, das reicht auch für zwei Zeilen auf schmalem Papier */
   body:has(.blatt-bild) .blatt-bild img { height: calc(100vh - 12mm); object-fit: contain; border-radius: 0; box-shadow: none; transform: none; }
-  /* das zweite Bild im Link ist die große Datei (1240 px). Am Bildschirm ist sie versteckt und wird nicht geladen, zum Drucken holt Chromium sie nach.
-     Sie liegt genau über dem kleinen Bild. Fehlt sie, druckt das kleine wie bisher. */
-  body:has(.blatt-bild) .blatt-bild img + img { display: block !important; position: absolute; top: 0; left: 0; }
+  /* das zweite Bild im Link ist die große Datei (1240 px). Am Bildschirm ist sie versteckt, zum Drucken holt Chromium sie nach und wartet darauf etwa zwei Sekunden.
+     Sie liegt genau über dem kleinen Bild und hat keinen eigenen Hintergrund: Kommt sie nicht rechtzeitig, bleibt das kleine Bild sichtbar. */
+  body:has(.blatt-bild) .blatt-bild img + img { display: block !important; position: absolute; top: 0; left: 0; background: none; }
   /* der Hinweis setzt die Adresse aus dem href des Links zusammen, der Link muss also auf downloads/… zeigen */
   body:has(.blatt-bild) .blatt-bild::after { content: "Schärfer wird der Ausdruck mit dem PDF: ole-buntspecht.de/" attr(href); display: block; margin-top: 1.5mm; font: var(--text-klein); }
 }
