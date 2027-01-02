@@ -42,7 +42,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 - `assets/css/gratis.css` – Aufbau der Seiten `ausmalbild-*.html`, dort und auf `lesezeichen.html` geladen
 - `assets/css/lesezeichen.css` – Aufbau von `lesezeichen.html` und der Fächer auf der Startseite und auf `ausmalbild-geschichte.html`, nur dort geladen
 - `assets/css/kalender.css` – Aufbau von `mitmach-kalender.html`, nur dort geladen
-- `assets/fonts/` – Grandstander, Fredoka und Nunito, selbst gehostet (keine Anfragen an Google Fonts)
+- `assets/fonts/` – Grandstander, Fredoka und Nunito, selbst gehostet (keine Anfragen an Google Fonts). Die Startseite lädt die fünf Dateien im Kopf vor (`rel="preload"`), damit der Text beim Laden nicht springt. Wer eine Schrift tauscht, passt diese Zeilen mit an
 - `assets/bilder/` – Logo, Buchcover und Ausmalseiten
 - `assets/bilder/seiten/` – Beispielseiten; die Dateien mit `-bunt` sind digital ausgemalte Beispiele
 - `assets/bilder/vorschau/` – Vorschaubilder für geteilte Links (WhatsApp, Facebook, Pinterest), 1200 × 630
@@ -80,18 +80,18 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 
 ## Stile geändert?
 
-Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270104`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
+Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270105`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
 
 ## Neues Buch aufnehmen
 
-Umschlag (`cover/`, 900 × 1165), Beispielseiten (`seiten/`, 760 × 984), Vorschaubild (`vorschau/`, 1200 × 630) und Gratis-PDF anlegen, eine Buchseite nach dem Muster der anderen bauen und das Buch hier eintragen: Startseite (Regal, Buchkarte, Blick ins Buch, Gratis-Bilder), „Auch von Ole Buntspecht“ auf den anderen Buchseiten, Fußzeile aller Seiten, `sitemap.xml`.
+Umschlag (`cover/`, 900 × 1165), Beispielseiten (`seiten/`, 760 × 984), Vorschaubild (`vorschau/`, 1200 × 630) und Gratis-PDF anlegen, eine Buchseite nach dem Muster der anderen bauen und das Buch hier eintragen: Startseite (Regal, Buchkarte, Blick ins Buch, Gratis-Bilder und die Reihe der Umschläge darunter, `.gratis-buecher`, dort auch die Spaltenzahl in `.gratis-buecher ul` erhöhen), „Auch von Ole Buntspecht“ auf den anderen Buchseiten, Fußzeile aller Seiten, `sitemap.xml`.
 
 ## Neues Gratis-Ausmalbild aufnehmen
 
 1. PDF im A4-Format anlegen (`downloads/`), unten mit Webadresse und QR-Code zur Buchseite.
 2. Blatt als Bild ablegen (`assets/bilder/gratis/`, 1240 und 620 Pixel breit) und ein Vorschaubild (`vorschau/`, 1200 × 630).
 3. Seite `ausmalbild-….html` nach dem Muster der anderen bauen. Der Dateiname und der Seitentitel nennen das Wort, nach dem Eltern suchen, zum Beispiel „Ausmalbild Dino“.
-4. Auf der Startseite (Abschnitt „Gratis“) verlinken und dort die Zahl in der Überschrift anpassen. Unter „Auch gratis zum Ausdrucken“ zeigt jede Seite `ausmalbild-*.html` vier andere Bilder: das neue auf passenden Seiten gegen ein älteres tauschen. Die Seite in `sitemap.xml` eintragen.
+4. Auf der Startseite (Abschnitt „Gratis“) verlinken. Die Bilder stehen dort nach der Jahreszeit. Vorn steht, was gerade passt: im Januar die vier Winterbilder und Fasching. Dann folgt je ein Bild ohne Anlass aus dem Dino-, dem Dackel- und dem Capybara-Buch, damit oben alle vier Bücher vorkommen. Danach kommen die Bilder mit Anlass in der Reihenfolge des Jahres (vom Osterhasen bis zum Vorlesetag), am Schluss die übrigen Bilder ohne Anlass. Wenn die Jahreszeit wechselt, die passenden Bilder nach vorn holen und die Karten wieder abwechselnd mit `ob-karte--links` und `ob-karte--rechts` auszeichnen. Wie viele Bilder es sind, steht in der Tabelle „Seiten“ in der Zeile `index.html`. Unter „Auch gratis zum Ausdrucken“ zeigt jede Seite `ausmalbild-*.html` vier andere Bilder: das neue auf passenden Seiten gegen ein älteres tauschen. Die Seite in `sitemap.xml` eintragen.
 
 Was mit den Gratis-Bildern erlaubt ist, steht auf jeder Seite `ausmalbild-*.html` im Kasten „Kopieren erlaubt“ (`#nutzung`). Die Angaben `license` und `acquireLicensePage` für Google zeigen dorthin. Wer die Regeln ändert, ändert sie auf allen Seiten.
 
