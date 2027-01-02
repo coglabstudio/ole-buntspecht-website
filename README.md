@@ -51,7 +51,6 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten, de
 - `assets/js/galerie.js` – Großansicht der Beispielseiten (eigenes kleines Skript, lädt nichts von fremden Servern)
 - `assets/js/kalender.js` – markiert im Mitmach-Kalender den nächsten und vergangene Termine
 - `assets/js/termine.js` – zeigt auf den Ausmalbild-Seiten und im Kalender, was ein Datum nennt, nur bis zu diesem Tag (siehe „Termine auf den Ausmalbild-Seiten“)
-- `favicon.ico`, `assets/bilder/favicon.png`, `assets/bilder/favicon.svg` – Symbol im Browser-Tab (siehe „Symbol im Browser-Tab“)
 - `sitemap.xml`, `robots.txt` – Angaben für Suchmaschinen; neue Seiten in der Sitemap ergänzen
 - `downloads/ausmalbild-enten-taxi.pdf` – Gratis-Ausmalbild (A4) aus dem Capybara-Buch, verlinkt auf der Startseite, der Capybara-Seite und `ausmalbild-capybara-enten.html`
 - `downloads/ausmalbild-schneemann.pdf` – Gratis-Ausmalbild (A4) aus dem Waldbuch, verlinkt auf der Startseite, der Waldbuch-Seite und `ausmalbild-winter-schneemann.html`
@@ -116,12 +115,6 @@ Im Link `.blatt-bild` steht hinter dem Vorschaubild ein zweites, verstecktes Bil
 
 Geprüft ist das nur in Chromium, nicht in Safari, Firefox oder an einem Drucker.
 
-## Symbol im Browser-Tab
-
-`favicon.ico` im Hauptordner (16, 32 und 48 Pixel) und `assets/bilder/favicon.png` (64 Pixel) zeigen den Kopf des Spechts aus dem Logo. Beide sind im Kopf jeder Seite verlinkt. Die Vorlage ist `assets/bilder/favicon.svg` mit zwei Zeichnungen: der großen (Fläche `0 0 64 64`) und einer eigenen für 16 Pixel (`favicon.svg#klein`). `assets/bilder/apple-touch-icon.png` bleibt das ganze Logo.
-
-Nach einer Änderung an der Vorlage neu bauen: `node <Technik>/favicon-rastern.js <Repo> <Zwischenordner>` rendert die vier Größen mit Chromium (braucht Node mit Playwright; Node sucht es vom Ordner `<Technik>` aus, also dort einmal `npm install playwright` und `npx playwright install chromium` ausführen oder `NODE_PATH` auf den Ordner mit Playwright setzen), `python3 <Technik>/favicon-packen.py <Zwischenordner> <Repo>` schreibt daraus `favicon.png` und `favicon.ico` (braucht Pillow). Wofür `<Technik>` und `<Repo>` stehen, sagt der Abschnitt „Vor dem Veröffentlichen prüfen“.
-
 ## Links in den PDFs
 
 Webadresse und QR-Code sind in den PDFs antippbar. Die sieben Zusatzblätter haben keinen QR-Code, dort ist es nur die Adresse. Fehlen die unsichtbaren Link-Flächen, ergänzt sie das Skript `pdf-links.py`: `python3 <Technik>/pdf-links.py <Repo>/downloads/` (wofür `<Technik>` und `<Repo>` stehen, sagt der nächste Abschnitt). Am Aussehen und am Druck ändert sich nichts. Nach jedem Neubau eines PDFs aus seiner Vorlage das Skript noch einmal laufen lassen, es ergänzt nur, was fehlt (`--nur-pruefen` zeigt es vorher). Es braucht Python mit pypdf, pdfplumber, Pillow und zxing-cpp sowie pdftoppm (Poppler).
@@ -130,9 +123,9 @@ Das Skript setzt voraus: Die Adresse steht als Text im PDF, die Seite ist nicht 
 
 ## Vor dem Veröffentlichen prüfen
 
-Die Skripte `pruefen.py`, `pdf-links.py`, `favicon-rastern.js` und `favicon-packen.py` liegen nicht in diesem Repo, sondern im Projektordner unter `Website/Technik/`. In den Befehlen steht `<Technik>` für diesen Ordner und `<Repo>` für den Ordner dieser Website.
+Die Skripte `pruefen.py` und `pdf-links.py` liegen nicht in diesem Repo, sondern im Projektordner unter `Website/Technik/`. In den Befehlen steht `<Technik>` für diesen Ordner und `<Repo>` für den Ordner dieser Website.
 
-`python3 <Technik>/pruefen.py <Repo>` muss mit „0 Fehler“ enden. Es meldet tote Links und Anker, fehlende Dateien (auch Vorschaubilder und andere Adressen mit `https://ole-buntspecht.de/`), abweichende Fußzeilen und Menüs, ungleiche Versionsnummern der Stile und Seiten, die in der Sitemap fehlen. Das Muster der Termine prüft es Element für Element: `data-bis` ohne `hidden`, ein Datum, das es nicht gibt, eine Fassung ohne Datum ohne Gegenstück, `termine.js` ohne `defer`. Bei den Einträgen im Mitmach-Kalender prüft es `data-von`, `data-bis` und `data-wann`. Dazu kommen die Zeilen für das Tab-Symbol, das zweite Bild für den Druck, die Pfade in `404.html` und die eigene Adresse in `canonical` und `og:url`. Hinweise sind erlaubt: Ab dem 11. Januar 2027 nennt das Skript zum Beispiel abgelaufene Termine, die beim nächsten Umstellen ersetzt werden können. Lesen kann es nicht. Ob ein Text zu seinem Datum passt, muss ein Mensch ansehen.
+`python3 <Technik>/pruefen.py <Repo>` muss mit „0 Fehler“ enden. Es meldet tote Links und Anker, fehlende Dateien (auch Vorschaubilder und andere Adressen mit `https://ole-buntspecht.de/`), abweichende Fußzeilen und Menüs, ungleiche Versionsnummern der Stile und Seiten, die in der Sitemap fehlen. Das Muster der Termine prüft es Element für Element: `data-bis` ohne `hidden`, ein Datum, das es nicht gibt, eine Fassung ohne Datum ohne Gegenstück, `termine.js` ohne `defer`. Bei den Einträgen im Mitmach-Kalender prüft es `data-von`, `data-bis` und `data-wann`. Dazu kommen die Zeile für das Tab-Symbol, das zweite Bild für den Druck, die Pfade in `404.html` und die eigene Adresse in `canonical` und `og:url`. Hinweise sind erlaubt: Ab dem 11. Januar 2027 nennt das Skript zum Beispiel abgelaufene Termine, die beim nächsten Umstellen ersetzt werden können. Lesen kann es nicht. Ob ein Text zu seinem Datum passt, muss ein Mensch ansehen.
 
 `python3 <Technik>/pdf-links.py <Repo>/downloads/ --nur-pruefen` prüft die Links in den PDFs und muss „0 fehlen“ und „0 Meldungen“ melden. Unter „Ohne lesbaren QR-Code“ stehen genau die sieben Zusatzblätter: Briefbogen, Fledermausblatt, Himmelskarte, Igel- und Maulwurf-Fundzettel und die beiden Vogelkarten. Ein anderer Name dort heißt, dass sich der QR-Code auf diesem Blatt nicht lesen lässt.
 
