@@ -49,6 +49,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #16304a; outline-off
 /* Fußzeile auf rinde-dunkel */
 .fuss a { color: #fff7e8; }
 .fuss a:hover { color: #ffffff; }
+.fuss a:focus-visible { outline-color: #fff7e8; }
 
 /* Fragen für Eltern */
 summary { cursor: pointer; }
@@ -197,7 +198,7 @@ a.gross:hover .ob-karte { transform: rotate(0) scale(1.03); }
 .weiter { display: flex; justify-content: center; margin-top: clamp(28px, 4vw, 44px); }
 
 /* Buchseiten oben */
-.buchkopf { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); grid-template-areas: "cover titel" "cover text" "cover kauf"; column-gap: var(--abstand-xl); row-gap: var(--abstand-m); margin-top: clamp(16px, 3vw, 36px); }
+.buchkopf { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); grid-template-areas: "cover titel" "cover kauf" "cover text"; column-gap: var(--abstand-xl); row-gap: var(--abstand-m); margin-top: clamp(16px, 3vw, 36px); }
 .buchkopf-cover { grid-area: cover; align-self: center; }
 .buchkopf-cover img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 8px 10px 0 0 #7d5232; transform: rotate(-2deg); }
 body.dino .buchkopf-cover img { box-shadow: 8px 10px 0 0 #16304a; transform: rotate(2deg); }
@@ -208,6 +209,26 @@ body.dackel .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1c3b4a; }
 .buchkopf-text { grid-area: text; }
 .buchkopf-kauf { grid-area: kauf; align-self: start; display: flex; flex-direction: column; align-items: flex-start; gap: var(--abstand-m); }
 .buchkopf-kauf .einleitung { font-size: 36px; }
+
+/* Buchseiten: Preis und Amazon-Knopf noch einmal am Ende von „Das steckt drin“ */
+.kauf-unten { flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px 32px; }
+/* Buchseiten: Gratis-Bilder aus diesem Buch, höchstens vier je Reihe, immer in der Mitte */
+.buch-gratis { display: flex; flex-direction: column; align-items: center; gap: clamp(28px, 4vw, 44px); text-align: center; }
+.buch-gratis ul { --luecke: clamp(18px, 3vw, 40px); list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(24px, 3vw, 36px) var(--luecke); width: 100%; max-width: 880px; }
+.buch-gratis li { flex: 0 0 calc((100% - 3 * var(--luecke)) / 4 - .1px); }
+.buch-gratis a { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.buch-gratis .ob-karte { width: 100%; }
+.buch-gratis .ob-karte--links { transform: rotate(-3deg); }
+.buch-gratis .ob-karte--rechts { transform: rotate(3deg); }
+.buch-gratis a:hover .ob-karte { transform: rotate(0) scale(1.03); }
+@media (max-width: 640px) {
+  /* am Handy drei je Reihe ohne Satz darunter, wie die Beispielseiten; genau vier Bilder stehen als zwei mal zwei */
+  .buch-gratis ul { --luecke: 16px; gap: 22px var(--luecke); }
+  .buch-gratis li { flex-basis: calc((100% - 2 * var(--luecke)) / 3 - .1px); }
+  .buch-gratis ul:has(> li:first-child:nth-last-child(4)) { max-width: calc((100% - 2 * 16px) / 3 * 2 + 16px); }
+  .buch-gratis ul:has(> li:first-child:nth-last-child(4)) > li { flex-basis: calc((100% - var(--luecke)) / 2 - .1px); }
+  .buch-gratis .bildunterschrift { display: none; }
+}
 
 /* „Auch von Ole Buntspecht“ am Ende jeder Buchseite */
 .auch { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--abstand-l); margin-top: var(--abstand-l); }
@@ -277,7 +298,7 @@ body.dackel .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1c3b4a; }
   .start { row-gap: 18px; }
   .start-titel { gap: 14px; }
   .start-titel .einleitung { display: none; }
-  .ob-banderole > .banderole-text { font-size: 18px !important; font-weight: 700; padding-left: .9em; padding-right: .9em; }
+  .ob-banderole > .banderole-text { font-size: 19px !important; font-weight: 700; padding-left: .9em; padding-right: .9em; }
   /* Regal bis an den Bildschirmrand, zwei Umschläge je Reihe */
   .regal { width: auto; justify-self: stretch; margin: 0 calc(-1 * clamp(20px, 4vw, 32px)); grid-template-columns: repeat(2, minmax(0, 165px)); justify-content: center; gap: 30px 34px; padding: 34px 20px 26px; border-radius: 0; }
   .regal-buch { gap: 18px; }
@@ -303,10 +324,10 @@ body.dackel .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1c3b4a; }
   .paar figcaption { margin-top: 14px; }
   .galerie { gap: 18px 14px; margin-top: 32px; }
   .galerie figcaption { display: none; }
-  .galerie .ob-karte { padding: 3px; box-shadow: 3px 4px 0 0 #7d5232; }
-  body.dino .galerie .ob-karte { box-shadow: 3px 4px 0 0 #16304a; }
-  body.capy .galerie .ob-karte { box-shadow: 3px 4px 0 0 #1f4d3a; }
-  body.dackel .galerie .ob-karte { box-shadow: 3px 4px 0 0 #1c3b4a; }
+  .galerie .ob-karte, .buch-gratis .ob-karte { padding: 3px; box-shadow: 3px 4px 0 0 #7d5232; }
+  body.dino .galerie .ob-karte, body.dino .buch-gratis .ob-karte { box-shadow: 3px 4px 0 0 #16304a; }
+  body.capy .galerie .ob-karte, body.capy .buch-gratis .ob-karte { box-shadow: 3px 4px 0 0 #1f4d3a; }
+  body.dackel .galerie .ob-karte, body.dackel .buch-gratis .ob-karte { box-shadow: 3px 4px 0 0 #1c3b4a; }
   /* Gratis-Bilder als Liste: Bild links, Satz und Knopf rechts */
   .gratis { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .gratis figure { display: grid; grid-template-columns: 124px minmax(0, 1fr); grid-template-rows: 1fr 1fr; column-gap: 24px; row-gap: 14px; text-align: left; }
@@ -359,7 +380,8 @@ body.dackel .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1c3b4a; }
 }
 @media (max-width: 905px) { .menue li.nur-breit { display: none; } }
 /* Lesezeichen: am Handy und neben „Blick ins Buch“ und „Das steckt drin“ ist kein Platz */
-@media (max-width: 719px), (min-width: 906px) and (max-width: 1039px) { .menue li.nicht-eng { display: none; } }
+@media (max-width: 719px) { .menue li.nicht-eng { display: none; } }
+@media (min-width: 906px) and (max-width: 1039px) { .menue li.nur-breit ~ li.nicht-eng { display: none; } }
 /* Vier Menüpunkte am Handy */
 @media (max-width: 640px) { .menue .nicht-handy { display: none; } }
 @media (max-width: 430px) { .menue a { padding: 0 7px; font-size: 16px; } }
@@ -371,4 +393,11 @@ body.dackel .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1c3b4a; }
 @media (min-width: 480px) and (max-width: 785px), (min-width: 840px) and (max-width: 1120px) {
   .fuss-kontakt { flex-basis: 168px; }
   .fuss-recht { flex-basis: 150px; }
+}
+
+/* Am Handy läuft die Kopfzeile mit, damit Bücher und Gratis-Bilder von überall einen Tipp entfernt sind.
+   scroll-padding-top hält Sprungziele wie #gratis (Postkarten) unter der Leiste frei. */
+@media (max-width: 640px) and (min-height: 520px) {
+  #top > header { position: sticky; top: 0; z-index: 20; box-shadow: 0 2px 0 0 rgba(125, 82, 50, .16); }
+  html { scroll-padding-top: 84px; }
 }
