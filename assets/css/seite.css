@@ -19,7 +19,8 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #16304a; outline-off
   padding-right: clamp(20px, 4vw, 32px);
 }
 
-/* Knöpfe: Farben stehen am Knopf selbst, der harte Schatten „drückt“ beim Darüberfahren */
+/* Knöpfe: Farben stehen am Knopf selbst, der harte Schatten „drückt“ beim Darüberfahren.
+   Gefüllt sind nur „Bei Amazon ansehen“ und das Herunterladen eines PDFs, Wege innerhalb der Website sind weiß. */
 .knopf {
   display: inline-flex;
   align-items: center;
@@ -44,16 +45,29 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #16304a; outline-off
   text-decoration: none;
   font: 700 18px/1.2 Fredoka, Nunito, system-ui, sans-serif;
 }
-.menue a:hover { background: #ffffff; }
+.menue a:hover, .menue a[aria-current="page"] { background: #ffffff; }
 
 /* Fußzeile auf rinde-dunkel */
 .fuss a { color: #fff7e8; }
 .fuss a:hover { color: #ffffff; }
 .fuss a:focus-visible { outline-color: #fff7e8; }
+/* Links der Fußzeile: höher, damit sie sich am Handy sicher treffen lassen */
+.fuss ul { gap: 0 !important; margin-top: 3px !important; }
+.fuss li a { display: inline-block; padding: 7px 0; }
+
+/* Sprungmarke für die Tastatur: erscheint erst, wenn sie den Fokus hat */
+.sprung { position: absolute; left: 12px; top: -80px; z-index: 40; display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; background: #ffffff; color: #5a3920; border: 3px solid #7d5232; border-radius: 12px; font: 700 18px/1.1 Fredoka, Nunito, system-ui, sans-serif; text-decoration: none; }
+.sprung:focus { top: 12px; }
+/* Text nur für Vorleseprogramme */
+.nur-vorlesen { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 
 /* Fragen für Eltern */
 summary { cursor: pointer; }
 summary::marker { color: #7d5232; }
+/* die ganze Karte öffnet die Antwort, nicht nur die Textzeile */
+.frage > summary { padding: 18px var(--abstand-m); border-radius: var(--rund-rahmen); }
+.frage[open] > summary { padding-bottom: 0; }
+.frage > p { padding: 0 var(--abstand-m) 18px; }
 
 /* Dino-Seite: Links im Inhalt in dino-nacht */
 body.dino main a { color: #16304a; }
@@ -83,13 +97,18 @@ body.dino main a.knopf--wald, body.capy main a.knopf--wald, body.dackel main a.k
 body.capy main a.knopf--dino, body.dackel main a.knopf--dino { color: #16304a; }
 body.dino main a.knopf--capy, body.capy main a.knopf--capy, body.dackel main a.knopf--capy { color: #1b4232; }
 body.dino main a.knopf--dackel, body.capy main a.knopf--dackel, body.dackel main a.knopf--dackel { color: #122c38; }
+/* weiße Knöpfe behalten auf den Seiten der anderen Bücher ihre eigene Schriftfarbe */
+body.dino main a.knopf--papier, body.capy main a.knopf--papier, body.dackel main a.knopf--papier { color: #5a3920; }
+body.capy main a.knopf--papier-dino, body.dackel main a.knopf--papier-dino { color: #16304a; }
+body.dino main a.knopf--papier-capy, body.dackel main a.knopf--papier-capy { color: #1f4d3a; }
+body.dino main a.knopf--papier-dackel, body.capy main a.knopf--papier-dackel { color: #1c3b4a; }
 .knopfreihe { display: flex; flex-wrap: wrap; gap: var(--abstand-m); }
 
 /* Kopfzeile */
 .kopfzeile { display: flex; align-items: center; justify-content: space-between; gap: var(--abstand-m); padding-top: var(--abstand-m); padding-bottom: var(--abstand-s); }
 .kopfzeile > a { flex: 0 0 auto; display: inline-flex; padding: 4px; background: #ffffff; border-radius: 50%; }
 .kopfzeile > a img { display: block; width: 72px; height: 72px; }
-.menue ul { list-style: none; padding: 0; display: flex; gap: 4px; }
+.menue ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; }
 .menue a { color: #5a3920; white-space: nowrap; }
 
 /* Startseite oben */
@@ -156,6 +175,8 @@ a.gross:hover .ob-karte { transform: rotate(0) scale(1.03); }
 /* Großansicht */
 .grossansicht { width: fit-content; max-width: 94vw; max-height: 96vh; padding: 0; border: 0; border-radius: 20px; background: #fff7e8; color: #5a3920; box-shadow: 8px 10px 0 0 #7d5232; }
 .grossansicht::backdrop { background: rgba(22, 48, 74, .78); }
+/* solange die Großansicht offen ist, bleibt die Seite dahinter stehen */
+html:has(dialog[open]) { overflow: hidden; }
 .grossansicht-innen { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 14px; }
 .grossansicht img { display: block; width: auto; max-width: 100%; height: auto; max-height: calc(96vh - 150px); background: #ffffff; border-radius: 9px; }
 .grossansicht p { max-width: 30em; font-size: 18px; text-align: center; }
@@ -170,6 +191,9 @@ a.gross:hover .ob-karte { transform: rotate(0) scale(1.03); }
 .gratis .ob-karte--links { transform: rotate(-3deg); }
 .gratis .ob-karte--rechts { transform: rotate(3deg); }
 .gratis .knopf { margin-top: auto; }
+/* Zeile mit dem Buch unter dem Satz; am Handy ist dafür kein Platz, dort stehen die Umschläge unter den Bildern */
+.aus-buch { display: block; margin-top: 6px; font: 600 15px/1.3 Nunito, system-ui, sans-serif; }
+@media (max-width: 640px) { .aus-buch { display: none; } }
 /* mehr als drei Bilder: vier je Reihe; die letzte Reihe steht in der Mitte */
 @media (min-width: 641px) {
   .gratis--viele { --je: 4; --luecke: clamp(18px, 3vw, 48px); display: flex; flex-wrap: wrap; gap: 44px var(--luecke); width: 100%; max-width: calc(var(--je) * 240px + (var(--je) - 1) * var(--luecke)); }

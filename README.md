@@ -44,7 +44,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 - `assets/css/lesezeichen.css` – Aufbau von `lesezeichen.html` und der Fächer auf der Startseite und auf `ausmalbild-geschichte.html`, nur dort geladen
 - `assets/css/kalender.css` – Aufbau von `mitmach-kalender.html`, nur dort geladen
 - `assets/fonts/` – Grandstander, Fredoka und Nunito, selbst gehostet (keine Anfragen an Google Fonts). Die Startseite lädt die fünf Dateien im Kopf vor (`rel="preload"`), damit der Text beim Laden nicht springt. Wer eine Schrift tauscht, passt diese Zeilen mit an
-- `assets/bilder/` – Logo, Buchcover und Ausmalseiten
+- `assets/bilder/` – Logo, Buchcover und Ausmalseiten. Jeder Umschlag liegt in `cover/` zweimal: `<buch>.jpg` (900 × 1165) und `<buch>-540.jpg` (540 × 699) für kleine Anzeigen. Die Seiten nennen beide in `srcset`, der Browser lädt die passende
 - `assets/bilder/seiten/` – Beispielseiten; die Dateien mit `-bunt` sind digital ausgemalte Beispiele
 - `assets/bilder/vorschau/` – Vorschaubilder für geteilte Links (WhatsApp, Facebook, Pinterest), 1200 × 630
 - `assets/bilder/gratis/` – die Gratis-Blätter als Bild (A4 mit Webadresse und QR-Code), 1240 × 1753 und als `-klein` 620 × 877. Dazu die Lesezeichen: `lesezeichen-<tier>.png` (440 × 1183, zum Ausmalen), `-bunt.png` (340 × 914, ausgemalt für den Fächer), `lesezeichen-set-1-blatt.png` (1753 × 1240) und `-klein.png` (877 × 620)
@@ -83,9 +83,17 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 
 Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270106`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
 
+## Regeln für Knöpfe, Fußzeile und Kalender
+
+- Gefüllte Knöpfe gibt es nur für zwei Ziele: Amazon und PDF zum Herunterladen. Alle Knöpfe, die auf eine andere Seite der Website führen, sind weiß (`knopf--papier`, `knopf--papier-dino`, `knopf--papier-capy`, `knopf--papier-dackel`). Auf den Buchseiten ist der PDF-Knopf neben dem Amazon-Knopf weiß, damit Amazon dort der Hauptknopf bleibt.
+- Gleiche Ziele heißen überall gleich: „Zum Bild“, „Zum Buch“, „Mehr im Buch“ (Sprung zum Buch-Abschnitt derselben Seite), „Alle Gratis-Ausmalbilder“, „PDF herunterladen“. Das sichtbare Wort steht auch im `aria-label`, sonst finden Sprachsteuerungen den Knopf nicht.
+- Jede Seite beginnt mit der Sprungmarke „Zum Inhalt“ (`.sprung`), die nur mit der Tastatur sichtbar wird und zu `<main id="inhalt">` führt.
+- Die Fußzeile ist auf allen Seiten gleich (Bücher, Mitmachen, Kontakt mit Instagram und Pinterest, Rechtliches). Eine Änderung gehört in alle HTML-Dateien, auch in `404.html`.
+- `mitmach-kalender.html` gilt für ein Jahr. Im Dezember die Termine des neuen Jahres eintragen und die Jahreszahl in Titel, Beschreibung und Überschrift ändern.
+
 ## Neues Buch aufnehmen
 
-Umschlag (`cover/`, 900 × 1165), Beispielseiten (`seiten/`, 760 × 984), Vorschaubild (`vorschau/`, 1200 × 630) und Gratis-PDF anlegen, eine Buchseite nach dem Muster der anderen bauen und das Buch hier eintragen: Startseite (Regal, Buchkarte, Blick ins Buch, Gratis-Bilder und die Reihe der Umschläge darunter, `.gratis-buecher`, dort auch die Spaltenzahl in `.gratis-buecher ul` erhöhen), „Auch von Ole Buntspecht“ auf den anderen Buchseiten, Fußzeile aller Seiten (auch in `404.html`), `sitemap.xml`. Auf der Buchseite steht der Amazon-Knopf zweimal, im Kopf und am Ende von „Das steckt drin“.
+Umschlag (`cover/`, 900 × 1165 und als `-540.jpg` 540 × 699), Beispielseiten (`seiten/`, 760 × 984), Vorschaubild (`vorschau/`, 1200 × 630) und Gratis-PDF anlegen, eine Buchseite nach dem Muster der anderen bauen und das Buch hier eintragen: Startseite (Regal, Buchkarte, Blick ins Buch, Gratis-Bilder und die Reihe der Umschläge darunter, `.gratis-buecher`, dort auch die Spaltenzahl in `.gratis-buecher ul` erhöhen), „Auch von Ole Buntspecht“ auf den anderen Buchseiten, Fußzeile aller Seiten (auch in `404.html`), `sitemap.xml`. Auf der Buchseite steht der Amazon-Knopf zweimal, im Kopf und am Ende von „Das steckt drin“.
 
 ## Neues Gratis-Ausmalbild aufnehmen
 
