@@ -72,6 +72,7 @@ body.dino .blatt-buch > a img { transform: rotate(3deg); }
   .zaehlung-bild { width: min(70vw, 300px); justify-self: center; }
   .zaehlung-bild img { box-shadow: 5px 7px 0 0 var(--kontur); }
   .zaehlung-text .knopf, .zaehlung-text .knopf + .text { align-self: center; }
+  .zaehlung-text .knopf { padding: 0 14px; font-size: 17px; }
   .blatt-tipps { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .blatt-tipps li { padding: 18px; }
   .blatt-buch { grid-template-columns: 104px minmax(0, 1fr); gap: 22px; align-items: start; }
