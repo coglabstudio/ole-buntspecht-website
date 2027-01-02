@@ -20,7 +20,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten, de
 | `ausmalbild-dino-t-rex.html` | Gratis-Ausmalbild T-Rex mit Teddy, führt zum Dino-Buch (seit 22.12.2026) |
 | `ausmalbild-capybara-enten.html` | Gratis-Ausmalbild Enten-Taxi, führt zum Capybara-Buch (seit 22.12.2026) |
 | `ausmalbild-fasching.html` | Gratis-Ausmalbild „Verkleiden macht Spaß“ für Fasching und Karneval, führt zum Capybara-Buch (seit 23.12.2026) |
-| `ausmalbild-weltall.html` | Gratis-Ausmalbild Weltall-Dino, mit Abschnitt „MINTmachtage“ (Aktionstag 22.6.2027, das Datum läuft von selbst ab, siehe „Termine auf den Ausmalbild-Seiten“) und Bild vom Raumanzug, führt zum Dino-Buch (seit 1.1.2027) |
+| `ausmalbild-weltall.html` | Gratis-Ausmalbild Weltall-Dino, mit Abschnitt „MINTmachtage“ (Aktionstag 22.6.2027, Thema und Material gelten für 2027, alles läuft von selbst ab, siehe „Termine auf den Ausmalbild-Seiten“) und Bild vom Raumanzug, führt zum Dino-Buch (seit 1.1.2027) |
 | `ausmalbild-pirat.html` | Gratis-Ausmalbild Piraten-Dino, führt zum Dino-Buch (seit 23.12.2026) |
 | `ausmalbild-sterne.html` | Gratis-Ausmalbild „Sterne gucken mit der Eule“, mit Abschnitt „Astronomietag“ und Himmelskarte (gilt für den 13.3.2027, Karte und Anleitung verschwinden nach dem 20.3.2027 von selbst, siehe „Termine auf den Ausmalbild-Seiten“), führt zum Capybara-Buch (seit 1.1.2027) |
 | `ausmalbild-geschichte.html` | Gratis-Ausmalbild „Nur noch eine Geschichte!“, mit Abschnitt „Bundesweiter Vorlesetag“ und Hinweis auf die Lesezeichen (Termin 19.11.2027, das Datum läuft von selbst ab; ab Juli 2027 Anmeldung, Material und Links auf vorlesetag.de prüfen), führt zum Capybara-Buch (seit 2.1.2027) |
@@ -91,25 +91,28 @@ Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270107`). Na
 - Gleiche Ziele heißen überall gleich: „Zum Bild“, „Zum Buch“, „Mehr im Buch“ (Sprung zum Buch-Abschnitt derselben Seite), „Alle Gratis-Ausmalbilder“, „PDF herunterladen“ (wo es eng ist „PDF laden“). Hat die Knopfreihe beim Ausmalbild zwei PDF-Knöpfe, heißt der erste „Ausmalbild herunterladen“ und der zweite nennt das Blatt, zum Beispiel „Vogelkarte herunterladen“ oder „Igelblatt mit Fundzettel“. Liegt das zweite PDF nur weiter unten in einem eigenen Abschnitt (Himmelskarte, Briefbogen), bleibt oben „PDF herunterladen“. Auf den Buchseiten heißt der weiße PDF-Knopf „Gratis-Ausmalbild (PDF)“, am Handy „Gratis-Bild (PDF)“. Das sichtbare Wort steht auch im `aria-label`, sonst finden Sprachsteuerungen den Knopf nicht.
 - Jede Seite beginnt mit der Sprungmarke „Zum Inhalt“ (`.sprung`), die nur mit der Tastatur sichtbar wird und zu `<main id="inhalt">` führt.
 - Die Fußzeile ist auf allen Seiten gleich (Bücher, Mitmachen, Kontakt mit Instagram und Pinterest, Rechtliches). Eine Änderung gehört in alle HTML-Dateien, auch in `404.html`.
-- `mitmach-kalender.html` gilt für ein Jahr. Im Dezember die Termine des neuen Jahres eintragen und die Jahreszahl in Titel, Beschreibung und Überschrift ändern.
+- `mitmach-kalender.html` gilt für ein Jahr. Im Dezember die Termine des neuen Jahres eintragen und die Jahreszahl in Titel, Beschreibung und Überschrift ändern. Die Jahreszahl steht auch im Vorschaubild `assets/bilder/vorschau/mitmach-kalender.jpg` (im Bild selbst, es muss also neu gebaut werden) und in dessen Beschreibung (`og:image:alt`). Bei derselben Gelegenheit die Termine auf den Ausmalbild-Seiten erneuern (nächster Abschnitt).
 
 ## Termine auf den Ausmalbild-Seiten
 
 - Im HTML steht immer die Fassung ohne Datum, zum Beispiel „Jedes Jahr im Januar“. So sieht die Seite nach dem Termin, in späteren Jahren und ohne JavaScript aus.
 - Alles, was ein Datum des laufenden Jahres nennt, steht in einem Element mit `hidden` und `data-bis="JJJJ-MM-TT"`. `assets/js/termine.js` zeigt es bis einschließlich diesem Tag (Datum des Geräts, wie im Kalender). Danach verschwindet es von selbst, niemand muss die Seite anfassen.
-- Die Fassung ohne Datum steht direkt daneben im selben Elternelement und trägt `data-ohne-termin`. Solange das Datum zu sehen ist, blendet das Skript sie aus. Je Elternelement gibt es nur ein solches Paar. Beispiel: `<p class="einleitung"><span hidden data-bis="2027-01-10">8. bis 10. Januar 2027</span><span data-ohne-termin>Jedes Jahr im Januar</span></p>`.
-- Neues Jahr: in den vorhandenen Elementen den Text und `data-bis` austauschen, sonst nichts. Ein Satz ohne Gegenstück (zum Beispiel „2027 ist das Freitag, der 19. März.“) bekommt nur `hidden` und `data-bis`.
-- Das Skript steht im Kopf der Seite mit `defer blocking="render"`. Chrome und Edge zeigen die Seite damit erst, wenn die Termine eingeblendet sind, und der Text springt nicht. Eine Seite, die das Muster neu bekommt, braucht diese Zeile auch.
-- Himmelskarte: Auf `ausmalbild-sterne.html` hängen Bild, Anleitung, Knopf und der Link oben am selben Muster (sechs Elemente mit `data-bis="2027-03-20"`), in `mitmach-kalender.html` der Satz und der Knopf beim Astronomietag. Für eine neue Karte PDF und Bilder tauschen und das Datum an allen Stellen ändern. Ohne Karte steht der Abschnitt einspaltig und mittig (`gratis.css`).
-- Drei Sätze nennen ein Jahr und laufen nicht von selbst ab, einmal im Jahr ansehen: „geht es 2027 um die Raumfahrt“ (`ausmalbild-weltall.html`), „Bei der Zählung im Januar 2026“ (`ausmalbild-voegel-im-winter.html`) und „Bei der Zählung im Mai 2026“ (`ausmalbild-nestbau.html`).
+- Die Fassung ohne Datum steht direkt daneben im selben Elternelement und trägt `data-ohne-termin`. Solange das Datum zu sehen ist, blendet das Skript sie aus. Stehen im selben Elternelement mehrere datierte Elemente neben einer Fassung ohne Datum, tragen sie dasselbe Datum, sonst erscheint die Fassung ohne Datum erst nach dem letzten. Beispiel: `<p class="einleitung"><span hidden data-bis="2027-01-10">8. bis 10. Januar 2027</span><span data-ohne-termin>Jedes Jahr im Januar</span></p>`.
+- Neues Jahr: in den vorhandenen Elementen den Text und `data-bis` austauschen, sonst nichts. Ein Satz ohne Gegenstück (zum Beispiel „2027 ist das Freitag, der 19. März.“) bekommt nur `hidden` und `data-bis`. Ein Satz, der erst ab einem Tag gilt („Ab dem 22. Februar 2027 gibt es …“), trägt als `data-bis` den Tag davor, sein Gegenstück ist die Fassung für danach („Es gibt …“). Datierte Elemente dürfen ineinander stehen: Auf `ausmalbild-maulwurf.html` verschwindet „Mai und “ nach dem 31.5.2027, der Rest der Zeile nach dem 30.9.2027.
+- Das Skript steht im Kopf der Seite mit `defer blocking="render"`, auf den Bildseiten vor `galerie.js`. Chrome und Edge zeigen die Seite damit erst, wenn die Termine eingeblendet sind, und der Text springt nicht. Die Seite wartet dafür auf diese eine kleine Datei. In Firefox und Safari ist das nicht geprüft: Kennt ein Browser `blocking="render"` nicht, erscheint zuerst die Fassung ohne Datum und gleich danach das Datum. Eine Seite, die das Muster neu bekommt, braucht diese Zeile auch.
+- Himmelskarte: Auf `ausmalbild-sterne.html` hängen Bild, Anleitung, Knopf und der Link oben am selben Muster (sechs Elemente mit `data-bis="2027-03-20"`, dazu zweimal `2027-03-13` für die Angabe des Tages), in `mitmach-kalender.html` der Satz und der Knopf beim Astronomietag. Eine neue Karte gilt für einen anderen Abend: PDF und Bilder tauschen (die Dateinamen nennen Monat und Jahr), die vier Schritte der Anleitung und den Bildtext neu schreiben und die Daten an allen Stellen ändern. Ohne Karte steht der Abschnitt einspaltig und mittig (`gratis.css`).
+- Weltall: Thema, Motto und Material der MINTmachtage 2027 laufen am 31.12.2027 ab. Danach steht dort nur noch „Das Thema der MINTmachtage 2027 der Stiftung Kinder forschen: die Raumfahrt.“ Für ein neues Jahr beide Fassungen ersetzen.
+- Zwei Sätze nennen ein Jahr und laufen nicht ab, bleiben aber richtig: „Bei der Zählung im Januar 2026“ (`ausmalbild-voegel-im-winter.html`) und „Bei der Zählung im Mai 2026“ (`ausmalbild-nestbau.html`). Einmal im Jahr durch das neueste Ergebnis ersetzen.
 - Igel und Maulwurf: Der Satz „Die genauen Tage für 2027 stehen noch nicht fest.“ bleibt bis 30.9.2027 stehen. Sobald die Tage bekannt sind, den Satz und die Zeile über der Überschrift ersetzen.
 - `[hidden] { display: none !important; }` in `seite.css` sorgt dafür, dass `hidden` auch an Knöpfen und Listen wirkt.
+- Ohne JavaScript zeigen die Seiten nur die Fassung ohne Datum, bis 20.3.2027 also auch keine Himmelskarte.
+- `pruefen.py` prüft das Muster Element für Element (siehe „Vor dem Veröffentlichen prüfen“).
 
 ## Drucken aus dem Browser
 
 Auf den Seiten `ausmalbild-*.html` blendet der Block `@media print` am Ende von `assets/css/gratis.css` alles außer dem Ausmalblatt aus. Gedruckt wird ein Blatt mit dem Bild und einer Zeile mit der Adresse des PDFs. Die Adresse setzt das CSS aus dem `href` des Links `.blatt-bild` zusammen, der Link muss also auf `downloads/…` zeigen.
 
-Im Link `.blatt-bild` steht hinter dem Vorschaubild ein zweites, verstecktes Bild mit der 1240-Pixel-Datei (`loading="lazy"`, `style="display: none"`). Mit JavaScript lädt der Browser es am Bildschirm nicht. Beim Drucken holt Chromium es nach und legt es über das kleine Bild. Kommt die große Datei nicht in etwa zwei Sekunden, druckt das kleine Bild. Eine neue Bildseite braucht dieses zweite Bild auch.
+Im Link `.blatt-bild` steht hinter dem Vorschaubild ein zweites, verstecktes Bild mit der 1240-Pixel-Datei (`loading="lazy"`, `style="display: none"`). Mit JavaScript lädt der Browser es am Bildschirm nicht, ohne JavaScript lädt er es mit (rund 110 KB je Seite). Beim Drucken holt Chromium es nach und legt es über das kleine Bild. Kommt die große Datei nicht in etwa zwei Sekunden, druckt das kleine Bild. Lässt sie sich gar nicht laden, nimmt `onerror="this.remove()"` das zweite Bild weg, sonst stünde im Ausdruck ein Rahmen mit dem Zeichen für ein fehlendes Bild. Auf schmalem Papier (A5, A6) ist der Hinweis kleiner gesetzt. Eine neue Bildseite braucht dieses zweite Bild auch.
 
 Geprüft ist das nur in Chromium, nicht in Safari, Firefox oder an einem Drucker.
 
@@ -117,17 +120,21 @@ Geprüft ist das nur in Chromium, nicht in Safari, Firefox oder an einem Drucker
 
 `favicon.ico` im Hauptordner (16, 32 und 48 Pixel) und `assets/bilder/favicon.png` (64 Pixel) zeigen den Kopf des Spechts aus dem Logo. Beide sind im Kopf jeder Seite verlinkt. Die Vorlage ist `assets/bilder/favicon.svg` mit zwei Zeichnungen: der großen (Fläche `0 0 64 64`) und einer eigenen für 16 Pixel (`favicon.svg#klein`). `assets/bilder/apple-touch-icon.png` bleibt das ganze Logo.
 
-Nach einer Änderung an der Vorlage neu bauen: `node favicon-rastern.js <Repo-Ordner> <Zwischenordner>` rendert die vier Größen mit Chromium, `python3 favicon-packen.py <Zwischenordner> <Repo-Ordner>` schreibt daraus `favicon.png` und `favicon.ico`.
+Nach einer Änderung an der Vorlage neu bauen: `node <Technik>/favicon-rastern.js <Repo> <Zwischenordner>` rendert die vier Größen mit Chromium (braucht Node mit Playwright), `python3 <Technik>/favicon-packen.py <Zwischenordner> <Repo>` schreibt daraus `favicon.png` und `favicon.ico` (braucht Pillow). Wofür `<Technik>` und `<Repo>` stehen, sagt der Abschnitt „Vor dem Veröffentlichen prüfen“.
 
 ## Links in den PDFs
 
-Webadresse und QR-Code sind in den PDFs antippbar. Fehlen die unsichtbaren Link-Flächen, ergänzt sie das Skript `pdf-links.py`: `python3 pdf-links.py downloads/`. Am Aussehen und am Druck ändert sich nichts. Nach jedem Neubau eines PDFs aus seiner Vorlage das Skript noch einmal laufen lassen, es ergänzt nur, was fehlt (`--nur-pruefen` zeigt es vorher). Es braucht Python mit pypdf, pdfplumber, Pillow und zxing-cpp sowie pdftoppm (Poppler).
+Webadresse und QR-Code sind in den PDFs antippbar. Die sieben Zusatzblätter haben keinen QR-Code, dort ist es nur die Adresse. Fehlen die unsichtbaren Link-Flächen, ergänzt sie das Skript `pdf-links.py`: `python3 <Technik>/pdf-links.py <Repo>/downloads/` (wofür `<Technik>` und `<Repo>` stehen, sagt der nächste Abschnitt). Am Aussehen und am Druck ändert sich nichts. Nach jedem Neubau eines PDFs aus seiner Vorlage das Skript noch einmal laufen lassen, es ergänzt nur, was fehlt (`--nur-pruefen` zeigt es vorher). Es braucht Python mit pypdf, pdfplumber, Pillow und zxing-cpp sowie pdftoppm (Poppler).
+
+Das Skript setzt voraus: Die Adresse steht als Text im PDF, die Seite ist nicht gedreht oder beschnitten, und die Datei hat eine klassische Querverweistabelle. Passt etwas nicht, meldet es das und lässt die Datei, wie sie ist.
 
 ## Vor dem Veröffentlichen prüfen
 
-`python3 pruefen.py <Repo-Ordner>` meldet tote Links und Anker, fehlende Dateien, abweichende Fußzeilen und Menüs, ungleiche Versionsnummern der Stile, Seiten, die in der Sitemap fehlen, und Fehler im Muster der Termine.
+Die Skripte `pruefen.py`, `pdf-links.py`, `favicon-rastern.js` und `favicon-packen.py` liegen nicht in diesem Repo, sondern im Projektordner unter `Website/Technik/`. In den Befehlen steht `<Technik>` für diesen Ordner und `<Repo>` für den Ordner dieser Website.
 
-Die Skripte `pruefen.py`, `pdf-links.py`, `favicon-rastern.js` und `favicon-packen.py` liegen nicht in diesem Repo, sondern im Projektordner unter `Website/Technik/`.
+`python3 <Technik>/pruefen.py <Repo>` muss mit „0 Fehler“ enden. Es meldet tote Links und Anker, fehlende Dateien (auch Vorschaubilder und andere Adressen mit `https://ole-buntspecht.de/`), abweichende Fußzeilen und Menüs, ungleiche Versionsnummern der Stile und Seiten, die in der Sitemap fehlen. Das Muster der Termine prüft es Element für Element: `data-bis` ohne `hidden`, ein Datum, das es nicht gibt, eine Fassung ohne Datum ohne Gegenstück, `termine.js` ohne `defer`. Dazu kommen die Zeilen für das Tab-Symbol, das zweite Bild für den Druck und die Pfade in `404.html`.
+
+`python3 <Technik>/pdf-links.py <Repo>/downloads/ --nur-pruefen` prüft die Links in den PDFs und muss „0 fehlen“ und „0 Meldungen“ melden. Unter „Ohne lesbaren QR-Code“ stehen genau die sieben Zusatzblätter: Briefbogen, Fledermausblatt, Himmelskarte, Igel- und Maulwurf-Fundzettel und die beiden Vogelkarten. Ein anderer Name dort heißt, dass sich der QR-Code auf diesem Blatt nicht lesen lässt.
 
 ## Neues Buch aufnehmen
 
@@ -180,6 +187,7 @@ Das Repo ist öffentlich: Alles, was hier liegt, kann jeder sehen. Private Daten
 
 - Die Ausmalmotive und Titelbilder sind mit KI gestaltet und nachbearbeitet.
 - Am Handy (bis 640 Pixel Breite und ab 520 Pixel Höhe, also nicht im Querformat) bleibt die Kopfzeile beim Scrollen oben stehen, die Regel steht gegen Ende von `seite.css` (Block `@media (max-width: 640px) and (min-height: 520px)`). Wer die Höhe der Kopfzeile ändert, passt dort `scroll-padding-top` an, sonst verdeckt sie nach einem Sprung die Überschrift.
+- Am Handy bleibt das Menü bewusst in einer Zeile (`flex-wrap: nowrap` in `seite.css`). Dürfte es umbrechen, wäre es bei 320 Pixel Breite immer zweizeilig und bei weiteren Breiten bis 381 Pixel (zum Beispiel 360) so lange, bis die Schrift geladen ist. Dann spränge die ganze Seite. Der Preis: Wer am schmalen Handy eine stark vergrößerte Schrift eingestellt hat, muss die Seite ein Stück zur Seite schieben.
 - `index.html`: Die Zeile `p:domain_verify` im Kopf verbindet die Website mit dem Pinterest-Profil `olebuntspecht`. Beim Überarbeiten stehen lassen.
 - `index.html`: Die Zeile `google-site-verification` im Kopf bestätigt die Website bei der Google Search Console. Auch sie muss stehen bleiben, sonst endet der Zugriff auf die Auswertung.
 - Schriften: Grandstander, Fredoka und Nunito unter der SIL Open Font License, Lizenztexte in `lizenzen/`.

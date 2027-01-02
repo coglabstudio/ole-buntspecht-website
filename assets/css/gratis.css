@@ -105,3 +105,7 @@ body.dino .blatt-buch > a img { transform: rotate(3deg); }
   /* der Hinweis setzt die Adresse aus dem href des Links zusammen, der Link muss also auf downloads/… zeigen */
   body:has(.blatt-bild) .blatt-bild::after { content: "Schärfer wird der Ausdruck mit dem PDF: ole-buntspecht.de/" attr(href); display: block; margin-top: 1.5mm; font: var(--text-klein); }
 }
+/* schmales Papier: kleinere Schrift, damit der Hinweis nicht mitten in der Adresse umbricht und kein zweites Blatt entsteht.
+   Auf A5 passt er so in eine Zeile, auf A6 steht die Adresse in einer eigenen Zeile. */
+@media print and (max-width: 150mm) { body:has(.blatt-bild) .blatt-bild::after { font-size: 9px; } }
+@media print and (max-width: 110mm) { body:has(.blatt-bild) .blatt-bild::after { content: "Schärfer wird der Ausdruck mit dem PDF:\00000Aole-buntspecht.de/" attr(href); white-space: pre; } }
