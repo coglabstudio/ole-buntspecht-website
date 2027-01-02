@@ -34,6 +34,9 @@ body.dino .blatt-bild img { transform: rotate(1.5deg); }
 .zaehlung-text { grid-area: text; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; max-width: 38em; }
 .zaehlung-schritte { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: 8px; }
 .zaehlung-schritte li::marker { font-family: var(--font-rund); font-weight: 700; color: var(--kontur); }
+/* ohne Bild, wenn das Blatt nur bis zu einem Tag gilt (Himmelskarte auf ausmalbild-sterne.html, siehe assets/js/termine.js): eine Spalte, mittig */
+.zaehlung:not(:has(> .zaehlung-bild:not([hidden]))) { grid-template-columns: minmax(0, 1fr); grid-template-areas: "titel" "text"; justify-items: center; text-align: center; }
+.zaehlung:not(:has(> .zaehlung-bild:not([hidden]))) .zaehlung-text { align-items: center; }
 
 /* das Buch, aus dem das Blatt stammt */
 .blatt-buch { display: grid; grid-template-columns: minmax(0, 250px) minmax(0, 1fr); align-items: center; gap: clamp(32px, 6vw, 72px); }
@@ -85,3 +88,24 @@ body.dino .blatt-buch > a img { transform: rotate(3deg); }
 }
 .blatt-buch-titel, .blatt-buch-text { display: flex; flex-direction: column; align-items: flex-start; gap: var(--abstand-m); }
 .blatt-buch-titel { gap: var(--abstand-s); }
+
+/* Drucken aus dem Browser (ausmalbild-*.html): ein Blatt Papier, darauf nur das Ausmalbild so groß wie möglich und eine Zeile mit der Adresse des PDFs.
+   Jede Regel hängt an body:has(.blatt-bild), damit lesezeichen.html (lädt diese Datei auch) wie bisher druckt. */
+@media print {
+  body:has(.blatt-bild) { background: none; }
+  /* alles ausblenden, was weder das Blatt ist noch es enthält; die Kästen um das Blatt lösen sich auf */
+  body:has(.blatt-bild) :not(.blatt-bild, .blatt-bild *, :has(.blatt-bild)) { display: none !important; }
+  body:has(.blatt-bild) :has(.blatt-bild) { display: contents !important; }
+  body:has(.blatt-bild) .blatt-bild { display: block; position: relative; width: auto; color: #000; text-align: center; text-decoration: none; }
+  /* unter dem Bild bleiben 12 mm für den Hinweis frei, das reicht auch für zwei Zeilen auf schmalem Papier */
+  body:has(.blatt-bild) .blatt-bild img { height: calc(100vh - 12mm); object-fit: contain; border-radius: 0; box-shadow: none; transform: none; }
+  /* das zweite Bild im Link ist die große Datei (1240 px). Am Bildschirm ist sie versteckt, zum Drucken holt Chromium sie nach und wartet darauf etwa zwei Sekunden.
+     Sie liegt genau über dem kleinen Bild und hat keinen eigenen Hintergrund: Kommt sie nicht rechtzeitig, bleibt das kleine Bild sichtbar. */
+  body:has(.blatt-bild) .blatt-bild img + img { display: block !important; position: absolute; top: 0; left: 0; background: none; }
+  /* der Hinweis setzt die Adresse aus dem href des Links zusammen, der Link muss also auf downloads/… zeigen */
+  body:has(.blatt-bild) .blatt-bild::after { content: "Schärfer wird der Ausdruck mit dem PDF: ole-buntspecht.de/" attr(href); display: block; margin-top: 1.5mm; font: var(--text-klein); }
+}
+/* schmales Papier: kleinere Schrift, damit der Hinweis nicht mitten in der Adresse umbricht und kein zweites Blatt entsteht.
+   Bis 168 mm Breite (B5, A5, A4 mit breitem Rand) passt er so in eine Zeile, bis 118 mm (A6) steht die Adresse in einer eigenen Zeile. */
+@media print and (max-width: 168mm) { body:has(.blatt-bild) .blatt-bild::after { font-size: 9px; } }
+@media print and (max-width: 118mm) { body:has(.blatt-bild) .blatt-bild::after { content: "Schärfer wird der Ausdruck mit dem PDF:\00000Aole-buntspecht.de/" attr(href); white-space: pre-line; overflow-wrap: anywhere; } }

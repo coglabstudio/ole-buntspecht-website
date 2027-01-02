@@ -54,13 +54,15 @@
  ]
 }
 </script>
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="assets/bilder/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/bilder/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/css/tokens.css?v=20270106">
-<link rel="stylesheet" href="assets/css/bausteine.css?v=20270106">
-<link rel="stylesheet" href="assets/css/seite.css?v=20270106">
-<link rel="stylesheet" href="assets/css/kalender.css?v=20270106">
+<link rel="stylesheet" href="assets/css/tokens.css?v=20270107">
+<link rel="stylesheet" href="assets/css/bausteine.css?v=20270107">
+<link rel="stylesheet" href="assets/css/seite.css?v=20270107">
+<link rel="stylesheet" href="assets/css/kalender.css?v=20270107">
 <script src="assets/js/kalender.js" defer></script>
+<script src="assets/js/termine.js" defer blocking="render"></script>
 </head>
 <body>
 <a class="sprung" href="#inhalt">Zum Inhalt</a>
@@ -115,8 +117,8 @@
         <div class="termin-datum"><span class="termin-monat">Februar</span><span class="termin-tag">22.</span><span class="termin-wochentag">ab Montag</span></div>
         <h3>Material zum Weltall für die MINTmachtage</h3>
         <p class="text termin-text">Bei den MINTmachtagen forschen Kinder in ganz Deutschland, der Aktionstag ist am 22.&nbsp;Juni. Das Material dazu ist kostenlos. Kitas, Horte und Grundschulen können es sich schicken lassen, herunterladen können es alle.</p>
-        <div class="termin-wege"><a class="knopf knopf--papier-dino" href="ausmalbild-weltall.html#mintmachtage" aria-label="Zum Bild: Weltall-Dino">Zum Bild</a><span class="text"><a href="https://www.mintmachtage.de/mitforschen/aktionsmaterial/" rel="noopener">Material der Stiftung Kinder forschen</a></span></div>
-        <div class="termin-bild"><a class="ob-karte ob-karte--dino" href="ausmalbild-weltall.html#mintmachtage" tabindex="-1" aria-hidden="true"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/dino-weltall.png" alt="Ausmalbild: Ein kleiner T-Rex schwebt mit Helm durchs Weltall"></a></div>
+        <div class="termin-wege"><a class="knopf knopf--papier-dino" href="ausmalbild-weltall.html" aria-label="Zum Bild: Weltall-Dino">Zum Bild</a><span class="text"><a href="https://www.mintmachtage.de/mitforschen/aktionsmaterial/" rel="noopener">Material der Stiftung Kinder forschen</a></span></div>
+        <div class="termin-bild"><a class="ob-karte ob-karte--dino" href="ausmalbild-weltall.html" tabindex="-1" aria-hidden="true"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/dino-weltall.png" alt="Ausmalbild: Ein kleiner T-Rex schwebt mit Helm durchs Weltall"></a></div>
       </li>
     </ul>
   </div>
@@ -129,8 +131,8 @@
       <li class="termin" id="astronomietag" data-von="2027-03-13" data-bis="2027-03-13" data-wann="13. März">
         <div class="termin-datum"><span class="termin-monat">März</span><span class="termin-tag">13.</span><span class="termin-wochentag">Samstag</span></div>
         <h3>Astronomietag</h3>
-        <p class="text termin-text">Sternwarten, Planetarien und Vereine in ganz Deutschland laden zum Sternegucken ein. Für zu Hause habe ich eine Himmelskarte gemacht.</p>
-        <div class="termin-wege"><a class="knopf knopf--papier-capy" href="ausmalbild-sterne.html#himmelskarte">Zur Himmelskarte</a><span class="text"><a href="https://astronomietag.de/veranstaltungen-suchen/" rel="noopener">Termine in eurer Nähe</a></span></div>
+        <p class="text termin-text">Sternwarten, Planetarien und Vereine in ganz Deutschland laden zum Sternegucken ein.<span hidden data-bis="2027-03-20"> Für zu Hause habe ich eine Himmelskarte gemacht.</span></p>
+        <div class="termin-wege"><a class="knopf knopf--papier-capy" hidden data-bis="2027-03-20" href="ausmalbild-sterne.html#himmelskarte">Zur Himmelskarte</a><a class="knopf knopf--papier-capy" data-ohne-termin href="ausmalbild-sterne.html" aria-label="Zum Bild: Sterne gucken">Zum Bild</a><span class="text"><a href="https://astronomietag.de/veranstaltungen-suchen/" rel="noopener">Termine in eurer Nähe</a></span></div>
         <div class="termin-bild"><a class="ob-karte ob-karte--capy" href="ausmalbild-sterne.html" tabindex="-1" aria-hidden="true"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/capy-sterne.png" alt="Ausmalbild: Ein Capybara steht nachts am Fernrohr und zeigt in den Himmel, auf einem Ast sitzt eine Eule"></a></div>
       </li>
       <li class="termin" id="osterpost" data-von="2027-02-23" data-bis="2027-03-19" data-wann="bis 19. März">
@@ -166,8 +168,8 @@
         <div class="termin-datum"><span class="termin-monat">Juni</span><span class="termin-tag">22.</span><span class="termin-wochentag">Dienstag</span></div>
         <h3>Aktionstag der MINTmachtage</h3>
         <p class="text termin-text">Kinder in ganz Deutschland forschen an diesem Tag zum Weltall. Das Motto heißt „Expedition Erde – fliegt mit ins All!“.</p>
-        <div class="termin-wege"><a class="knopf knopf--papier-dino" href="ausmalbild-weltall.html#mintmachtage" aria-label="Zum Bild: Weltall-Dino">Zum Bild</a><span class="text"><a href="https://www.mintmachtage.de/aktionstag/" rel="noopener">Seite der MINTmachtage</a></span></div>
-        <div class="termin-bild"><a class="ob-karte ob-karte--dino" href="ausmalbild-weltall.html#mintmachtage" tabindex="-1" aria-hidden="true"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/dino-weltall.png" alt="Ausmalbild: Ein kleiner T-Rex schwebt mit Helm durchs Weltall"></a></div>
+        <div class="termin-wege"><a class="knopf knopf--papier-dino" href="ausmalbild-weltall.html" aria-label="Zum Bild: Weltall-Dino">Zum Bild</a><span class="text"><a href="https://www.mintmachtage.de/aktionstag/" rel="noopener">Seite der MINTmachtage</a></span></div>
+        <div class="termin-bild"><a class="ob-karte ob-karte--dino" href="ausmalbild-weltall.html" tabindex="-1" aria-hidden="true"><img loading="lazy" width="760" height="984" src="assets/bilder/seiten/dino-weltall.png" alt="Ausmalbild: Ein kleiner T-Rex schwebt mit Helm durchs Weltall"></a></div>
       </li>
       <li class="termin" id="fledermausnacht" data-von="2027-08-28" data-bis="2027-08-29" data-wann="28. und 29. August">
         <div class="termin-datum"><span class="termin-monat">August</span><span class="termin-tag termin-tag--lang">28./29.</span><span class="termin-wochentag">Sa und So</span></div>

@@ -79,12 +79,14 @@
  ]
 }
 </script>
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="assets/bilder/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/bilder/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/css/tokens.css?v=20270106">
-<link rel="stylesheet" href="assets/css/bausteine.css?v=20270106">
-<link rel="stylesheet" href="assets/css/seite.css?v=20270106">
-<link rel="stylesheet" href="assets/css/gratis.css?v=20270106">
+<link rel="stylesheet" href="assets/css/tokens.css?v=20270107">
+<link rel="stylesheet" href="assets/css/bausteine.css?v=20270107">
+<link rel="stylesheet" href="assets/css/seite.css?v=20270107">
+<link rel="stylesheet" href="assets/css/gratis.css?v=20270107">
+<script src="assets/js/termine.js" defer blocking="render"></script>
 <script src="assets/js/galerie.js" defer></script>
 </head>
 <body class="dino">
@@ -111,7 +113,7 @@
   <div class="wrap">
     <nav aria-label="Brotkrumen" class="text brotkrumen"><a href="index.html">Startseite</a> <span aria-hidden="true">›</span> <a href="index.html#gratis">Gratis-Ausmalbilder</a> <span aria-hidden="true">›</span> <span aria-current="page">Weltall-Dino</span></nav>
     <div class="blatt">
-      <a class="blatt-bild" href="downloads/ausmalbild-weltall.pdf" aria-label="PDF öffnen: Weltall-Dino"><img src="assets/bilder/gratis/ausmalbild-weltall-klein.png" srcset="assets/bilder/gratis/ausmalbild-weltall-klein.png 620w, assets/bilder/gratis/ausmalbild-weltall.png 1240w" sizes="(max-width: 640px) 56vw, (max-width: 960px) 260px, 400px" width="1240" height="1753" alt="Ausmalbild zum Ausdrucken: Ein kleiner T-Rex schwebt mit Helm durchs Weltall, um ihn herum eine Rakete, ein Planet mit Ring, ein Mond und Sterne"></a>
+      <a class="blatt-bild" href="downloads/ausmalbild-weltall.pdf" aria-label="PDF öffnen: Weltall-Dino"><img src="assets/bilder/gratis/ausmalbild-weltall-klein.png" srcset="assets/bilder/gratis/ausmalbild-weltall-klein.png 620w, assets/bilder/gratis/ausmalbild-weltall.png 1240w" sizes="(max-width: 640px) 56vw, (max-width: 960px) 260px, 400px" width="1240" height="1753" alt="Ausmalbild zum Ausdrucken: Ein kleiner T-Rex schwebt mit Helm durchs Weltall, um ihn herum eine Rakete, ein Planet mit Ring, ein Mond und Sterne"><img loading="lazy" src="assets/bilder/gratis/ausmalbild-weltall.png" width="1240" height="1753" alt="" style="display: none" onerror="this.remove()"></a>
       <div class="blatt-titel">
         <h1><span class="ob-titel ob-titel--dino ob-titel--creme oben">Ausmalbild</span> <span class="ob-titel ob-titel--dino" style="font-size: clamp(min(46px, 12.2vw), 6.4vw, 76px)">Weltall-Dino</span></h1>
         <div class="ob-banderole"><span class="banderole-text" style="font-size: 24px; white-space: normal">kostenlos zum Ausdrucken</span></div>
@@ -132,16 +134,17 @@
 <section id="mintmachtage" style="background: var(--creme); padding: clamp(40px, 6vw, 88px) 0">
   <div class="wrap zaehlung">
     <div class="zaehlung-titel">
-      <p class="einleitung" style="font-size: clamp(20px, 2.2vw, 27px)">Aktionstag am 22. Juni 2027</p>
+      <p class="einleitung" style="font-size: clamp(20px, 2.2vw, 27px)"><span hidden data-bis="2027-06-22">Aktionstag am 22. Juni 2027</span><span data-ohne-termin>Jedes Jahr mit neuem Thema</span></p>
       <h2 class="ob-titel ob-titel--dino" style="font-size: clamp(min(34px, 9vw), 4.8vw, 56px)">MINTmachtage</h2>
     </div>
     <a class="zaehlung-bild gross" href="assets/bilder/gratis/raumanzug.png" data-text="Das trägt man draußen im Weltall"><img loading="lazy" src="assets/bilder/gratis/raumanzug-klein.png" srcset="assets/bilder/gratis/raumanzug-klein.png 620w, assets/bilder/gratis/raumanzug.png 1080w" sizes="(max-width: 640px) 70vw, (max-width: 960px) 260px, 400px" width="1080" height="1350" alt="Ein kleiner Dino im weißen Raumanzug, beschriftet sind Helm, Rucksack, Handschuhe, Anzug und Stiefel. Der Helm hält die Luft drinnen und schädliche Sonnenstrahlen draußen. Im Rucksack ist Sauerstoff zum Atmen. Der Anzug schützt vor Hitze in der Sonne (über 100 Grad) und vor Kälte im Schatten (bis minus 150 Grad)."></a>
     <div class="zaehlung-text">
-      <p class="text-l">Bei den MINTmachtagen der Stiftung Kinder forschen geht es 2027 um die Raumfahrt. Das Motto heißt „Expedition Erde – fliegt mit ins All!“.</p>
-      <ul class="zaehlung-schritte text">
-        <li>Ab dem 22. Februar 2027 gibt es kostenloses <a href="https://www.mintmachtage.de/mitforschen/aktionsmaterial/" rel="noopener">Aktionsmaterial</a>: ein Heft mit Forschungsideen, ein Wimmelposter und einen Bastelbogen für einen Satelliten.</li>
+      <p class="text-l" hidden data-bis="2027-12-31">Bei den MINTmachtagen der Stiftung Kinder forschen geht es 2027 um die Raumfahrt. Das Motto heißt „Expedition Erde – fliegt mit ins All!“.</p>
+      <p class="text-l" data-ohne-termin>Das Thema der <a href="https://www.mintmachtage.de/" rel="noopener">MINTmachtage</a> 2027 der Stiftung Kinder forschen: die Raumfahrt. Das Motto: „Expedition Erde – fliegt mit ins All!“.</p>
+      <ul class="zaehlung-schritte text" hidden data-bis="2027-12-31">
+        <li><span hidden data-bis="2027-02-21">Ab dem 22. Februar 2027 gibt es</span><span data-ohne-termin>Es gibt</span> kostenloses <a href="https://www.mintmachtage.de/mitforschen/aktionsmaterial/" rel="noopener">Aktionsmaterial</a>: ein Heft mit Forschungsideen, ein Wimmelposter und einen Bastelbogen für einen Satelliten.</li>
         <li>Kitas, Horte und Grundschulen können sich das Material schicken lassen. Herunterladen können es alle.</li>
-        <li>Am 22. Juni 2027 ist der bundesweite Aktionstag.</li>
+        <li hidden data-bis="2027-06-22">Am 22. Juni 2027 ist der bundesweite Aktionstag.</li>
       </ul>
       <p class="text">Was man draußen im Weltall trägt, zeigt das Bild mit dem Raumanzug.</p>
       <p class="text"><a href="mitmach-kalender.html">Alle Termine im Mitmach-Kalender</a></p>
