@@ -55,6 +55,8 @@ body.dino .blatt-buch > a img { transform: rotate(3deg); }
   .blatt-tipps { grid-template-columns: minmax(0, 1fr); }
   .zaehlung { grid-template-columns: minmax(0, 1fr) 260px; }
 }
+/* knapp über der Handy-Grenze ist die Titelspalte schmal: das Blatt etwas kleiner, damit lange Wörter wie „Schneemann“ nicht über den Rand ragen */
+@media (max-width: 680px) and (min-width: 641px) { .blatt { grid-template-columns: 226px minmax(0, 1fr); } }
 @media (max-width: 640px) {
   /* am Handy: Titel, Blatt und PDF-Knopf stehen im ersten Bildschirm, der Text folgt darunter */
   .blatt { grid-template-columns: minmax(0, 1fr); grid-template-areas: "titel" "bild" "knopf" "text"; grid-template-rows: none; row-gap: 20px; margin-top: 0; }
@@ -63,8 +65,8 @@ body.dino .blatt-buch > a img { transform: rotate(3deg); }
   .blatt-bild { width: min(56vw, 250px); justify-self: center; }
   .blatt-bild img { box-shadow: 5px 7px 0 0 var(--kontur); }
   .blatt-knopf { align-items: center; gap: 14px; justify-self: center; text-align: center; }
-  .blatt-knopf .knopfreihe { justify-content: center; gap: 14px; }
-  .blatt-knopf .knopf { padding: 0 16px; font-size: 17px; }
+  .blatt-knopf .knopfreihe { justify-content: center; gap: 12px 9px; }
+  .blatt-knopf .knopf { padding: 0 10px; font-size: 17px; }
   .zaehlung { grid-template-columns: minmax(0, 1fr); grid-template-areas: "titel" "bild" "text"; grid-template-rows: none; }
   .zaehlung-titel { align-items: center; text-align: center; }
   .zaehlung-bild { width: min(70vw, 300px); justify-self: center; }

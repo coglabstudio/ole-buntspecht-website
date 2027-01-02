@@ -46,6 +46,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #16304a; outline-off
   font: 700 18px/1.2 Fredoka, Nunito, system-ui, sans-serif;
 }
 .menue a:hover, .menue a[aria-current="page"] { background: #ffffff; }
+.menue a[aria-current="page"] { box-shadow: inset 0 0 0 2px #7d5232; }
 
 /* Fußzeile auf rinde-dunkel */
 .fuss a { color: #fff7e8; }
@@ -102,6 +103,13 @@ body.dino main a.knopf--papier, body.capy main a.knopf--papier, body.dackel main
 body.capy main a.knopf--papier-dino, body.dackel main a.knopf--papier-dino { color: #16304a; }
 body.dino main a.knopf--papier-capy, body.dackel main a.knopf--papier-capy { color: #1f4d3a; }
 body.dino main a.knopf--papier-dackel, body.capy main a.knopf--papier-dackel { color: #1c3b4a; }
+/* Knöpfe behalten beim Überfahren ihre Schriftfarbe (sonst färbt a:hover sie braun, zu wenig Kontrast auf Orange und Türkis) */
+a.knopf--wald:hover, a.knopf--papier:hover { color: #5a3920; }
+a.knopf--dino:hover, a.knopf--papier-dino:hover { color: #16304a; }
+a.knopf--capy:hover { color: #1b4232; }
+a.knopf--papier-capy:hover { color: #1f4d3a; }
+a.knopf--dackel:hover { color: #122c38; }
+a.knopf--papier-dackel:hover { color: #1c3b4a; }
 .knopfreihe { display: flex; flex-wrap: wrap; gap: var(--abstand-m); }
 
 /* Kopfzeile */
@@ -236,6 +244,7 @@ body.dackel .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1c3b4a; }
 
 /* Buchseiten: Preis und Amazon-Knopf noch einmal am Ende von „Das steckt drin“ */
 .kauf-unten { flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px 32px; }
+.kauf-unten .preis { justify-content: center; }
 /* Buchseiten: Gratis-Bilder aus diesem Buch, höchstens vier je Reihe, immer in der Mitte */
 .buch-gratis { display: flex; flex-direction: column; align-items: center; gap: clamp(28px, 4vw, 44px); text-align: center; }
 .buch-gratis ul { --luecke: clamp(18px, 3vw, 40px); list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(24px, 3vw, 36px) var(--luecke); width: 100%; max-width: 880px; }
@@ -245,6 +254,7 @@ body.dackel .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1c3b4a; }
 .buch-gratis .ob-karte--links { transform: rotate(-3deg); }
 .buch-gratis .ob-karte--rechts { transform: rotate(3deg); }
 .buch-gratis a:hover .ob-karte { transform: rotate(0) scale(1.03); }
+.buch-gratis h2 { text-wrap: balance; }
 @media (max-width: 640px) {
   /* am Handy drei je Reihe ohne Satz darunter, wie die Beispielseiten; genau vier Bilder stehen als zwei mal zwei */
   .buch-gratis ul { --luecke: 16px; gap: 22px var(--luecke); }
@@ -317,7 +327,7 @@ body.dackel .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1c3b4a; }
   .nur-schmal { display: inline; }
   .kopfzeile { padding-top: 12px; padding-bottom: 4px; gap: 8px; }
   .kopfzeile > a img { width: 52px; height: 52px; }
-  .menue ul { gap: 0; }
+  .menue ul { gap: 0; flex-wrap: nowrap; }
   .menue a { padding: 0 10px; font-size: 17px; }
   .start { row-gap: 18px; }
   .start-titel { gap: 14px; }
@@ -376,7 +386,6 @@ body.dackel .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1c3b4a; }
   .buchkopf .knopf { padding: 0 16px; }
 }
 @media (max-width: 640px) {
-  li.nur-schmal { display: list-item; }
   .buchkarte .knopfreihe { gap: 12px; }
   .buchkarte .knopf { padding: 0 13px; font-size: 17px; }
   #drin ol li { display: grid !important; grid-template-columns: 44px minmax(0, 1fr); column-gap: 14px; row-gap: 2px !important; padding: 16px !important; flex-basis: 100% !important; }
@@ -424,4 +433,16 @@ body.dackel .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1c3b4a; }
 @media (max-width: 640px) and (min-height: 520px) {
   #top > header { position: sticky; top: 0; z-index: 20; box-shadow: 0 2px 0 0 rgba(125, 82, 50, .16); }
   html { scroll-padding-top: 84px; }
+}
+
+/* Schmale Handys: Die Banderole bleibt ab 358 Pixel Breite einzeilig (die Schrift bleibt 19 Pixel groß, erst ab dieser
+   Größe reicht der Kontrast von Weiß auf Rot), der Amazon-Knopf der Buchseiten steht ab 360 Pixel in einer Zeile. */
+@media (max-width: 371px) { .ob-banderole > .banderole-text { padding-left: .5em; padding-right: .5em; } }
+@media (max-width: 368px) { .buchkopf-kauf .knopf { font-size: 15px; padding: 0 4px; } }
+/* Buchseiten: schmale Titelspalte, die Banderole zeigt nur die Altersangabe */
+@media (min-width: 641px) and (max-width: 727px) { .buchkopf .banderole-text .nur-breit { display: none; } }
+/* Buchseiten in niedrigen Fenstern: engere Abstände, damit der Amazon-Knopf im ersten Bildschirm bleibt */
+@media (min-width: 641px) and (max-height: 640px) {
+  .buchkopf { row-gap: 14px; margin-top: 10px; }
+  .buchkopf-kauf { gap: 14px; }
 }

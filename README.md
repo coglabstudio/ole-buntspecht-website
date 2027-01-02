@@ -30,7 +30,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 | `ausmalbild-osterhase.html` | Gratis-Ausmalbild „Ich bin heute der Osterhase“, mit Abschnitt „Post an den Osterhasen“ und Briefbogen (Frist 19.3.2027, jedes Jahr anpassen), führt zum Dackel-Buch (seit 1.1.2027) |
 | `ausmalbild-dackel.html` | Gratis-Ausmalbild Dackel im Regen, führt zum Dackel-Buch |
 | `lesezeichen.html` | Lesezeichen zum Ausdrucken, Ausmalen und Ausschneiden, in Sets zu vier Stück (seit 2.1.2027). Neues Set: Abschnitt `set-1` kopieren, als `set-2` darüber setzen, Dateien nach demselben Muster benennen und den Knopf im Seitenkopf (`#set-1`) und das Bild in den JSON-LD-Angaben auf das neue Set umstellen |
-| `mitmach-kalender.html` | Mitmach-Kalender 2027: Aktionen für Kinder mit Termin, Link und Ausmalbild (seit 1.1.2027). Neue Termine in die Liste eintragen, `data-von` und `data-bis` steuern „Als Nächstes“, „Jetzt mitmachen“ und „Vorbei“. Bei „Igel und Maulwurf“ (Mai, September) sind die Tage noch Platzhalter (`data-offen`), vor Mai nachtragen. Im Januar auf das neue Jahr umstellen |
+| `mitmach-kalender.html` | Mitmach-Kalender 2027: Aktionen für Kinder mit Termin, Link und Ausmalbild (seit 1.1.2027). Neue Termine in die Liste eintragen, `data-von` und `data-bis` steuern „Als Nächstes“, „Jetzt mitmachen“ und „Vorbei“. Bei „Igel und Maulwurf“ (Mai, September) sind die Tage noch Platzhalter (`data-offen`), vor Mai nachtragen. Im Dezember auf das neue Jahr umstellen (siehe „Regeln für Knöpfe, Fußzeile und Kalender“) |
 | `impressum.html` | Impressum mit Anschrift und E-Mail |
 | `404.html` | Fehlerseite für Adressen, die es nicht gibt. GitHub zeigt sie von selbst. Alle Pfade beginnen hier mit `/`, weil die Seite unter jeder Adresse erscheinen kann |
 | `datenschutz.html` | Datenschutzerklärung (Entwurf, Stand Dezember 2026) |
@@ -86,7 +86,7 @@ Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270106`). Na
 ## Regeln für Knöpfe, Fußzeile und Kalender
 
 - Gefüllte Knöpfe gibt es nur für zwei Ziele: Amazon und PDF zum Herunterladen. Alle Knöpfe, die auf eine andere Seite der Website führen, sind weiß (`knopf--papier`, `knopf--papier-dino`, `knopf--papier-capy`, `knopf--papier-dackel`). Auf den Buchseiten ist der PDF-Knopf neben dem Amazon-Knopf weiß, damit Amazon dort der Hauptknopf bleibt.
-- Gleiche Ziele heißen überall gleich: „Zum Bild“, „Zum Buch“, „Mehr im Buch“ (Sprung zum Buch-Abschnitt derselben Seite), „Alle Gratis-Ausmalbilder“, „PDF herunterladen“. Das sichtbare Wort steht auch im `aria-label`, sonst finden Sprachsteuerungen den Knopf nicht.
+- Gleiche Ziele heißen überall gleich: „Zum Bild“, „Zum Buch“, „Mehr im Buch“ (Sprung zum Buch-Abschnitt derselben Seite), „Alle Gratis-Ausmalbilder“, „PDF herunterladen“ (wo es eng ist „PDF laden“). Gibt es auf einer Seite zwei PDFs, heißt der erste Knopf „Ausmalbild herunterladen“ und der zweite nennt das Blatt, zum Beispiel „Vogelkarte herunterladen“ oder „Igelblatt mit Fundzettel“. Das sichtbare Wort steht auch im `aria-label`, sonst finden Sprachsteuerungen den Knopf nicht.
 - Jede Seite beginnt mit der Sprungmarke „Zum Inhalt“ (`.sprung`), die nur mit der Tastatur sichtbar wird und zu `<main id="inhalt">` führt.
 - Die Fußzeile ist auf allen Seiten gleich (Bücher, Mitmachen, Kontakt mit Instagram und Pinterest, Rechtliches). Eine Änderung gehört in alle HTML-Dateien, auch in `404.html`.
 - `mitmach-kalender.html` gilt für ein Jahr. Im Dezember die Termine des neuen Jahres eintragen und die Jahreszahl in Titel, Beschreibung und Überschrift ändern.
@@ -104,7 +104,7 @@ Umschlag (`cover/`, 900 × 1165 und als `-540.jpg` 540 × 699), Beispielseiten (
 
 Was mit den Gratis-Bildern erlaubt ist, steht auf jeder Seite `ausmalbild-*.html` im Kasten „Kopieren erlaubt“ (`#nutzung`). Die Angaben `license` und `acquireLicensePage` für Google zeigen dorthin. Wer die Regeln ändert, ändert sie auf allen Seiten.
 
-Dateinamen der PDFs, der Buchseiten und der Seiten `ausmalbild-*.html` nicht mehr ändern: Die QR-Codes auf gedruckten Blättern zeigen auf die Buchseiten. Die Pins auf Pinterest führen mit Link und QR-Code auf die Seiten `ausmalbild-*.html`, und das Bild eines veröffentlichten Pins lässt sich nicht mehr austauschen.
+Dateinamen der PDFs, der Buchseiten und der Seiten `ausmalbild-*.html` nicht mehr ändern: Die QR-Codes auf gedruckten Blättern zeigen auf die Buchseiten. Die Pins auf Pinterest führen mit Link und QR-Code auf die Seiten `ausmalbild-*.html`, und das Bild eines veröffentlichten Pins lässt sich nicht mehr austauschen. Auch der Anker `#gratis` auf der Startseite bleibt: Die QR-Codes der Postkarten führen auf `/?k=frosch#gratis` (auch `k=maler` und `k=capy`).
 
 ## Ansehen
 
@@ -141,7 +141,7 @@ Das Repo ist öffentlich: Alles, was hier liegt, kann jeder sehen. Private Daten
 ## Hinweise
 
 - Die Ausmalmotive und Titelbilder sind mit KI gestaltet und nachbearbeitet.
-- Am Handy (bis 640 Pixel Breite) bleibt die Kopfzeile beim Scrollen oben stehen, die Regel steht am Ende von `seite.css`. Wer die Höhe der Kopfzeile ändert, passt dort `scroll-padding-top` an, sonst verdeckt sie nach einem Sprung die Überschrift.
+- Am Handy (bis 640 Pixel Breite und ab 520 Pixel Höhe, also nicht im Querformat) bleibt die Kopfzeile beim Scrollen oben stehen, die Regel steht am Ende von `seite.css`. Wer die Höhe der Kopfzeile ändert, passt dort `scroll-padding-top` an, sonst verdeckt sie nach einem Sprung die Überschrift.
 - `index.html`: Die Zeile `p:domain_verify` im Kopf verbindet die Website mit dem Pinterest-Profil `olebuntspecht`. Beim Überarbeiten stehen lassen.
 - `index.html`: Die Zeile `google-site-verification` im Kopf bestätigt die Website bei der Google Search Console. Auch sie muss stehen bleiben, sonst endet der Zugriff auf die Auswertung.
 - Schriften: Grandstander, Fredoka und Nunito unter der SIL Open Font License, Lizenztexte in `lizenzen/`.
