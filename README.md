@@ -80,7 +80,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 
 ## Stile geändert?
 
-Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270104`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
+Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270105`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
 
 ## Neues Buch aufnehmen
 
@@ -91,7 +91,7 @@ Umschlag (`cover/`, 900 × 1165), Beispielseiten (`seiten/`, 760 × 984), Vorsch
 1. PDF im A4-Format anlegen (`downloads/`), unten mit Webadresse und QR-Code zur Buchseite.
 2. Blatt als Bild ablegen (`assets/bilder/gratis/`, 1240 und 620 Pixel breit) und ein Vorschaubild (`vorschau/`, 1200 × 630).
 3. Seite `ausmalbild-….html` nach dem Muster der anderen bauen. Der Dateiname und der Seitentitel nennen das Wort, nach dem Eltern suchen, zum Beispiel „Ausmalbild Dino“.
-4. Auf der Startseite (Abschnitt „Gratis“) verlinken und dort die Zahl in der Überschrift anpassen. Unter „Auch gratis zum Ausdrucken“ zeigt jede Seite `ausmalbild-*.html` vier andere Bilder: das neue auf passenden Seiten gegen ein älteres tauschen. Die Seite in `sitemap.xml` eintragen.
+4. Auf der Startseite (Abschnitt „Gratis“) verlinken. Die Bilder stehen dort nach der Jahreszeit: vorn, was gerade passt (im Januar die Winterbilder und Fasching), dann Bilder ohne Anlass aus den anderen Büchern, danach der Rest im Lauf des Jahres. Wenn die Jahreszeit wechselt, die passenden Bilder nach vorn holen und die Karten wieder abwechselnd mit `ob-karte--links` und `ob-karte--rechts` auszeichnen. Unter „Auch gratis zum Ausdrucken“ zeigt jede Seite `ausmalbild-*.html` vier andere Bilder: das neue auf passenden Seiten gegen ein älteres tauschen. Die Seite in `sitemap.xml` eintragen.
 
 Was mit den Gratis-Bildern erlaubt ist, steht auf jeder Seite `ausmalbild-*.html` im Kasten „Kopieren erlaubt“ (`#nutzung`). Die Angaben `license` und `acquireLicensePage` für Google zeigen dorthin. Wer die Regeln ändert, ändert sie auf allen Seiten.
 
