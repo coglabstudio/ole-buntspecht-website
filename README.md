@@ -81,7 +81,7 @@ Reines HTML und CSS, ohne Baukasten; nur die Großansicht der Beispielseiten und
 
 ## Stile geändert?
 
-Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270106`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
+Die Seiten laden die Stile mit einer Versionsnummer (`seite.css?v=20270107`). Nach jeder Änderung in `assets/css/` die Nummer in allen HTML-Dateien erhöhen, sonst zeigen Browser noch eine Weile die alten Stile.
 
 ## Regeln für Knöpfe, Fußzeile und Kalender
 

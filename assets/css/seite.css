@@ -438,8 +438,10 @@ body.dackel .buchkopf-cover img { box-shadow: 8px 10px 0 0 #1c3b4a; }
 }
 
 /* Schmale Handys: Die Banderole bleibt ab 358 Pixel Breite einzeilig (die Schrift bleibt 19 Pixel groß, erst ab dieser
-   Größe reicht der Kontrast von Weiß auf Rot), der Amazon-Knopf der Buchseiten steht ab 360 Pixel in einer Zeile. */
-@media (max-width: 371px) { .ob-banderole > .banderole-text { padding-left: .5em; padding-right: .5em; } }
+   Größe reicht der Kontrast von Weiß auf Rot), der Amazon-Knopf der Buchseiten steht ab 360 Pixel in einer Zeile.
+   Der engere Rand gilt bis 399 Pixel: So passt der Text auch in der breiteren Ersatzschrift in eine Zeile, und das
+   Regal darunter rutscht nicht, wenn Fredoka bei langsamem Netz erst nach dem ersten Bild ankommt. */
+@media (max-width: 399px) { .ob-banderole > .banderole-text { padding-left: .5em; padding-right: .5em; } }
 @media (max-width: 368px) { .buchkopf-kauf .knopf { font-size: 15px; padding: 0 4px; } }
 /* Buchseiten: schmale Titelspalte, die Banderole zeigt nur die Altersangabe */
 @media (min-width: 641px) and (max-width: 727px) { .buchkopf .banderole-text .nur-breit { display: none; } }
